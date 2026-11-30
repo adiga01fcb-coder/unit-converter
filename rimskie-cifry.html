@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8XR64HK3S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8XR64HK3S');
+  </script>
+  <title>Римские цифры: перевод чисел онлайн и таблица от 1 до 3999</title>
+  <meta name="description" content="Перевести число в римские цифры и обратно: калькулятор для чисел от 1 до 3999, правила записи, таблица римских цифр и века от I до XXI с годами.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://adiga01fcb-coder.github.io/unit-converter/rimskie-cifry.html">
+  <meta property="og:title" content="Римские цифры: перевод чисел в обе стороны">
+  <meta property="og:description" content="Калькулятор арабских и римских чисел, правила записи, таблица и века с годами. Без регистрации.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/rimskie-cifry.html">
+  <meta property="og:image" content="favicon.svg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Перевод в римские цифры",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "ru",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+        "description": "Перевод арабских чисел в римские и обратно для чисел от 1 до 3999."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Как записать 2026 римскими цифрами?",
+            "acceptedAnswer": { "@type": "Answer", "text": "2026 = MMXXVI: MM (2000) + XX (20) + VI (6)." }
+          },
+          {
+            "@type": "Question",
+            "name": "Какие годы относятся к XIX веку?",
+            "acceptedAnswer": { "@type": "Answer", "text": "XIX век — это 19-й век, годы с 1801 по 1900 включительно." }
+          },
+          {
+            "@type": "Question",
+            "name": "Почему 4 пишется как IV, а не IIII?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Меньшая цифра перед большей вычитается: IV = 5 − 1 = 4. Так же IX = 9, XL = 40, XC = 90, CD = 400, CM = 900." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#osnovnoe">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" width="32" height="32" alt="">
+        Конвертер единиц
+      </a>
+      <nav class="toc" aria-label="Содержание">
+        <a href="index.html">На главную</a>
+        <a href="#v-rimskie">В римские</a>
+        <a href="#v-arabskie">В арабские</a>
+        <a href="#pravila">Правила</a>
+        <a href="#tablitsa">Таблица</a>
+        <a href="#veka">Века</a>
+        <a href="#voprosy">Вопросы</a>
+        <a href="kalkulyator-procentov.html">Калькулятор процентов</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="osnovnoe">
+    <div class="wrap">
+      <header class="hero" id="verh">
+        <h1>Перевод чисел в римские цифры и обратно</h1>
+        <p>Римскими цифрами до сих пор пишут века, номера глав и томов, циферблаты часов и годы в титрах. Введите обычное число от 1 до 3999 — калькулятор покажет римскую запись с разбором по разрядам. Работает и в обратную сторону.</p>
+      </header>
+
+      <!--
+        Подключение Google AdSense (неактивно, пока нет настоящего идентификатора):
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+      -->
+      <div class="ad-slot ad-slot--banner" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" aria-label="Рекламный блок">
+        <span class="ad-slot__label">Реклама</span>
+        <span class="ad-slot__note">Место для блока Google AdSense (заглушка, код не загружается)</span>
+      </div>
+
+      <section class="card" id="v-rimskie">
+        <h2>Арабское число в римские цифры</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="r-num">Число от 1 до 3999</label>
+            <input id="r-num" type="text" inputmode="numeric" autocomplete="off" value="2026">
+          </div>
+        </div>
+        <p class="result-line" data-r1 aria-live="polite"></p>
+        <p class="note">Число раскладывается на тысячи, сотни, десятки и единицы, и каждый разряд записывается отдельно: 1987 = M + CM + LXXX + VII = MCMLXXXVII.</p>
+      </section>
+
+      <section class="card" id="v-arabskie">
+        <h2>Римские цифры в арабское число</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="r-rom">Римское число (латинские буквы I, V, X, L, C, D, M)</label>
+            <input id="r-rom" type="text" autocomplete="off" autocapitalize="characters" value="XIX">
+          </div>
+        </div>
+        <p class="result-line" data-r2 aria-live="polite"></p>
+        <p class="note">Можно вводить строчными буквами. Русские буквы, похожие на латинские (Х, С, М), калькулятор заменит сам. Неправильные записи вроде IIII, VX или IC он отметит и покажет верный вариант.</p>
+      </section>
+
+      <section class="card" id="pravila">
+        <h2>Как читать и записывать римские цифры</h2>
+        <p>Основных знаков семь: <strong>I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000</strong>. Нуля и дробей в этой системе нет, поэтому классическая запись заканчивается на 3999 (MMMCMXCIX).</p>
+        <p><strong>Сложение.</strong> Если знаки идут от большего к меньшему, их значения складываются: VI = 6, XV = 15, MDC = 1600. Один знак подряд повторяется не больше трёх раз: III = 3, XXX = 30.</p>
+        <p><strong>Вычитание.</strong> Меньший знак перед большим вычитается, но разрешены только шесть пар: IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900. Поэтому 99 — это XCIX, а не IC, и 49 — XLIX, а не IL.</p>
+        <p><strong>Порядок перевода.</strong> Разбейте число на разряды и замените каждый готовым блоком из таблицы ниже. Например, 444 = 400 + 40 + 4 = CD + XL + IV = CDXLIV.</p>
+      </section>
+
+      <div class="ad-slot ad-slot--inarticle" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" aria-label="Рекламный блок">
+        <span class="ad-slot__label">Реклама</span>
+        <span class="ad-slot__note">Место для блока Google AdSense между разделами (заглушка, код не загружается)</span>
+      </div>
+
+      <section class="card" id="tablitsa">
+        <h2>Таблица римских цифр по разрядам</h2>
+        <p class="lead">Из этих блоков складывается любое число от 1 до 3999.</p>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Единицы, десятки, сотни и тысячи</caption>
+            <thead>
+              <tr><th>Цифра</th><th>Единицы</th><th>Десятки</th><th>Сотни</th><th>Тысячи</th></tr>
+            </thead>
+            <tbody data-table></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="veka">
+        <h2>Века римскими цифрами и годы</h2>
+        <p class="lead">Век с номером N включает годы с (N − 1) × 100 + 1 по N × 100. Например, XX век — 1901–2000, а 2001 год уже относится к XXI веку.</p>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Века нашей эры с I по XXI</caption>
+            <thead>
+              <tr><th>Век</th><th>Номер</th><th>Годы</th></tr>
+            </thead>
+            <tbody data-centuries></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="voprosy">
+        <h2>Частые вопросы</h2>
+        <p><strong>Как написать 2026 год римскими цифрами?</strong> MMXXVI: MM = 2000, XX = 20, VI = 6.</p>
+        <p><strong>Какой век 1812 год?</strong> XIX век: он охватывает годы 1801–1900. Чтобы найти век, отбросьте две последние цифры года и прибавьте 1, если они не 00: 1812 → 18 + 1 = 19.</p>
+        <p><strong>Почему на часах вместо IV часто стоит IIII?</strong> Это давняя часовая традиция, ради симметрии циферблата. В текстах правильная запись — IV.</p>
+        <p><strong>Как записать числа больше 3999?</strong> Раньше над знаком ставили черту, которая умножала его на 1000: V с чертой = 5000. На клавиатуре так не напечатать, поэтому калькулятор работает в классическом диапазоне 1–3999.</p>
+      </section>
+
+      <footer class="site-footer">
+        <p><a href="index.html">На главную: конвертер единиц</a></p>
+        <p>Расчёты выполняются в браузере. Используется классическая запись римских чисел с вычитательными парами IV, IX, XL, XC, CD, CM.</p>
+      </footer>
+    </div>
+  </main>
+  <script>
+  (function () {
+    "use strict";
+    var VALS = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1];
+    var SYMS = ["M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"];
+    var ONE = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 };
+    var CYR = { "І": "I", "Х": "X", "С": "C", "М": "M", "Д": "D", "Л": "L" };
+    function $(id) { return document.getElementById(id); }
+
+    function toRoman(n) {
+      var out = "";
+      for (var i = 0; i < VALS.length; i++) {
+        while (n >= VALS[i]) { out += SYMS[i]; n -= VALS[i]; }
+      }
+      return out;
+    }
+    function fromRoman(s) {
+      var total = 0;
+      for (var i = 0; i < s.length; i++) {
+        var v = ONE[s[i]], next = ONE[s[i + 1]] || 0;
+        total += v < next ? -v : v;
+      }
+      return total;
+    }
+    function parts(n) {
+      var res = [], th = Math.floor(n / 1000) * 1000, h = Math.floor(n % 1000 / 100) * 100,
+          t = Math.floor(n % 100 / 10) * 10, u = n % 10;
+      [th, h, t, u].forEach(function (p) { if (p) res.push(toRoman(p) + " (" + p + ")"); });
+      return res.join(" + ");
+    }
+    function normRoman(raw) {
+      return String(raw || "").replace(/\s/g, "").toUpperCase().replace(/[ІХСМДЛ]/g, function (c) { return CYR[c]; });
+    }
+
+    function r1() {
+      var raw = String($("r-num").value || "").replace(/\s/g, ""), out = document.querySelector("[data-r1]");
+      if (!/^\d+$/.test(raw)) { out.textContent = "Введите целое число от 1 до 3999."; return; }
+      var n = Number(raw);
+      if (n < 1 || n > 3999) { out.textContent = "Классические римские цифры записывают числа от 1 до 3999."; return; }
+      out.textContent = n + " = " + toRoman(n) + (n > 9 ? " — это " + parts(n) : "");
+    }
+    function r2() {
+      var s = normRoman($("r-rom").value), out = document.querySelector("[data-r2]");
+      if (s === "") { out.textContent = "Введите римское число, например XIX."; return; }
+      if (!/^[IVXLCDM]+$/.test(s)) { out.textContent = "Допустимы только знаки I, V, X, L, C, D, M."; return; }
+      var n = fromRoman(s);
+      if (n < 1 || n > 3999) { out.textContent = "Такая запись не даёт числа от 1 до 3999."; return; }
+      var canon = toRoman(n);
+      out.textContent = canon === s ? s + " = " + n
+        : s + " — нестандартная запись. Если сложить знаки по правилам, получится " + n + ", правильно писать " + canon + ".";
+    }
+    $("r-num").addEventListener("input", r1);
+    $("r-rom").addEventListener("input", r2);
+
+    var tb = document.querySelector("[data-table]");
+    for (var d = 1; d <= 9; d++) {
+      var tr = document.createElement("tr");
+      tr.innerHTML = "<td>" + d + "</td><td>" + toRoman(d) + "</td><td>" + toRoman(d * 10) + "</td><td>" +
+        toRoman(d * 100) + "</td><td>" + (d <= 3 ? toRoman(d * 1000) : "—") + "</td>";
+      tb.appendChild(tr);
+    }
+    var cb = document.querySelector("[data-centuries]");
+    for (var c = 1; c <= 21; c++) {
+      var row = document.createElement("tr");
+      row.innerHTML = "<td>" + toRoman(c) + "</td><td>" + c + "</td><td>" + ((c - 1) * 100 + 1) + "–" + (c * 100) + "</td>";
+      cb.appendChild(row);
+    }
+
+    r1(); r2();
+
+    window.__romanSelfTest = function () {
+      var bad = 0;
+      for (var i = 1; i <= 3999; i++) { if (fromRoman(toRoman(i)) !== i) bad++; }
+      return {
+        roundTripErrors: bad, y2026: toRoman(2026), y1987: toRoman(1987), n3999: toRoman(3999),
+        n444: toRoman(444), n99: toRoman(99), xix: fromRoman("XIX"), mcmxliv: fromRoman("MCMXLIV"),
+        r1: document.querySelector("[data-r1]").textContent,
+        r2: document.querySelector("[data-r2]").textContent,
+        rows: tb.querySelectorAll("tr").length, centuries: cb.querySelectorAll("tr").length
+      };
+    };
+  })();
+  </script>
+</body>
+</html>

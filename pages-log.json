@@ -36,6 +36,19 @@
         "commit": "2e496d0",
         "status": "ok, kalkulyator-procentov.html, sitemap.xml (с новой страницей) и главная отдают HTTP 200 на GitHub Pages (проверено 2026-11-27 ~02:59 MSK), google-site-verification на главной на месте"
       }
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "Диагональ телевизора в сантиметрах",
+      "file": "diagonal-televizora.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/diagonal-televizora.html",
+      "socialDraft": "social-drafts/2026-11-30.md",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261130-025527.tar.gz",
+      "checks": "HTML/JS синтаксис ok (inline-скрипты, JSON-LD, app.js, conversions.js), sitemap.xml валиден, новая страница и главная загружаются в jsdom без ошибок консоли (headless Chrome не использовался, как и в прошлые ночи); проверены расчёты: 1 дюйм = 2,54 см, 55″ = 139,7 см, 16:9 ширина 121,76 / высота 68,49 см, 65″ ширина 143,90 см, 139 см = 54,72″; google-site-verification на главной на месте",
+      "published": {
+        "commit": "dc3f470",
+        "status": "ok, diagonal-televizora.html и sitemap.xml (с новой страницей) отдают HTTP 200 на GitHub Pages (проверено 2026-11-30 ~02:59 MSK), на опубликованной главной есть ссылка на страницу и тег google-site-verification"
+      }
     }
   ],
   "searchConsole": {
@@ -44,7 +57,8 @@
     "indexingRequested": [
       "razmery-obuvi.html (2026-11-20)",
       "kalkulyator-imt.html (2026-11-25, нажато один раз, подтверждение не зафиксировано)",
-      "kalkulyator-procentov.html (2026-11-27, нажато один раз; Google: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования»; до этого статус «URL нет в индексе Google / URL неизвестен Google»)"
+      "kalkulyator-procentov.html (2026-11-27, нажато один раз; Google: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования»; до этого статус «URL нет в индексе Google / URL неизвестен Google»)",
+      "diagonal-televizora.html (2026-11-30, нажато один раз, подтверждение не зафиксировано; статус до запроса «URL нет в индексе Google / URL неизвестен Google»)"
     ]
   },
   "runs": [
@@ -62,6 +76,11 @@
       "date": "2026-11-27T03:01 MSK",
       "routine": "Ночная публикация",
       "result": "Добавлена и опубликована страница «Калькулятор процентов»: https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-procentov.html (коммит 2e496d0). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-11-27). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261127-025607.tar.gz. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google»; «Запросить индексирование» нажато один раз — подтверждено «Отправлен запрос на индексирование». Черновик анонса (Telegram + X): social-drafts/2026-11-27.md, ничего не публиковалось (папка social-drafts в .gitignore, на GitHub не попадает). Headless Chrome на box по-прежнему зависает, проверка выполнена в jsdom. Примечание: за ночь 2026-11-26 записи о запуске нет."
+    },
+    {
+      "date": "2026-11-30T03:05 MSK",
+      "routine": "Ночная публикация",
+      "result": "Добавлена и опубликована страница «Диагональ телевизора в сантиметрах» (дюймы → см, ширина и высота экрана для 16:9/21:9/16:10/4:3, таблица 24–100″): https://adiga01fcb-coder.github.io/unit-converter/diagonal-televizora.html (коммит dc3f470). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-11-30). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261130-025527.tar.gz. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, появилось окно «Проверяется возможность индексации URL…», итоговое подтверждение не зафиксировано — повторно не запрашивал. Черновик анонса (Telegram + X): social-drafts/2026-11-30.md, ничего не публиковалось. Примечание: во время работы Mac ненадолго был недоступен (~1–2 мин), затем связь восстановилась; на 2026-11-28 и 2026-11-29 записей о запуске нет."
     }
   ]
 }

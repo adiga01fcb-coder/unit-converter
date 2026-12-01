@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8XR64HK3S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8XR64HK3S');
+  </script>
+  <title>Калькулятор дней между датами: сколько дней прошло или осталось</title>
+  <meta name="description" content="Посчитать, сколько дней между двумя датами, сколько это недель, месяцев и рабочих дней, и какая дата будет через N дней. Таблица дней в месяцах и правило високосного года.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-dney.html">
+  <meta property="og:title" content="Калькулятор дней между датами">
+  <meta property="og:description" content="Сколько дней между датами, рабочие дни пн–пт, дата через N дней, дни в месяцах. Без регистрации.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-dney.html">
+  <meta property="og:image" content="favicon.svg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Калькулятор дней между датами",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "ru",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+        "description": "Количество дней, недель и рабочих дней между двумя датами, прибавление и вычитание дней из даты."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Сколько дней в 2026 году?",
+            "acceptedAnswer": { "@type": "Answer", "text": "365 дней: 2026 год не високосный. Ближайший високосный год — 2028, в нём 366 дней." }
+          },
+          {
+            "@type": "Question",
+            "name": "Нужно ли считать последний день?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Обычная разница дат не включает последний день: с 1 по 10 число проходит 9 дней. Если нужно число календарных дней периода (отпуск, аренда), включая обе даты, прибавьте 1 — получится 10." }
+          },
+          {
+            "@type": "Question",
+            "name": "Какая дата будет через 100 дней после 2 декабря 2026 года?",
+            "acceptedAnswer": { "@type": "Answer", "text": "12 марта 2027 года (пятница)." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#osnovnoe">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" width="32" height="32" alt="">
+        Конвертер единиц
+      </a>
+      <nav class="toc" aria-label="Содержание">
+        <a href="index.html">На главную</a>
+        <a href="#mezhdu-datami">Между датами</a>
+        <a href="#plyus-dni">Дата через N дней</a>
+        <a href="#kak-schitat">Как считать</a>
+        <a href="#mesyatsy">Дни в месяцах</a>
+        <a href="#voprosy">Вопросы</a>
+        <a href="rimskie-cifry.html">Римские цифры</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="osnovnoe">
+    <div class="wrap">
+      <header class="hero" id="verh">
+        <h1>Калькулятор дней между датами</h1>
+        <p>Сколько дней прошло с какого-то события, сколько осталось до отпуска или дедлайна, какое число будет через 90 дней — всё это считается за секунду. Введите даты в формате ДД.ММ.ГГГГ: калькулятор покажет дни, недели, месяцы и рабочие дни с понедельника по пятницу.</p>
+      </header>
+
+      <!--
+        Подключение Google AdSense (неактивно, пока нет настоящего идентификатора):
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+      -->
+      <div class="ad-slot ad-slot--banner" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" aria-label="Рекламный блок">
+        <span class="ad-slot__label">Реклама</span>
+        <span class="ad-slot__note">Место для блока Google AdSense (заглушка, код не загружается)</span>
+      </div>
+
+      <section class="card" id="mezhdu-datami">
+        <h2>Сколько дней между двумя датами</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="d-from">Начальная дата</label>
+            <input id="d-from" type="text" inputmode="numeric" autocomplete="off" placeholder="ДД.ММ.ГГГГ" value="02.12.2026">
+          </div>
+          <div class="field">
+            <label for="d-to">Конечная дата</label>
+            <input id="d-to" type="text" inputmode="numeric" autocomplete="off" placeholder="ДД.ММ.ГГГГ" value="01.01.2027">
+          </div>
+        </div>
+        <div class="bytes-base" role="group" aria-label="Быстрый ввод">
+          <button type="button" data-today="d-from">Начало — сегодня</button>
+          <button type="button" data-today="d-to">Конец — сегодня</button>
+        </div>
+        <div data-diff aria-live="polite"></div>
+        <p class="note">Разница не включает последний день: с 1 по 10 число — 9 дней. Рабочие дни считаются по обеим датам включительно, без учёта государственных праздников и переносов — только суббота и воскресенье считаются выходными.</p>
+      </section>
+
+      <section class="card" id="plyus-dni">
+        <h2>Какая дата будет через N дней</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="a-date">Дата</label>
+            <input id="a-date" type="text" inputmode="numeric" autocomplete="off" placeholder="ДД.ММ.ГГГГ" value="02.12.2026">
+          </div>
+          <div class="field">
+            <label for="a-days">Дней (минус — назад)</label>
+            <input id="a-days" type="text" inputmode="numeric" autocomplete="off" value="100">
+          </div>
+        </div>
+        <p class="result-line" data-add aria-live="polite"></p>
+        <p class="note">Например, срок «30 дней со дня покупки» от 2 декабря 2026 года заканчивается 1 января 2027 года. Чтобы узнать дату в прошлом, введите отрицательное число: −100.</p>
+      </section>
+
+      <section class="card" id="kak-schitat">
+        <h2>Как посчитать дни между датами вручную</h2>
+        <p><strong>Внутри одного месяца</strong> достаточно вычесть числа: с 5 по 23 марта — 23 − 5 = 18 дней.</p>
+        <p><strong>Через границу месяцев</strong> сложите остаток первого месяца, полные месяцы и число дней последнего: с 20 января по 10 марта 2027 года — 11 (до 31 января) + 28 (февраль) + 10 = 49 дней.</p>
+        <p><strong>Включать ли последний день.</strong> Для сроков вроде «через 14 дней» последний день не прибавляют. Для календарной продолжительности периода — отпуска, командировки, аренды по суткам — обычно считают обе даты и прибавляют 1: отпуск с 1 по 14 июля — 14 дней.</p>
+        <p><strong>Недели и месяцы.</strong> Неделя — ровно 7 дней, а месяц разной длины, поэтому полные месяцы калькулятор считает по календарю: с 15 января до 15 марта — ровно 2 месяца, а с 15 января до 14 марта 2027 года — 1 месяц и 27 дней. Если в конечном месяце нет такого числа, берётся его последний день: месяц после 31 января — это 28 февраля (или 29-е в високосный год).</p>
+      </section>
+
+      <div class="ad-slot ad-slot--inarticle" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" aria-label="Рекламный блок">
+        <span class="ad-slot__label">Реклама</span>
+        <span class="ad-slot__note">Место для блока Google AdSense между разделами (заглушка, код не загружается)</span>
+      </div>
+
+      <section class="card" id="mesyatsy">
+        <h2>Сколько дней в каждом месяце</h2>
+        <p class="lead">Год високосный, если делится на 4, кроме вековых лет, которые не делятся на 400: 2024 и 2028 — високосные, 2026 и 1900 — нет, 2000 — да. В високосном году 366 дней и 29 февраля.</p>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Дни в месяцах и номер дня года для последнего числа месяца</caption>
+            <thead>
+              <tr><th>Месяц</th><th>Дней</th><th>Последний день — какой по счёту в обычном году</th><th>В високосном году</th></tr>
+            </thead>
+            <tbody data-months></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="voprosy">
+        <h2>Частые вопросы</h2>
+        <p><strong>Сколько дней в 2026 году?</strong> 365, год не високосный. В 2027 году тоже 365, в 2028 — 366.</p>
+        <p><strong>Сколько недель в году?</strong> 52 недели и 1 день в обычном году (365 = 52 × 7 + 1), 52 недели и 2 дня в високосном.</p>
+        <p><strong>Сколько рабочих дней в периоде?</strong> Калькулятор считает дни с понедельника по пятницу. Официальный производственный календарь ещё учитывает праздники и переносы выходных, поэтому для расчёта зарплаты или отпускных сверьтесь с ним.</p>
+        <p><strong>Как посчитать свой возраст в днях?</strong> Введите дату рождения как начальную и сегодняшнюю дату как конечную — кнопка «Конец — сегодня» подставит её сама.</p>
+      </section>
+
+      <footer class="site-footer">
+        <p><a href="index.html">На главную: конвертер единиц</a></p>
+        <p>Расчёты выполняются в браузере по григорианскому календарю, часовые пояса и переход на летнее время на результат не влияют.</p>
+      </footer>
+    </div>
+  </main>
+  <script>
+  (function () {
+    "use strict";
+    var DAY = 86400000;
+    var MONTHS = ["Январь", "Февраль", "Март", "Апрель", "Май", "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"];
+    var GEN = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"];
+    var WD = ["воскресенье", "понедельник", "вторник", "среда", "четверг", "пятница", "суббота"];
+    function $(id) { return document.getElementById(id); }
+
+    function isLeap(y) { return (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0; }
+    function dim(y, m) { return [31, isLeap(y) ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m - 1]; }
+    // Дата как число дней от 01.01.1970 (UTC) — без влияния часовых поясов
+    function toDays(y, m, d) { return Math.round(Date.UTC(y, m - 1, d) / DAY); }
+    function fromDays(n) {
+      var dt = new Date(n * DAY);
+      return { y: dt.getUTCFullYear(), m: dt.getUTCMonth() + 1, d: dt.getUTCDate(), wd: dt.getUTCDay() };
+    }
+    function parse(raw) {
+      var s = String(raw || "").trim().replace(/[\/\-\s,]/g, ".");
+      var m = /^(\d{1,2})\.(\d{1,2})\.(\d{4})$/.exec(s);
+      if (!m) return null;
+      var d = +m[1], mo = +m[2], y = +m[3];
+      if (y < 1 || mo < 1 || mo > 12 || d < 1 || d > dim(y, mo)) return null;
+      return { y: y, m: mo, d: d, n: toDays(y, mo, d) };
+    }
+    function fmt(n) {
+      var p = fromDays(n);
+      return p.d + " " + GEN[p.m - 1] + " " + p.y + " (" + WD[p.wd] + ")";
+    }
+    function plural(n, a, b, c) {
+      var k = Math.abs(n) % 100, j = k % 10;
+      if (k > 10 && k < 20) return c;
+      if (j === 1) return a;
+      if (j >= 2 && j <= 4) return b;
+      return c;
+    }
+    function dn(n) { return n.toLocaleString("ru-RU") + " " + plural(n, "день", "дня", "дней"); }
+    function workdays(a, b) {
+      // a <= b, обе даты включительно, выходные — сб и вс
+      var total = b - a + 1, full = Math.floor(total / 7), res = full * 5, wd = fromDays(a).wd;
+      for (var i = 0; i < total % 7; i++) { var w = (wd + i) % 7; if (w !== 0 && w !== 6) res++; }
+      return res;
+    }
+    function monthsBetween(a, b) {
+      // полные календарные месяцы от a до b (a <= b) и остаток в днях
+      var A = fromDays(a), B = fromDays(b);
+      var months = (B.y - A.y) * 12 + (B.m - A.m);
+      function shift(k) {
+        var y = A.y + Math.floor((A.m - 1 + k) / 12), m = (A.m - 1 + k) % 12 + 1;
+        return toDays(y, m, Math.min(A.d, dim(y, m)));
+      }
+      if (shift(months) > b) months--;
+      return { months: months, days: b - shift(months) };
+    }
+
+    function calcDiff() {
+      var out = document.querySelector("[data-diff]");
+      var a = parse($("d-from").value), b = parse($("d-to").value);
+      if (!a || !b) { out.innerHTML = '<p class="result-line">Введите обе даты в формате ДД.ММ.ГГГГ, например 02.12.2026.</p>'; return null; }
+      var lo = Math.min(a.n, b.n), hi = Math.max(a.n, b.n), diff = hi - lo;
+      var mb = monthsBetween(lo, hi), w = Math.floor(diff / 7);
+      var lines = [
+        "Между датами: <strong>" + dn(diff) + "</strong>" + (b.n < a.n ? " (конечная дата раньше начальной)" : ""),
+        "С учётом обоих дней: <strong>" + dn(diff + 1) + "</strong>",
+        "Недель: <strong>" + w + " " + plural(w, "неделя", "недели", "недель") + (diff % 7 ? " и " + dn(diff % 7) : "") + "</strong>",
+        "Календарных месяцев: <strong>" + mb.months + " мес. и " + dn(mb.days) + "</strong>",
+        "Рабочих дней (пн–пт, обе даты включительно): <strong>" + dn(workdays(lo, hi)) + "</strong>",
+        "Часов: <strong>" + (diff * 24).toLocaleString("ru-RU") + "</strong>"
+      ];
+      out.innerHTML = lines.map(function (l) { return '<p class="result-line">' + l + "</p>"; }).join("");
+      return { diff: diff, incl: diff + 1, weeks: w, months: mb.months, restDays: mb.days, work: workdays(lo, hi) };
+    }
+    function calcAdd() {
+      var out = document.querySelector("[data-add]");
+      var a = parse($("a-date").value), k = String($("a-days").value || "").replace(/\s/g, "").replace("−", "-");
+      if (!a) { out.textContent = "Введите дату в формате ДД.ММ.ГГГГ."; return null; }
+      if (!/^-?\d{1,6}$/.test(k)) { out.textContent = "Введите целое число дней, например 30 или −30."; return null; }
+      var n = Number(k), r = a.n + n;
+      out.textContent = (n >= 0 ? "Через " + dn(n) : dn(-n) + " назад") + ": " + fmt(r);
+      return fmt(r);
+    }
+    function today(id) {
+      var t = new Date();
+      $(id).value = ("0" + t.getDate()).slice(-2) + "." + ("0" + (t.getMonth() + 1)).slice(-2) + "." + t.getFullYear();
+      calcDiff();
+    }
+
+    ["d-from", "d-to"].forEach(function (id) { $(id).addEventListener("input", calcDiff); });
+    ["a-date", "a-days"].forEach(function (id) { $(id).addEventListener("input", calcAdd); });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-today]"), function (btn) {
+      btn.addEventListener("click", function () { today(btn.getAttribute("data-today")); });
+    });
+
+    var tb = document.querySelector("[data-months]"), cum = 0, cumLeap = 0;
+    for (var m = 1; m <= 12; m++) {
+      cum += dim(2026, m); cumLeap += dim(2028, m);
+      var tr = document.createElement("tr");
+      tr.innerHTML = "<td>" + MONTHS[m - 1] + "</td><td>" + (m === 2 ? "28 (29 в високосный)" : dim(2026, m)) + "</td><td>" + cum + "</td><td>" + cumLeap + "</td>";
+      tb.appendChild(tr);
+    }
+
+    calcDiff(); calcAdd();
+
+    window.__daysSelfTest = function () {
+      function between(s1, s2) { $("d-from").value = s1; $("d-to").value = s2; return calcDiff(); }
+      function add(s, k) { $("a-date").value = s; $("a-days").value = k; return calcAdd(); }
+      var r = {
+        def: between("02.12.2026", "01.01.2027"),
+        year2026: between("01.01.2026", "01.01.2027"),
+        jan20mar10: between("20.01.2027", "10.03.2027"),
+        jan31feb28: between("31.01.2027", "28.02.2027"),
+        jan15mar14: between("15.01.2027", "14.03.2027"),
+        jan15mar15: between("15.01.2027", "15.03.2027"),
+        leap: between("01.01.2028", "01.01.2029"),
+        reversed: between("10.01.2026", "01.01.2026"),
+        plus100: add("02.12.2026", "100"),
+        plus30: add("02.12.2026", "30"),
+        minus100: add("02.12.2026", "-100"),
+        invalid: parse("29.02.2026"), valid: !!parse("29.02.2028"),
+        leap1900: isLeap(1900), leap2000: isLeap(2000), leap2026: isLeap(2026), leap2028: isLeap(2028),
+        rows: tb.querySelectorAll("tr").length, lastCum: cum, lastCumLeap: cumLeap
+      };
+      r.workBrute = (function () {
+        var bad = 0, start = toDays(2026, 1, 1);
+        for (var i = 0; i < 400; i++) for (var len = 0; len < 40; len++) {
+          var cnt = 0; for (var j = 0; j <= len; j++) { var w = fromDays(start + i + j).wd; if (w && w !== 6) cnt++; }
+          if (cnt !== workdays(start + i, start + i + len)) bad++;
+        }
+        return bad;
+      })();
+      between("02.12.2026", "01.01.2027"); add("02.12.2026", "100");
+      return r;
+    };
+  })();
+  </script>
+</body>
+</html>

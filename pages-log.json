@@ -49,6 +49,19 @@
         "commit": "dc3f470",
         "status": "ok, diagonal-televizora.html и sitemap.xml (с новой страницей) отдают HTTP 200 на GitHub Pages (проверено 2026-11-30 ~02:59 MSK), на опубликованной главной есть ссылка на страницу и тег google-site-verification"
       }
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Римские цифры",
+      "file": "rimskie-cifry.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/rimskie-cifry.html",
+      "socialDraft": "social-drafts/2026-12-01.md",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261201-025715.tar.gz",
+      "checks": "HTML (теги сбалансированы), JSON-LD и inline-JS без синтаксических ошибок, sitemap.xml валиден, новая страница и главная загружаются в jsdom без ошибок консоли; проверено: все числа 1–3999 переводятся туда и обратно без ошибок, 2026 = MMXXVI, 1987 = MCMLXXXVII, 3999 = MMMCMXCIX, 444 = CDXLIV, 99 = XCIX, XIX = 19, MCMXLIV = 1944, нестандартные IIII/IC распознаются; google-site-verification на главной на месте",
+      "published": {
+        "commit": "44b06dd",
+        "status": "ok, rimskie-cifry.html и sitemap.xml (с новой страницей) отдают HTTP 200 на GitHub Pages (проверено 2026-12-01 ~03:00 MSK), на опубликованной главной есть ссылка на страницу и тег google-site-verification"
+      }
     }
   ],
   "searchConsole": {
@@ -58,7 +71,8 @@
       "razmery-obuvi.html (2026-11-20)",
       "kalkulyator-imt.html (2026-11-25, нажато один раз, подтверждение не зафиксировано)",
       "kalkulyator-procentov.html (2026-11-27, нажато один раз; Google: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования»; до этого статус «URL нет в индексе Google / URL неизвестен Google»)",
-      "diagonal-televizora.html (2026-11-30, нажато один раз, подтверждение не зафиксировано; статус до запроса «URL нет в индексе Google / URL неизвестен Google»)"
+      "diagonal-televizora.html (2026-11-30, нажато один раз, подтверждение не зафиксировано; статус до запроса «URL нет в индексе Google / URL неизвестен Google»)",
+      "rimskie-cifry.html (2026-12-01, нажато один раз; Google: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования»; до этого «URL нет в индексе Google / URL неизвестен Google»)"
     ]
   },
   "runs": [
@@ -81,6 +95,11 @@
       "date": "2026-11-30T03:05 MSK",
       "routine": "Ночная публикация",
       "result": "Добавлена и опубликована страница «Диагональ телевизора в сантиметрах» (дюймы → см, ширина и высота экрана для 16:9/21:9/16:10/4:3, таблица 24–100″): https://adiga01fcb-coder.github.io/unit-converter/diagonal-televizora.html (коммит dc3f470). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-11-30). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261130-025527.tar.gz. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, появилось окно «Проверяется возможность индексации URL…», итоговое подтверждение не зафиксировано — повторно не запрашивал. Черновик анонса (Telegram + X): social-drafts/2026-11-30.md, ничего не публиковалось. Примечание: во время работы Mac ненадолго был недоступен (~1–2 мин), затем связь восстановилась; на 2026-11-28 и 2026-11-29 записей о запуске нет."
+    },
+    {
+      "date": "2026-12-01T03:05 MSK",
+      "routine": "Ночная публикация",
+      "result": "Добавлена и опубликована страница «Римские цифры» (перевод чисел 1–3999 в обе стороны, правила, таблица по разрядам, века I–XXI с годами): https://adiga01fcb-coder.github.io/unit-converter/rimskie-cifry.html (коммит 44b06dd). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-12-01). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261201-025715.tar.gz. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз — подтверждено «Отправлен запрос на индексирование». Черновик анонса (Telegram + X): social-drafts/2026-12-01.md, ничего не публиковалось. Примечание: в задаче указан старый путь ~/Desktop/unit-converter — проект в ~/Desktop/Сайты и проекты/unit-converter. Во время работы Mac ушёл в офлайн."
     }
   ]
 }

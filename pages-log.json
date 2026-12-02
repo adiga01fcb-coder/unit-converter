@@ -83,8 +83,11 @@
    "url": "https://adiga01fcb-coder.github.io/unit-converter/skolko-gramm-v-stakane.html",
    "socialDraft": "social-drafts/2026-12-02-extra.md",
    "published": {
-    "status": "pending"
-   }
+    "commit": "375100a",
+    "status": "ok, страница, sitemap.xml (10 URL), robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~16:43 MSK)"
+   },
+   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-163149.tar.gz",
+   "checks": "HTML (теги сбалансированы), JSON-LD валиден, jsdom без ошибок консоли и без битых внутренних ссылок на всех 10 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте; НДС сверен с Decimal (22/122), кулинарные меры по плотностям из conversions.js, перевод времени сверен с zoneinfo на 374 случаях (0 расхождений)"
   },
   {
    "date": "2026-12-02",
@@ -93,8 +96,11 @@
    "url": "https://adiga01fcb-coder.github.io/unit-converter/chasovye-poyasa-rossii.html",
    "socialDraft": "social-drafts/2026-12-02-extra.md",
    "published": {
-    "status": "pending"
-   }
+    "commit": "375100a",
+    "status": "ok, страница, sitemap.xml (10 URL), robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~16:43 MSK)"
+   },
+   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-163149.tar.gz",
+   "checks": "HTML (теги сбалансированы), JSON-LD валиден, jsdom без ошибок консоли и без битых внутренних ссылок на всех 10 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте; НДС сверен с Decimal (22/122), кулинарные меры по плотностям из conversions.js, перевод времени сверен с zoneinfo на 374 случаях (0 расхождений)"
   },
   {
    "date": "2026-12-02",
@@ -103,8 +109,11 @@
    "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-nds.html",
    "socialDraft": "social-drafts/2026-12-02-extra.md",
    "published": {
-    "status": "pending"
-   }
+    "commit": "375100a",
+    "status": "ok, страница, sitemap.xml (10 URL), robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~16:43 MSK)"
+   },
+   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-163149.tar.gz",
+   "checks": "HTML (теги сбалансированы), JSON-LD валиден, jsdom без ошибок консоли и без битых внутренних ссылок на всех 10 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте; НДС сверен с Decimal (22/122), кулинарные меры по плотностям из conversions.js, перевод времени сверен с zoneinfo на 374 случаях (0 расхождений)"
   }
  ],
  "searchConsole": {
@@ -149,6 +158,11 @@
    "date": "2026-12-02T03:01 MSK",
    "routine": "Ночная публикация",
    "result": "Добавлена и опубликована страница «Калькулятор дней между датами» (дни, недели, календарные месяцы и рабочие дни пн–пт между датами, дата через N дней / N дней назад, таблица дней в месяцах и правило високосного года): https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-dney.html (коммит d42f17d). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-12-02). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-025557.tar.gz (обычных архивов 6, ротация не потребовалась). Все проверки пройдены, страница и sitemap.xml отдают HTTP 200. Sitemap в Search Console не отправлялся повторно. Черновик анонса (Telegram + X): social-drafts/2026-12-02.md, ничего не публиковалось. Примечание: в начале работы Mac кратковременно сообщался как офлайн, повторное подключение прошло сразу. Search Console: sitemap уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL kalkulyator-dney.html: «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз — подтверждено «Отправлен запрос на индексирование». Примечание: проект в ~/Desktop/Сайты и проекты/unit-converter (в задаче старый путь)."
+  },
+  {
+   "date": "2026-12-02T16:45 MSK",
+   "routine": "Масштабирование (вручную по поручению Азамата)",
+   "result": "SEO по всем страницам (OG/Twitter с og-image.png, BreadcrumbList, хлебные крошки, блок «Другие калькуляторы», robots.txt), 3 новые страницы (граммы в стакане и ложке, часовые пояса России, калькулятор НДС), sitemap на 10 URL, коммиты 22242b9 и 375100a. После новой страницы запускать python3 tools/seo-sync.py. Анонсы — черновики social-drafts/2026-12-02-extra.md, ничего не публиковалось. План: growth-plan.md."
   }
  ]
 }

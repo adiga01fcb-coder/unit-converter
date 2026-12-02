@@ -20,7 +20,15 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/rimskie-cifry.html">
-  <meta property="og:image" content="favicon.svg">
+  <meta property="og:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <meta property="og:site_name" content="Конвертер единиц">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Римские цифры: перевод чисел в обе стороны">
+  <meta name="twitter:description" content="Калькулятор арабских и римских чисел, правила записи, таблица и века с годами. Без регистрации.">
+  <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
@@ -34,7 +42,11 @@
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "inLanguage": "ru",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
         "description": "Перевод арабских чисел в римские и обратно для чисел от 1 до 3999."
       },
       {
@@ -43,17 +55,43 @@
           {
             "@type": "Question",
             "name": "Как записать 2026 римскими цифрами?",
-            "acceptedAnswer": { "@type": "Answer", "text": "2026 = MMXXVI: MM (2000) + XX (20) + VI (6)." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2026 = MMXXVI: MM (2000) + XX (20) + VI (6)."
+            }
           },
           {
             "@type": "Question",
             "name": "Какие годы относятся к XIX веку?",
-            "acceptedAnswer": { "@type": "Answer", "text": "XIX век — это 19-й век, годы с 1801 по 1900 включительно." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "XIX век — это 19-й век, годы с 1801 по 1900 включительно."
+            }
           },
           {
             "@type": "Question",
             "name": "Почему 4 пишется как IV, а не IIII?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Меньшая цифра перед большей вычитается: IV = 5 − 1 = 4. Так же IX = 9, XL = 40, XC = 90, CD = 400, CM = 900." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Меньшая цифра перед большей вычитается: IV = 5 − 1 = 4. Так же IX = 9, XL = 40, XC = 90, CD = 400, CM = 900."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Римские цифры",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/rimskie-cifry.html"
           }
         ]
       }
@@ -71,6 +109,7 @@
       </a>
       <nav class="toc" aria-label="Содержание">
         <a href="index.html">На главную</a>
+        <a href="index.html#spravochnik">Все калькуляторы</a>
         <a href="#v-rimskie">В римские</a>
         <a href="#v-arabskie">В арабские</a>
         <a href="#pravila">Правила</a>
@@ -84,6 +123,14 @@
 
   <main id="osnovnoe">
     <div class="wrap">
+      <!-- bc:start -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Римские цифры</li>
+        </ol>
+      </nav>
+      <!-- bc:end -->
       <header class="hero" id="verh">
         <h1>Перевод чисел в римские цифры и обратно</h1>
         <p>Римскими цифрами до сих пор пишут века, номера глав и томов, циферблаты часов и годы в титрах. Введите обычное число от 1 до 3999 — калькулятор покажет римскую запись с разбором по разрядам. Работает и в обратную сторону.</p>
@@ -170,6 +217,23 @@
         <p><strong>Почему на часах вместо IV часто стоит IIII?</strong> Это давняя часовая традиция, ради симметрии циферблата. В текстах правильная запись — IV.</p>
         <p><strong>Как записать числа больше 3999?</strong> Раньше над знаком ставили черту, которая умножала его на 1000: V с чертой = 5000. На клавиатуре так не напечатать, поэтому калькулятор работает в классическом диапазоне 1–3999.</p>
       </section>
+
+      <!-- related:start -->
+      <section class="card related" id="drugie-kalkulyatory">
+        <h2>Другие калькуляторы и таблицы</h2>
+        <ul>
+          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>
+          <li><a href="razmery-obuvi.html">Размеры обуви</a></li>
+          <li><a href="kalkulyator-imt.html">Калькулятор ИМТ</a></li>
+          <li><a href="kalkulyator-procentov.html">Калькулятор процентов</a></li>
+          <li><a href="diagonal-televizora.html">Диагональ телевизора</a></li>
+          <li><a href="kalkulyator-dney.html">Дни между датами</a></li>
+          <li><a href="skolko-gramm-v-stakane.html">Граммы в стакане и ложке</a></li>
+          <li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a></li>
+          <li><a href="kalkulyator-nds.html">Калькулятор НДС</a></li>
+        </ul>
+      </section>
+      <!-- related:end -->
 
       <footer class="site-footer">
         <p><a href="index.html">На главную: конвертер единиц</a></p>

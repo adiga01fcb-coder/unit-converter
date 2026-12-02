@@ -20,7 +20,15 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-imt.html">
-  <meta property="og:image" content="favicon.svg">
+  <meta property="og:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <meta property="og:site_name" content="Конвертер единиц">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор ИМТ: индекс массы тела по росту и весу">
+  <meta name="twitter:description" content="ИМТ = вес, кг / рост, м². Калькулятор, классификация ВОЗ и таблица нормального веса по росту, без регистрации.">
+  <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
@@ -35,7 +43,11 @@
         "applicationCategory": "HealthApplication",
         "operatingSystem": "Any",
         "inLanguage": "ru",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
         "description": "Расчёт индекса массы тела по росту и весу с классификацией ВОЗ и таблицей нормального веса."
       },
       {
@@ -44,17 +56,43 @@
           {
             "@type": "Question",
             "name": "Как рассчитать ИМТ?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Разделите вес в килограммах на квадрат роста в метрах: ИМТ = вес / рост². Например, 70 кг при росте 1,75 м: 70 / (1,75 × 1,75) = 70 / 3,0625 ≈ 22,9." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Разделите вес в килограммах на квадрат роста в метрах: ИМТ = вес / рост². Например, 70 кг при росте 1,75 м: 70 / (1,75 × 1,75) = 70 / 3,0625 ≈ 22,9."
+            }
           },
           {
             "@type": "Question",
             "name": "Какой ИМТ считается нормальным?",
-            "acceptedAnswer": { "@type": "Answer", "text": "По классификации ВОЗ для взрослых нормальная масса тела соответствует ИМТ от 18,5 до 24,9. От 25 до 29,9 — избыточная масса тела, от 30 — ожирение." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "По классификации ВОЗ для взрослых нормальная масса тела соответствует ИМТ от 18,5 до 24,9. От 25 до 29,9 — избыточная масса тела, от 30 — ожирение."
+            }
           },
           {
             "@type": "Question",
             "name": "Подходит ли ИМТ для детей и спортсменов?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Нет. Для детей и подростков ИМТ оценивают по возрастным центильным таблицам ВОЗ. У спортсменов с большой мышечной массой ИМТ может быть завышен, у пожилых — занижен. Это скрининговый показатель, а не диагноз." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Нет. Для детей и подростков ИМТ оценивают по возрастным центильным таблицам ВОЗ. У спортсменов с большой мышечной массой ИМТ может быть завышен, у пожилых — занижен. Это скрининговый показатель, а не диагноз."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Калькулятор ИМТ",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-imt.html"
           }
         ]
       }
@@ -72,6 +110,7 @@
       </a>
       <nav class="toc" aria-label="Содержание">
         <a href="index.html">На главную</a>
+        <a href="index.html#spravochnik">Все калькуляторы</a>
         <a href="#kalkulyator">Калькулятор</a>
         <a href="#klassifikatsiya">Классификация ВОЗ</a>
         <a href="#tablitsa">Таблица веса</a>
@@ -83,6 +122,14 @@
 
   <main id="osnovnoe">
     <div class="wrap">
+      <!-- bc:start -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Калькулятор ИМТ</li>
+        </ol>
+      </nav>
+      <!-- bc:end -->
       <header class="hero" id="verh">
         <h1>Калькулятор ИМТ — индекс массы тела</h1>
         <p>Введите рост и вес, чтобы узнать индекс массы тела, его категорию по классификации ВОЗ и диапазон нормального веса для вашего роста. Считается в браузере, без регистрации.</p>
@@ -176,6 +223,23 @@
         <p><strong>Как оценить ИМТ ребёнка?</strong> Для детей и подростков ИМТ сравнивают с возрастными и половыми центилями ВОЗ, взрослые границы 18,5 и 25 к ним не применяются.</p>
         <p class="note">ИМТ — скрининговый показатель. Решения о диете и лечении принимайте вместе с врачом.</p>
       </section>
+
+      <!-- related:start -->
+      <section class="card related" id="drugie-kalkulyatory">
+        <h2>Другие калькуляторы и таблицы</h2>
+        <ul>
+          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>
+          <li><a href="razmery-obuvi.html">Размеры обуви</a></li>
+          <li><a href="kalkulyator-procentov.html">Калькулятор процентов</a></li>
+          <li><a href="diagonal-televizora.html">Диагональ телевизора</a></li>
+          <li><a href="rimskie-cifry.html">Римские цифры</a></li>
+          <li><a href="kalkulyator-dney.html">Дни между датами</a></li>
+          <li><a href="skolko-gramm-v-stakane.html">Граммы в стакане и ложке</a></li>
+          <li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a></li>
+          <li><a href="kalkulyator-nds.html">Калькулятор НДС</a></li>
+        </ul>
+      </section>
+      <!-- related:end -->
 
       <footer class="site-footer">
         <p><a href="index.html">На главную: конвертер единиц</a></p>

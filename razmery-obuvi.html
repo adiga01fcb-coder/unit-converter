@@ -20,7 +20,15 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/razmery-obuvi.html">
-  <meta property="og:image" content="favicon.svg">
+  <meta property="og:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <meta property="og:site_name" content="Конвертер единиц">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Таблица размеров обуви: RU, EU, US, UK">
+  <meta name="twitter:description" content="Перевод российских, европейских, английских и американских размеров обуви по длине стопы. Калькулятор и таблица, без регистрации.">
+  <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
@@ -34,7 +42,11 @@
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "inLanguage": "ru",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
         "description": "Калькулятор и таблица размеров обуви: длина стопы, российский метрический размер, EU, UK, США."
       },
       {
@@ -73,6 +85,23 @@
             }
           }
         ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Размеры обуви",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/razmery-obuvi.html"
+          }
+        ]
       }
     ]
   }
@@ -88,6 +117,7 @@
       </a>
       <nav class="toc" aria-label="Содержание">
         <a href="index.html">На главную</a>
+        <a href="index.html#spravochnik">Все калькуляторы</a>
         <a href="#kalkulyator">Калькулятор</a>
         <a href="#tablitsa">Таблица</a>
         <a href="#kak-izmerit">Как измерить</a>
@@ -98,6 +128,14 @@
 
   <main id="osnovnoe">
     <div class="wrap">
+      <!-- bc:start -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Размеры обуви</li>
+        </ol>
+      </nav>
+      <!-- bc:end -->
       <header class="hero" id="verh">
         <h1>Таблица размеров обуви</h1>
         <p>Перевод длины стопы в российский метрический размер, европейский (EU), английский (UK) и американский (США, мужской и женский). Считается в браузере, без регистрации.</p>
@@ -202,6 +240,23 @@
         <p><strong>Почему RU и EU не совпадают?</strong> Это разные шкалы. Метрический размер — длина стопы в сантиметрах, европейский — длина колодки в парижских точках. При стопе 25 см EU будет около 40. Если продавец называет «русским» число вроде 40, скорее всего, перед вами европейский размер.</p>
         <p><strong>Можно ли заказывать обувь только по этой таблице?</strong> Таблица — ориентир по длине. Форма колодки, подъём и полнота у брендов разные, поэтому перед покупкой сверяйтесь с сантиметровой таблицей производителя и отзывами о посадке.</p>
       </section>
+
+      <!-- related:start -->
+      <section class="card related" id="drugie-kalkulyatory">
+        <h2>Другие калькуляторы и таблицы</h2>
+        <ul>
+          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>
+          <li><a href="kalkulyator-imt.html">Калькулятор ИМТ</a></li>
+          <li><a href="kalkulyator-procentov.html">Калькулятор процентов</a></li>
+          <li><a href="diagonal-televizora.html">Диагональ телевизора</a></li>
+          <li><a href="rimskie-cifry.html">Римские цифры</a></li>
+          <li><a href="kalkulyator-dney.html">Дни между датами</a></li>
+          <li><a href="skolko-gramm-v-stakane.html">Граммы в стакане и ложке</a></li>
+          <li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a></li>
+          <li><a href="kalkulyator-nds.html">Калькулятор НДС</a></li>
+        </ul>
+      </section>
+      <!-- related:end -->
 
       <footer class="site-footer">
         <p><a href="index.html">На главную: конвертер единиц</a></p>

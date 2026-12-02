@@ -20,7 +20,15 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-procentov.html">
-  <meta property="og:image" content="favicon.svg">
+  <meta property="og:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <meta property="og:site_name" content="Конвертер единиц">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор процентов: от числа, прибавить, вычесть, изменение">
+  <meta name="twitter:description" content="Четыре калькулятора процентов с формулами и примерами, таблица перевода процентов в дроби. Без регистрации.">
+  <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
@@ -34,7 +42,11 @@
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "inLanguage": "ru",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
         "description": "Процент от числа, доля в процентах, прибавление и вычитание процента, изменение в процентах."
       },
       {
@@ -43,17 +55,43 @@
           {
             "@type": "Question",
             "name": "Как найти процент от числа?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Умножьте число на процент и разделите на 100. Например, 15% от 2400: 2400 × 15 / 100 = 360." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Умножьте число на процент и разделите на 100. Например, 15% от 2400: 2400 × 15 / 100 = 360."
+            }
           },
           {
             "@type": "Question",
             "name": "Как узнать, сколько процентов одно число составляет от другого?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Разделите часть на целое и умножьте на 100. Например, 45 от 180: 45 / 180 × 100 = 25%." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Разделите часть на целое и умножьте на 100. Например, 45 от 180: 45 / 180 × 100 = 25%."
+            }
           },
           {
             "@type": "Question",
             "name": "Почему после скидки 20% и наценки 20% цена не возвращается?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Проценты считаются от разных баз. 1000 − 20% = 800, а 800 + 20% = 960. Чтобы вернуться к 1000, нужно прибавить 25%." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Проценты считаются от разных баз. 1000 − 20% = 800, а 800 + 20% = 960. Чтобы вернуться к 1000, нужно прибавить 25%."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Калькулятор процентов",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-procentov.html"
           }
         ]
       }
@@ -71,6 +109,7 @@
       </a>
       <nav class="toc" aria-label="Содержание">
         <a href="index.html">На главную</a>
+        <a href="index.html#spravochnik">Все калькуляторы</a>
         <a href="#ot-chisla">Процент от числа</a>
         <a href="#dolya">Доля в %</a>
         <a href="#pribavit">Прибавить / вычесть</a>
@@ -83,6 +122,14 @@
 
   <main id="osnovnoe">
     <div class="wrap">
+      <!-- bc:start -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Калькулятор процентов</li>
+        </ol>
+      </nav>
+      <!-- bc:end -->
       <header class="hero" id="verh">
         <h1>Калькулятор процентов онлайн</h1>
         <p>Четыре самых частых расчёта с процентами: процент от числа, какую долю одно число составляет от другого, прибавление или вычитание процента и изменение величины в процентах. Под каждым калькулятором — формула, по которой он считает.</p>
@@ -188,6 +235,23 @@
         <p><strong>Почему скидка 20%, а потом наценка 20% не возвращают цену?</strong> Второй процент берётся от уже уменьшенной суммы: 1000 → 800 → 960. Чтобы вернуться с 800 к 1000, нужно прибавить 25%.</p>
         <p><strong>Чем процент отличается от процентного пункта?</strong> Если ставка выросла с 10% до 12%, она выросла на 2 процентных пункта, но на 20% в относительном выражении (2 / 10 × 100).</p>
       </section>
+
+      <!-- related:start -->
+      <section class="card related" id="drugie-kalkulyatory">
+        <h2>Другие калькуляторы и таблицы</h2>
+        <ul>
+          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>
+          <li><a href="razmery-obuvi.html">Размеры обуви</a></li>
+          <li><a href="kalkulyator-imt.html">Калькулятор ИМТ</a></li>
+          <li><a href="diagonal-televizora.html">Диагональ телевизора</a></li>
+          <li><a href="rimskie-cifry.html">Римские цифры</a></li>
+          <li><a href="kalkulyator-dney.html">Дни между датами</a></li>
+          <li><a href="skolko-gramm-v-stakane.html">Граммы в стакане и ложке</a></li>
+          <li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a></li>
+          <li><a href="kalkulyator-nds.html">Калькулятор НДС</a></li>
+        </ul>
+      </section>
+      <!-- related:end -->
 
       <footer class="site-footer">
         <p><a href="index.html">На главную: конвертер единиц</a></p>

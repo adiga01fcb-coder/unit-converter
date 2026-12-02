@@ -75,6 +75,36 @@
     "commit": "d42f17d",
     "status": "ok, kalkulyator-dney.html и sitemap.xml (с новой страницей) отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~03:00 MSK), опубликованная страница совпадает с исходником, на опубликованной главной есть ссылка на страницу и тег google-site-verification"
    }
+  },
+  {
+   "date": "2026-12-02",
+   "topic": "Сколько грамм в стакане и ложке",
+   "file": "skolko-gramm-v-stakane.html",
+   "url": "https://adiga01fcb-coder.github.io/unit-converter/skolko-gramm-v-stakane.html",
+   "socialDraft": "social-drafts/2026-12-02-extra.md",
+   "published": {
+    "status": "pending"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "topic": "Часовые пояса России: время и разница с Москвой",
+   "file": "chasovye-poyasa-rossii.html",
+   "url": "https://adiga01fcb-coder.github.io/unit-converter/chasovye-poyasa-rossii.html",
+   "socialDraft": "social-drafts/2026-12-02-extra.md",
+   "published": {
+    "status": "pending"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "topic": "Калькулятор НДС",
+   "file": "kalkulyator-nds.html",
+   "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-nds.html",
+   "socialDraft": "social-drafts/2026-12-02-extra.md",
+   "published": {
+    "status": "pending"
+   }
   }
  ],
  "searchConsole": {

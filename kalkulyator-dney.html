@@ -20,7 +20,15 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-dney.html">
-  <meta property="og:image" content="favicon.svg">
+  <meta property="og:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <meta property="og:site_name" content="Конвертер единиц">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор дней между датами">
+  <meta name="twitter:description" content="Сколько дней между датами, рабочие дни пн–пт, дата через N дней, дни в месяцах. Без регистрации.">
+  <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
@@ -34,7 +42,11 @@
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "inLanguage": "ru",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
         "description": "Количество дней, недель и рабочих дней между двумя датами, прибавление и вычитание дней из даты."
       },
       {
@@ -43,17 +55,43 @@
           {
             "@type": "Question",
             "name": "Сколько дней в 2026 году?",
-            "acceptedAnswer": { "@type": "Answer", "text": "365 дней: 2026 год не високосный. Ближайший високосный год — 2028, в нём 366 дней." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "365 дней: 2026 год не високосный. Ближайший високосный год — 2028, в нём 366 дней."
+            }
           },
           {
             "@type": "Question",
             "name": "Нужно ли считать последний день?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Обычная разница дат не включает последний день: с 1 по 10 число проходит 9 дней. Если нужно число календарных дней периода (отпуск, аренда), включая обе даты, прибавьте 1 — получится 10." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Обычная разница дат не включает последний день: с 1 по 10 число проходит 9 дней. Если нужно число календарных дней периода (отпуск, аренда), включая обе даты, прибавьте 1 — получится 10."
+            }
           },
           {
             "@type": "Question",
             "name": "Какая дата будет через 100 дней после 2 декабря 2026 года?",
-            "acceptedAnswer": { "@type": "Answer", "text": "12 марта 2027 года (пятница)." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "12 марта 2027 года (пятница)."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Дни между датами",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-dney.html"
           }
         ]
       }
@@ -71,6 +109,7 @@
       </a>
       <nav class="toc" aria-label="Содержание">
         <a href="index.html">На главную</a>
+        <a href="index.html#spravochnik">Все калькуляторы</a>
         <a href="#mezhdu-datami">Между датами</a>
         <a href="#plyus-dni">Дата через N дней</a>
         <a href="#kak-schitat">Как считать</a>
@@ -83,6 +122,14 @@
 
   <main id="osnovnoe">
     <div class="wrap">
+      <!-- bc:start -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Дни между датами</li>
+        </ol>
+      </nav>
+      <!-- bc:end -->
       <header class="hero" id="verh">
         <h1>Калькулятор дней между датами</h1>
         <p>Сколько дней прошло с какого-то события, сколько осталось до отпуска или дедлайна, какое число будет через 90 дней — всё это считается за секунду. Введите даты в формате ДД.ММ.ГГГГ: калькулятор покажет дни, недели, месяцы и рабочие дни с понедельника по пятницу.</p>
@@ -167,6 +214,23 @@
         <p><strong>Сколько рабочих дней в периоде?</strong> Калькулятор считает дни с понедельника по пятницу. Официальный производственный календарь ещё учитывает праздники и переносы выходных, поэтому для расчёта зарплаты или отпускных сверьтесь с ним.</p>
         <p><strong>Как посчитать свой возраст в днях?</strong> Введите дату рождения как начальную и сегодняшнюю дату как конечную — кнопка «Конец — сегодня» подставит её сама.</p>
       </section>
+
+      <!-- related:start -->
+      <section class="card related" id="drugie-kalkulyatory">
+        <h2>Другие калькуляторы и таблицы</h2>
+        <ul>
+          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>
+          <li><a href="razmery-obuvi.html">Размеры обуви</a></li>
+          <li><a href="kalkulyator-imt.html">Калькулятор ИМТ</a></li>
+          <li><a href="kalkulyator-procentov.html">Калькулятор процентов</a></li>
+          <li><a href="diagonal-televizora.html">Диагональ телевизора</a></li>
+          <li><a href="rimskie-cifry.html">Римские цифры</a></li>
+          <li><a href="skolko-gramm-v-stakane.html">Граммы в стакане и ложке</a></li>
+          <li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a></li>
+          <li><a href="kalkulyator-nds.html">Калькулятор НДС</a></li>
+        </ul>
+      </section>
+      <!-- related:end -->
 
       <footer class="site-footer">
         <p><a href="index.html">На главную: конвертер единиц</a></p>

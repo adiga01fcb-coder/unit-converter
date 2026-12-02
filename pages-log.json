@@ -120,7 +120,13 @@
    "topic": "Калькулятор возраста: сколько мне лет",
    "file": "kalkulyator-vozrasta.html",
    "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vozrasta.html",
-   "socialDraft": "social-drafts/2026-12-03.md"
+   "socialDraft": "social-drafts/2026-12-03.md",
+   "published": {
+    "commit": "8ad6de9",
+    "status": "ok, страница, sitemap.xml (11 URL), главная, robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (сборка pages-build-deployment success, проверено 2026-12-03 ~02:55 MSK)"
+   },
+   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261203-024958.tar.gz",
+   "checks": "HTML (теги сбалансированы) на всех 11 страницах, JSON-LD валиден, node --check 21 inline-скрипта без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 11 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте и совпадает с бэкапом (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw); расчёт возраста сверен с python dateutil.relativedelta на 8041 паре дат, включая 29 февраля и 31-е числа (0 расхождений): годы/месяцы/дни, всего дней и недель, дни до дня рождения, день недели"
   }
  ],
  "searchConsole": {
@@ -170,6 +176,11 @@
    "date": "2026-12-02T16:45 MSK",
    "routine": "Масштабирование (вручную по поручению Азамата)",
    "result": "SEO по всем страницам (OG/Twitter с og-image.png, BreadcrumbList, хлебные крошки, блок «Другие калькуляторы», robots.txt), 3 новые страницы (граммы в стакане и ложке, часовые пояса России, калькулятор НДС), sitemap на 10 URL, коммиты 22242b9 и 375100a. После новой страницы запускать python3 tools/seo-sync.py. Анонсы — черновики social-drafts/2026-12-02-extra.md, ничего не публиковалось. План: growth-plan.md."
+  },
+  {
+   "date": "2026-12-03T02:55 MSK",
+   "routine": "Ночная публикация",
+   "result": "Добавлена и опубликована страница «Калькулятор возраста: сколько мне лет» (kalkulyator-vozrasta.html): точный возраст в годах, месяцах и днях на любую дату, всего месяцев, недель и дней, дни до следующего дня рождения, день недели рождения, таблица возраста по году рождения, 4 вопроса (FAQPage). URL: https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vozrasta.html. Коммит 8ad6de9 «Новая страница: Калькулятор возраста». tools/seo-sync.py: ссылка в навигации и «Справочнике» главной, блок «Другие калькуляторы» на всех страницах, хлебные крошки, sitemap.xml на 11 URL; в seo-sync.py добавлены короткое название и описание новой страницы, в tests/pages-jsdom-check.mjs — самопроверка __ageSelfTest. Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261203-024958.tar.gz. Проверки: HTML (теги сбалансированы) на всех 11 страницах, JSON-LD валиден, node --check 21 inline-скрипта без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 11 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте и совпадает с бэкапом (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw); расчёт возраста сверен с python dateutil.relativedelta на 8041 паре дат, включая 29 февраля и 31-е числа (0 расхождений): годы/месяцы/дни, всего дней и недель, дни до дня рождения, день недели. HTTP: страница 200 (через ~35 с после пуша), sitemap.xml 200 (содержит новый URL), главная 200, robots.txt 200, og-image.png 200. growth-plan.md: пункт 1 отмечен как сделанный. Черновик анонса (Telegram 630 симв., X 203 симв. с t.co): social-drafts/2026-12-03.md, ничего не публиковалось. Search Console: ожидает проверки URL."
   }
  ]
 }

@@ -19,7 +19,7 @@ SHORT = {  # короткие названия для хлебных кроше�
     'kalkulyator-procentov.html': 'Калькулятор процентов', 'diagonal-televizora.html': 'Диагональ телевизора',
     'rimskie-cifry.html': 'Римские цифры', 'kalkulyator-dney.html': 'Дни между датами',
     'skolko-gramm-v-stakane.html': 'Граммы в стакане и ложке', 'chasovye-poyasa-rossii.html': 'Часовые пояса России',
-    'kalkulyator-nds.html': 'Калькулятор НДС',
+    'kalkulyator-nds.html': 'Калькулятор НДС', 'kalkulyator-vozrasta.html': 'Калькулятор возраста',
 }
 def short(f, topic): return SHORT.get(f, topic)
 
@@ -105,6 +105,7 @@ HANDBOOK = {
     'skolko-gramm-v-stakane.html': '<li><a href="skolko-gramm-v-stakane.html">Сколько грамм в стакане и ложке</a> — таблица муки, сахара, молока, масла, крупы и соли в столовой и чайной ложке, стаканах 200 и 250 мл, калькулятор кулинарных мер.</li>',
     'chasovye-poyasa-rossii.html': '<li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a> — время в городах сейчас, разница с Москвой, перевод времени между городами и таблица 11 часовых поясов.</li>',
     'kalkulyator-nds.html': '<li><a href="kalkulyator-nds.html">Калькулятор НДС</a> — начислить или выделить НДС по ставкам 22 %, 10 %, 7 %, 5 %, 0 % и 20 %, формулы и таблица сумм.</li>',
+    'kalkulyator-vozrasta.html': '<li><a href="kalkulyator-vozrasta.html">Калькулятор возраста</a> — сколько лет, месяцев и дней по дате рождения, прожитые дни и недели, дни до следующего дня рождения, таблица возраста по году рождения.</li>',
 }
 def index_handbook():
     p = ROOT + 'index.html'

@@ -114,6 +114,13 @@
    },
    "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-163149.tar.gz",
    "checks": "HTML (теги сбалансированы), JSON-LD валиден, jsdom без ошибок консоли и без битых внутренних ссылок на всех 10 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте; НДС сверен с Decimal (22/122), кулинарные меры по плотностям из conversions.js, перевод времени сверен с zoneinfo на 374 случаях (0 расхождений)"
+  },
+  {
+   "date": "2026-12-03",
+   "topic": "Калькулятор возраста: сколько мне лет",
+   "file": "kalkulyator-vozrasta.html",
+   "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vozrasta.html",
+   "socialDraft": "social-drafts/2026-12-03.md"
   }
  ],
  "searchConsole": {

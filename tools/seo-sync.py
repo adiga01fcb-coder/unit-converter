@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Идемпотентная SEO-синхронизация сайта: Open Graph/Twitter, хлебные крошки,
+BreadcrumbList, блок «Другие калькуляторы», навигация, sitemap.xml.
+Запуск из корня проекта: python3 tools/seo-sync.py
+Список страниц берётся из pages-log.json (поле pages: file, topic, date).
+Тег google-site-verification в index.html не трогается (скрипт проверяет, что он на месте)."""
+import json, re, sys, os, datetime
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + os.sep
+BASE = 'https://adiga01fcb-coder.github.io/unit-converter/'
+OG_IMG = BASE + 'og-image.png'
+GSV = '<meta name="google-site-verification" content="ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw" />'
+TODAY = datetime.date.today().isoformat()
+
+log = json.load(open(ROOT + 'pages-log.json', encoding='utf8'))
+PAGES = [(p['file'], p['topic'], p['date']) for p in log['pages']]
+SHORT = {  # короткие названия для хлебных крошек и ссылок
+    'razmery-obuvi.html': 'Размеры обуви', 'kalkulyator-imt.html': 'Калькулятор ИМТ',
+    'kalkulyator-procentov.html': 'Калькулятор процентов', 'diagonal-televizora.html': 'Диагональ телевизора',
+    'rimskie-cifry.html': 'Римские цифры', 'kalkulyator-dney.html': 'Дни между датами',
+    'skolko-gramm-v-stakane.html': 'Граммы в стакане и ложке', 'chasovye-poyasa-rossii.html': 'Часовые пояса России',
+    'kalkulyator-nds.html': 'Калькулятор НДС',
+}
+def short(f, topic): return SHORT.get(f, topic)
+
+def sub_once(s, old, new):
+    assert s.count(old) == 1, (old, s.count(old))
+    return s.replace(old, new)
+
+def process(fname):
+    path = ROOT + fname
+    s = open(path, encoding='utf8').read()
+    orig = s
+    is_index = fname == 'index.html'
+    title = re.search(r'<meta property="og:title" content="(.*?)">', s).group(1)
+    desc = re.search(r'<meta property="og:description" content="(.*?)">', s).group(1)
+    # --- Open Graph / Twitter
+    s = s.replace('<meta property="og:image" content="favicon.svg">', f'<meta property="og:image" content="{OG_IMG}">')
+    extra = ''
+    if 'og:site_name' not in s:
+        extra += '  <meta property="og:site_name" content="Конвертер единиц">\n'
+    if 'og:image:width' not in s:
+        extra += ('  <meta property="og:image:width" content="1200">\n  <meta property="og:image:height" content="630">\n'
+                  '  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">\n')
+    if 'twitter:card' not in s:
+        extra += (f'  <meta name="twitter:card" content="summary_large_image">\n  <meta name="twitter:title" content="{title}">\n'
+                  f'  <meta name="twitter:description" content="{desc}">\n  <meta name="twitter:image" content="{OG_IMG}">\n')
+    if extra:
+        m = re.search(r'  <meta property="og:image" content="[^"]*">\n', s)
+        s = s[:m.end()] + extra + s[m.end():]
+    # --- JSON-LD
+    m = re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)', s, re.S)
+    ld = json.loads(m.group(2))
+    graph = ld['@graph']
+    types = [x['@type'] for x in graph]
+    url = BASE + ('' if is_index else fname)
+    if is_index and 'WebSite' not in types:
+        graph.append({"@type": "WebSite", "name": "Конвертер единиц", "url": BASE, "inLanguage": "ru"})
+    if not is_index and 'BreadcrumbList' not in types:
+        topic = [t for f, t, d in PAGES if f == fname][0]
+        graph.append({"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Главная", "item": BASE},
+            {"@type": "ListItem", "position": 2, "name": short(fname, topic), "item": url}]})
+    new_ld = json.dumps(ld, ensure_ascii=False, indent=2)
+    new_ld = '\n'.join('  ' + l for l in new_ld.split('\n'))
+    s = s[:m.start(2)] + '\n' + new_ld + '\n  ' + s[m.end(2):]
+    if not is_index:
+        # --- навигация: ссылка на полный список
+        if 'href="index.html#spravochnik"' not in s:
+            s = sub_once(s, '        <a href="index.html">На главную</a>\n', '        <a href="index.html">На главную</a>\n        <a href="index.html#spravochnik">Все калькуляторы</a>\n')
+        # --- хлебные крошки
+        topic = [t for f, t, d in PAGES if f == fname][0]
+        bc = ('      <!-- bc:start -->\n      <nav class="breadcrumbs" aria-label="Хлебные крошки">\n        <ol>\n'
+              '          <li><a href="index.html">Главная</a></li>\n'
+              f'          <li aria-current="page">{short(fname, topic)}</li>\n        </ol>\n      </nav>\n      <!-- bc:end -->\n')
+        if '<!-- bc:start -->' in s:
+            s = re.sub(r'      <!-- bc:start -->.*?<!-- bc:end -->\n', lambda _: bc, s, flags=re.S)
+        else:
+            s = sub_once(s, '    <div class="wrap">\n      <header class="hero" id="verh">', '    <div class="wrap">\n' + bc + '      <header class="hero" id="verh">')
+        # --- блок «Другие калькуляторы»
+        items = ['          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>\n']
+        for f, t, d in PAGES:
+            if f != fname:
+                items.append(f'          <li><a href="{f}">{short(f, t)}</a></li>\n')
+        rel = ('      <!-- related:start -->\n      <section class="card related" id="drugie-kalkulyatory">\n        <h2>Другие калькуляторы и таблицы</h2>\n        <ul>\n'
+               + ''.join(items) + '        </ul>\n      </section>\n      <!-- related:end -->\n\n')
+        if '<!-- related:start -->' in s:
+            s = re.sub(r'      <!-- related:start -->.*?<!-- related:end -->\n\n', lambda _: rel, s, flags=re.S)
+        else:
+            s = sub_once(s, '      <footer class="site-footer">', rel + '      <footer class="site-footer">')
+    else:
+        # --- главная: навигация и справочник для новых страниц
+        for f, t, d in PAGES:
+            if f'href="{f}"' not in s.split('<main')[0]:
+                s = sub_once(s, '        <a href="kalkulyator-dney.html">Дни между датами</a>\n', '        <a href="kalkulyator-dney.html">Дни между датами</a>\n' + f'        <a href="{f}">{short(f, t)}</a>\n') if f not in ('kalkulyator-dney.html',) else s
+        s = s.replace('<p>Сайт локальный, никуда не публиковался. Откройте файл <code>index.html</code> в браузере — интернет не нужен.</p>',
+                      '<p>Бесплатный конвертер единиц и онлайн-калькуляторы. Все расчёты выполняются в браузере, регистрация не нужна.</p>')
+    assert (GSV in s) == (is_index), fname
+    if s != orig:
+        open(path, 'w', encoding='utf8').write(s)
+        return True
+    return False
+
+HANDBOOK = {
+    'skolko-gramm-v-stakane.html': '<li><a href="skolko-gramm-v-stakane.html">Сколько грамм в стакане и ложке</a> — таблица муки, сахара, молока, масла, крупы и соли в столовой и чайной ложке, стаканах 200 и 250 мл, калькулятор кулинарных мер.</li>',
+    'chasovye-poyasa-rossii.html': '<li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a> — время в городах сейчас, разница с Москвой, перевод времени между городами и таблица 11 часовых поясов.</li>',
+    'kalkulyator-nds.html': '<li><a href="kalkulyator-nds.html">Калькулятор НДС</a> — начислить или выделить НДС по ставкам 22 %, 10 %, 7 %, 5 %, 0 % и 20 %, формулы и таблица сумм.</li>',
+}
+def index_handbook():
+    p = ROOT + 'index.html'
+    s = open(p, encoding='utf8').read()
+    for f, li in HANDBOOK.items():
+        if f in [x[0] for x in PAGES] and f'<li><a href="{f}">' not in s:
+            s = sub_once(s, '        </ul>\n      </section>\n\n      <footer class="site-footer">', '          ' + li + '\n        </ul>\n      </section>\n\n      <footer class="site-footer">')
+    assert GSV in s
+    open(p, 'w', encoding='utf8').write(s)
+
+def sitemap():
+    lm = {}
+    old = open(ROOT + 'sitemap.xml', encoding='utf8').read()
+    for loc, d in re.findall(r'<loc>(.*?)</loc>\s*<lastmod>(.*?)</lastmod>', old):
+        lm[loc] = d
+    urls = [(BASE, TODAY)] + [(BASE + f, d if BASE + f in lm else d) for f, t, d in PAGES]
+    out = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    for u, d in urls:
+        d = TODAY if os.environ.get('SEO_TOUCH_ALL') else lm.get(u, d)
+        if u == BASE: d = max(d, lm.get(BASE, d))
+        out += f'  <url>\n    <loc>{u}</loc>\n    <lastmod>{d}</lastmod>\n  </url>\n'
+    out += '</urlset>\n'
+    open(ROOT + 'sitemap.xml', 'w', encoding='utf8').write(out)
+
+if __name__ == '__main__':
+    files = ['index.html'] + [f for f, t, d in PAGES]
+    for f in files:
+        print(f, 'changed' if process(f) else 'same')
+    index_handbook()
+    # главная: ссылки в навигации для новых страниц (после process, т.к. нужны href)
+    sitemap()
+    print('done')

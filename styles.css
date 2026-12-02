@@ -456,3 +456,51 @@ select {
     grid-template-columns: 1fr 1fr 1fr;
   }
 }
+
+/* Хлебные крошки и блок «Другие калькуляторы» */
+.breadcrumbs {
+  padding: 1rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.breadcrumbs ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0;
+}
+
+.breadcrumbs li + li::before {
+  content: "›";
+  margin: 0 0.5rem;
+  color: var(--muted);
+}
+
+.related ul {
+  list-style: none;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.5rem;
+}
+
+.related li a {
+  display: block;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.related li a:hover,
+.related li a:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  outline: none;
+}

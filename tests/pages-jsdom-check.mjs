@@ -1,0 +1,32 @@
+// Проверка страниц в jsdom: нет ошибок консоли, один h1, нет битых внутренних ссылок. Запуск: npm i jsdom && node tests/pages-jsdom-check.mjs
+import { JSDOM, VirtualConsole } from "jsdom";
+import fs from "fs";
+const dir = new URL("../", import.meta.url).pathname;
+const files = fs.readdirSync(dir).filter(f => f.endsWith(".html"));
+const out = {};
+let bad = 0;
+for (const f of files) {
+  const errs = [];
+  const vc = new VirtualConsole();
+  vc.on("error", m => errs.push(String(m)));
+  vc.on("jsdomError", e => { if (!/Could not load (script|link)|googletagmanager|NetworkError|ECONNREFUSED|ENOTFOUND|getaddrinfo/.test(String(e.message))) errs.push("jsdomError: " + e.message); });
+  const dom = await JSDOM.fromFile(dir + f, { runScripts: "dangerously", resources: "usable", url: "file://" + dir + f, virtualConsole: vc, pretendToBeVisual: true });
+  await new Promise(r => dom.window.addEventListener("load", r));
+  await new Promise(r => setTimeout(r, 600));
+  const d = dom.window.document, w = dom.window;
+  const o = { errs, h1: d.querySelectorAll("h1").length, bc: !!d.querySelector(".breadcrumbs"), related: d.querySelectorAll(".related li").length,
+    canon: d.querySelector('link[rel=canonical]')?.href, ogimg: d.querySelector('meta[property="og:image"]')?.content, tw: !!d.querySelector('meta[name="twitter:card"]'),
+    ld: [...d.querySelectorAll('script[type="application/ld+json"]')].map(s => JSON.parse(s.textContent)["@graph"].map(x => x["@type"]).join("+")).join("|") };
+  // все внутренние ссылки ведут на существующие файлы/якоря
+  const broken = [];
+  d.querySelectorAll("a[href]").forEach(a => { const h = a.getAttribute("href"); if (/^(https?:|mailto:)/.test(h)) return; const [file, hash] = h.split("#"); const target = file || f; if (!fs.existsSync(dir + target)) broken.push(h); else if (hash) { const tdoc = target === f ? d : new JSDOM(fs.readFileSync(dir + target, "utf8")).window.document; if (!tdoc.getElementById(hash)) broken.push(h); } });
+  o.broken = broken;
+  if (f === "skolko-gramm-v-stakane.html") o.self = w.__cookSelfTest(), o.main = d.querySelector("[data-k-main]").textContent;
+  if (f === "chasovye-poyasa-rossii.html") o.self = w.__tzSelfTest(), o.res = d.querySelector("[data-t-res]").textContent;
+  if (f === "kalkulyator-nds.html") o.self = w.__vatSelfTest(), o.main = d.querySelector("[data-n-main]").textContent;
+  if (f === "index.html") o.gsv = d.querySelector('meta[name="google-site-verification"]')?.content;
+  if (errs.length || broken.length || o.h1 !== 1) bad++;
+  out[f] = o; dom.window.close();
+}
+console.log(JSON.stringify(out, null, 1));
+console.log("PROBLEM FILES:", bad);

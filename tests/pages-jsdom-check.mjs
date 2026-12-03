@@ -25,6 +25,7 @@ for (const f of files) {
   if (f === "chasovye-poyasa-rossii.html") o.self = w.__tzSelfTest(), o.res = d.querySelector("[data-t-res]").textContent;
   if (f === "kalkulyator-nds.html") o.self = w.__vatSelfTest(), o.main = d.querySelector("[data-n-main]").textContent;
   if (f === "kalkulyator-vozrasta.html") o.self = w.__ageSelfTest(), o.main = d.querySelector("[data-v-main]").textContent;
+  if (f === "perevod-temperatury.html") o.self = w.__tempSelfTest(), o.main = d.querySelector("[data-tc-main]").textContent;
   if (f === "index.html") o.gsv = d.querySelector('meta[name="google-site-verification"]')?.content;
   if (errs.length || broken.length || o.h1 !== 1) bad++;
   out[f] = o; dom.window.close();

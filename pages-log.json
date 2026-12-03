@@ -127,6 +127,14 @@
    },
    "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261203-024958.tar.gz",
    "checks": "HTML (теги сбалансированы) на всех 11 страницах, JSON-LD валиден, node --check 21 inline-скрипта без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 11 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте и совпадает с бэкапом (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw); расчёт возраста сверен с python dateutil.relativedelta на 8041 паре дат, включая 29 февраля и 31-е числа (0 расхождений): годы/месяцы/дни, всего дней и недель, дни до дня рождения, день недели"
+  },
+  {
+   "date": "2026-12-04",
+   "topic": "Перевод температуры: Цельсий, Фаренгейт, Кельвин",
+   "file": "perevod-temperatury.html",
+   "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-temperatury.html",
+   "socialDraft": "social-drafts/2026-12-04.md",
+   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261204-025135.tar.gz"
   }
  ],
  "searchConsole": {

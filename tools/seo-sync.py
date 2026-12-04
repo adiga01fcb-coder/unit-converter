@@ -20,7 +20,7 @@ SHORT = {  # короткие названия для хлебных кроше�
     'rimskie-cifry.html': 'Римские цифры', 'kalkulyator-dney.html': 'Дни между датами',
     'skolko-gramm-v-stakane.html': 'Граммы в стакане и ложке', 'chasovye-poyasa-rossii.html': 'Часовые пояса России',
     'kalkulyator-nds.html': 'Калькулятор НДС', 'kalkulyator-vozrasta.html': 'Калькулятор возраста',
-    'perevod-temperatury.html': 'Перевод температуры',
+    'perevod-temperatury.html': 'Перевод температуры', 'perevod-dliny.html': 'Перевод длины',
 }
 def short(f, topic): return SHORT.get(f, topic)
 
@@ -108,6 +108,7 @@ HANDBOOK = {
     'kalkulyator-nds.html': '<li><a href="kalkulyator-nds.html">Калькулятор НДС</a> — начислить или выделить НДС по ставкам 22 %, 10 %, 7 %, 5 %, 0 % и 20 %, формулы и таблица сумм.</li>',
     'kalkulyator-vozrasta.html': '<li><a href="kalkulyator-vozrasta.html">Калькулятор возраста</a> — сколько лет, месяцев и дней по дате рождения, прожитые дни и недели, дни до следующего дня рождения, таблица возраста по году рождения.</li>',
     'perevod-temperatury.html': '<li><a href="perevod-temperatury.html">Перевод температуры</a> — градусы Цельсия в Фаренгейты и Кельвины и обратно, точные формулы, таблицы для погоды, температуры тела и духовки.</li>',
+    'perevod-dliny.html': '<li><a href="perevod-dliny.html">Перевод длины</a> — мили, футы, дюймы и ярды в километры, метры и сантиметры и обратно, рост в футах и дюймах, старорусские меры, точные коэффициенты и таблицы.</li>',
 }
 def index_handbook():
     p = ROOT + 'index.html'

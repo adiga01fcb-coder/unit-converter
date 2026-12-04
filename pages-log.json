@@ -140,6 +140,14 @@
     "status": "ok, страница, sitemap.xml (12 URL), главная отдают HTTP 200 на GitHub Pages (проверено 2026-12-04 ~03:00 MSK)"
    },
    "checks": "HTML (теги сбалансированы) на всех 12 страницах, JSON-LD валиден, node --check 23 inline-скриптов без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 12 страницах (служебный ._index.html от macOS не в счёт, в репозиторий не попадает), самопроверка __tempSelfTest: 20 °C = 68 °F = 293,15 K, 98,6 °F = 37 °C, 0 K = −273,15 °C = −459,67 °F, −40 °C = −40 °F, 350 °F = 176,67 °C; все 54 строки таблиц сверены с точными формулами (python Fraction, 0 расхождений); tests/test-conversions.js 87/87; google-site-verification на главной на месте (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw). Headless Chrome на box не запустился (таймаут 60 с), проверка в браузере выполнена через jsdom."
+  },
+  {
+   "date": "2026-12-05",
+   "topic": "Перевод длины: мили, футы, дюймы, ярды и километры",
+   "file": "perevod-dliny.html",
+   "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-dliny.html",
+   "socialDraft": "social-drafts/2026-12-05.md",
+   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261205-025410.tar.gz"
   }
  ],
  "searchConsole": {

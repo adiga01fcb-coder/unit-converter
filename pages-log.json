@@ -153,6 +153,14 @@
     "status": "ok, perevod-dliny.html 200, sitemap.xml 200 (13 URL, содержит новую страницу), главная 200 (ссылка на новую страницу и тег верификации на месте) через ~15 с после пуша"
    },
    "checks": "HTML (теги сбалансированы) на всех 13 страницах, JSON-LD валиден, node --check всех inline-скриптов, app.js и conversions.js без ошибок; jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 13 страницах, блок «Другие калькуляторы» 12 ссылок; самопроверка __lenSelfTest: 1 миля = 1,609344 км, 1 км = 0,621371 мили, 1 дюйм = 2,54 см, 6 футов = 1,8288 м, 1 ярд = 0,9144 м, морская миля = 1852 м, сажень = 7 футов, 5′11″ = 180,34 см, 180 см = 5′10,9″; все 83 строки таблиц сверены с точными определениями (python Fraction, 0 расхождений); tests/test-conversions.js 87/87; google-site-verification на главной на месте (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw)."
+  },
+  {
+   "date": "2026-12-06",
+   "topic": "Перевод веса: фунты, унции, стоуны и килограммы",
+   "file": "perevod-vesa.html",
+   "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-vesa.html",
+   "socialDraft": "social-drafts/2026-12-06.md",
+   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261206-025451.tar.gz"
   }
  ],
  "searchConsole": {

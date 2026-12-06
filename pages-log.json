@@ -1,243 +1,251 @@
 {
- "pages": [
-  {
-   "date": "2026-11-20",
-   "topic": "Таблица размеров обуви",
-   "file": "razmery-obuvi.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/razmery-obuvi.html",
-   "socialDraft": "social-drafts/2026-11-20.md",
-   "published": {
-    "commit": "844684a",
-    "status": "ok, page and sitemap.xml HTTP 200 on GitHub Pages"
-   }
+  "pages": [
+    {
+      "date": "2026-11-20",
+      "topic": "Таблица размеров обуви",
+      "file": "razmery-obuvi.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/razmery-obuvi.html",
+      "socialDraft": "social-drafts/2026-11-20.md",
+      "published": {
+        "commit": "844684a",
+        "status": "ok, page and sitemap.xml HTTP 200 on GitHub Pages"
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "topic": "Калькулятор ИМТ (индекс массы тела)",
+      "file": "kalkulyator-imt.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-imt.html",
+      "socialDraft": "social-drafts/2026-11-25.md",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261125-025257.tar.gz",
+      "checks": "HTML/JS синтаксис ok, sitemap.xml валиден, страница и главная загружаются в jsdom без ошибок консоли (headless Chrome на box завис при запуске, проверка заменена на jsdom), ИМТ 70 кг/175 см = 22,86 (метрика и 703,0696×фунты/дюймы² совпадают), google-site-verification на месте",
+      "published": {
+        "commit": "67e59f9",
+        "status": "ok, kalkulyator-imt.html и sitemap.xml отдают HTTP 200 на GitHub Pages (проверено 2026-11-25 ~03:03 MSK), новая страница есть в sitemap, google-site-verification на главной на месте"
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "topic": "Калькулятор процентов",
+      "file": "kalkulyator-procentov.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-procentov.html",
+      "socialDraft": "social-drafts/2026-11-27.md",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261127-025607.tar.gz",
+      "checks": "HTML/JS синтаксис ok, sitemap.xml валиден, страница и главная загружаются в jsdom без ошибок консоли (headless Chrome на box снова завис по таймауту, проверка заменена на jsdom); проверены расчёты: 15% от 2400 = 360, 45 от 180 = 25%, 1000 ±20% = 1200/800, с 80 до 100 = +25%, со 100 до 80 = −20%; google-site-verification на главной на месте",
+      "published": {
+        "commit": "2e496d0",
+        "status": "ok, kalkulyator-procentov.html, sitemap.xml (с новой страницей) и главная отдают HTTP 200 на GitHub Pages (проверено 2026-11-27 ~02:59 MSK), google-site-verification на главной на месте"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "topic": "Диагональ телевизора в сантиметрах",
+      "file": "diagonal-televizora.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/diagonal-televizora.html",
+      "socialDraft": "social-drafts/2026-11-30.md",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261130-025527.tar.gz",
+      "checks": "HTML/JS синтаксис ok (inline-скрипты, JSON-LD, app.js, conversions.js), sitemap.xml валиден, новая страница и главная загружаются в jsdom без ошибок консоли (headless Chrome не использовался, как и в прошлые ночи); проверены расчёты: 1 дюйм = 2,54 см, 55″ = 139,7 см, 16:9 ширина 121,76 / высота 68,49 см, 65″ ширина 143,90 см, 139 см = 54,72″; google-site-verification на главной на месте",
+      "published": {
+        "commit": "dc3f470",
+        "status": "ok, diagonal-televizora.html и sitemap.xml (с новой страницей) отдают HTTP 200 на GitHub Pages (проверено 2026-11-30 ~02:59 MSK), на опубликованной главной есть ссылка на страницу и тег google-site-verification"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Римские цифры",
+      "file": "rimskie-cifry.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/rimskie-cifry.html",
+      "socialDraft": "social-drafts/2026-12-01.md",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261201-025715.tar.gz",
+      "checks": "HTML (теги сбалансированы), JSON-LD и inline-JS без синтаксических ошибок, sitemap.xml валиден, новая страница и главная загружаются в jsdom без ошибок консоли; проверено: все числа 1–3999 переводятся туда и обратно без ошибок, 2026 = MMXXVI, 1987 = MCMLXXXVII, 3999 = MMMCMXCIX, 444 = CDXLIV, 99 = XCIX, XIX = 19, MCMXLIV = 1944, нестандартные IIII/IC распознаются; google-site-verification на главной на месте",
+      "published": {
+        "commit": "44b06dd",
+        "status": "ok, rimskie-cifry.html и sitemap.xml (с новой страницей) отдают HTTP 200 на GitHub Pages (проверено 2026-12-01 ~03:00 MSK), на опубликованной главной есть ссылка на страницу и тег google-site-verification"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Калькулятор дней между датами",
+      "file": "kalkulyator-dney.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-dney.html",
+      "socialDraft": "social-drafts/2026-12-02.md",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-025557.tar.gz",
+      "checks": "HTML (теги сбалансированы), JSON-LD и inline-JS без синтаксических ошибок, sitemap.xml валиден, новая страница и главная загружаются в jsdom без ошибок консоли, tests/test-conversions.js — 87/87; проверено (сверено с Python datetime): 02.12.2026→01.01.2027 = 30 дней (31 с обоими днями, 4 недели 2 дня, 23 рабочих дня), 2026 год = 365 дней / 262 рабочих, 2028 = 366, 20.01→10.03.2027 = 49 дней, 15.01→15.03.2027 = ровно 2 мес., 15.01→14.03.2027 = 1 мес. 27 дн., 02.12.2026 + 100 дней = 12.03.2027 (пт), −100 = 24.08.2026 (пн), 29.02.2026 отклоняется, 29.02.2028 принимается, високосность 1900/2000/2026/2028 верна, подсчёт рабочих дней совпал с перебором на 16 000 интервалов; google-site-verification на главной на месте (совпадает с бэкапом/предыдущим коммитом)",
+      "published": {
+        "commit": "d42f17d",
+        "status": "ok, kalkulyator-dney.html и sitemap.xml (с новой страницей) отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~03:00 MSK), опубликованная страница совпадает с исходником, на опубликованной главной есть ссылка на страницу и тег google-site-verification"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Сколько грамм в стакане и ложке",
+      "file": "skolko-gramm-v-stakane.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/skolko-gramm-v-stakane.html",
+      "socialDraft": "social-drafts/2026-12-02-extra.md",
+      "published": {
+        "commit": "375100a",
+        "status": "ok, страница, sitemap.xml (10 URL), robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~16:43 MSK)"
+      },
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-163149.tar.gz",
+      "checks": "HTML (теги сбалансированы), JSON-LD валиден, jsdom без ошибок консоли и без битых внутренних ссылок на всех 10 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте; НДС сверен с Decimal (22/122), кулинарные меры по плотностям из conversions.js, перевод времени сверен с zoneinfo на 374 случаях (0 расхождений)"
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Часовые пояса России: время и разница с Москвой",
+      "file": "chasovye-poyasa-rossii.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/chasovye-poyasa-rossii.html",
+      "socialDraft": "social-drafts/2026-12-02-extra.md",
+      "published": {
+        "commit": "375100a",
+        "status": "ok, страница, sitemap.xml (10 URL), robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~16:43 MSK)"
+      },
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-163149.tar.gz",
+      "checks": "HTML (теги сбалансированы), JSON-LD валиден, jsdom без ошибок консоли и без битых внутренних ссылок на всех 10 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте; НДС сверен с Decimal (22/122), кулинарные меры по плотностям из conversions.js, перевод времени сверен с zoneinfo на 374 случаях (0 расхождений)"
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Калькулятор НДС",
+      "file": "kalkulyator-nds.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-nds.html",
+      "socialDraft": "social-drafts/2026-12-02-extra.md",
+      "published": {
+        "commit": "375100a",
+        "status": "ok, страница, sitemap.xml (10 URL), robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~16:43 MSK)"
+      },
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-163149.tar.gz",
+      "checks": "HTML (теги сбалансированы), JSON-LD валиден, jsdom без ошибок консоли и без битых внутренних ссылок на всех 10 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте; НДС сверен с Decimal (22/122), кулинарные меры по плотностям из conversions.js, перевод времени сверен с zoneinfo на 374 случаях (0 расхождений)"
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "Калькулятор возраста: сколько мне лет",
+      "file": "kalkulyator-vozrasta.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vozrasta.html",
+      "socialDraft": "social-drafts/2026-12-03.md",
+      "published": {
+        "commit": "8ad6de9",
+        "status": "ok, страница, sitemap.xml (11 URL), главная, robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (сборка pages-build-deployment success, проверено 2026-12-03 ~02:55 MSK)"
+      },
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261203-024958.tar.gz",
+      "checks": "HTML (теги сбалансированы) на всех 11 страницах, JSON-LD валиден, node --check 21 inline-скрипта без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 11 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте и совпадает с бэкапом (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw); расчёт возраста сверен с python dateutil.relativedelta на 8041 паре дат, включая 29 февраля и 31-е числа (0 расхождений): годы/месяцы/дни, всего дней и недель, дни до дня рождения, день недели"
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Перевод температуры: Цельсий, Фаренгейт, Кельвин",
+      "file": "perevod-temperatury.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-temperatury.html",
+      "socialDraft": "social-drafts/2026-12-04.md",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261204-025135.tar.gz",
+      "published": {
+        "commit": "10bd577",
+        "status": "ok, страница, sitemap.xml (12 URL), главная отдают HTTP 200 на GitHub Pages (проверено 2026-12-04 ~03:00 MSK)"
+      },
+      "checks": "HTML (теги сбалансированы) на всех 12 страницах, JSON-LD валиден, node --check 23 inline-скриптов без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 12 страницах (служебный ._index.html от macOS не в счёт, в репозиторий не попадает), самопроверка __tempSelfTest: 20 °C = 68 °F = 293,15 K, 98,6 °F = 37 °C, 0 K = −273,15 °C = −459,67 °F, −40 °C = −40 °F, 350 °F = 176,67 °C; все 54 строки таблиц сверены с точными формулами (python Fraction, 0 расхождений); tests/test-conversions.js 87/87; google-site-verification на главной на месте (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw). Headless Chrome на box не запустился (таймаут 60 с), проверка в браузере выполнена через jsdom."
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Перевод длины: мили, футы, дюймы, ярды и километры",
+      "file": "perevod-dliny.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-dliny.html",
+      "socialDraft": "social-drafts/2026-12-05.md",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261205-025410.tar.gz",
+      "published": {
+        "commit": "4c944db",
+        "status": "ok, perevod-dliny.html 200, sitemap.xml 200 (13 URL, содержит новую страницу), главная 200 (ссылка на новую страницу и тег верификации на месте) через ~15 с после пуша"
+      },
+      "checks": "HTML (теги сбалансированы) на всех 13 страницах, JSON-LD валиден, node --check всех inline-скриптов, app.js и conversions.js без ошибок; jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 13 страницах, блок «Другие калькуляторы» 12 ссылок; самопроверка __lenSelfTest: 1 миля = 1,609344 км, 1 км = 0,621371 мили, 1 дюйм = 2,54 см, 6 футов = 1,8288 м, 1 ярд = 0,9144 м, морская миля = 1852 м, сажень = 7 футов, 5′11″ = 180,34 см, 180 см = 5′10,9″; все 83 строки таблиц сверены с точными определениями (python Fraction, 0 расхождений); tests/test-conversions.js 87/87; google-site-verification на главной на месте (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw)."
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "Перевод веса: фунты, унции, стоуны и килограммы",
+      "file": "perevod-vesa.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-vesa.html",
+      "socialDraft": "social-drafts/2026-12-06.md",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261206-025451.tar.gz",
+      "published": {
+        "commit": "38b49f1",
+        "status": "ok, perevod-vesa.html 200, sitemap.xml 200 (14 URL, содержит новую страницу), главная 200 (ссылка на новую страницу и тег верификации на месте) через ~15 с после пуша"
+      },
+      "checks": "HTML (теги сбалансированы) на всех 14 страницах (единственное замечание парсера — самозакрывающийся тег google-site-verification на главной, не трогали), JSON-LD валиден, node --check всех inline-скриптов, app.js и conversions.js без ошибок; jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 14 страницах, блок «Другие калькуляторы» 13 ссылок; самопроверка __wtSelfTest: 1 фунт = 0,45359237 кг, 1 кг = 2,2046226 фунта, 1 унция = 28,349523125 г, 1 стоун = 6,35029318 кг, тройская унция = 31,1034768 г, гран = 64,79891 мг, карат = 0,2 г, пуд = 16,3804964 кг, короткая тонна = 907,18474 кг, длинная тонна = 1016,0469088 кг, 11 st 4 lb = 71,6676 кг, 70 кг = 11 st 0,3 lb; все строки таблиц сгенерированы из точных определений (python Fraction); русский фунт 409,51241 г сверен с Положением 1899 г. (booksite.ru, opoccuu.com); tests/test-conversions.js 87/87; google-site-verification на главной на месте."
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Калькулятор ипотеки",
+      "file": "kalkulyator-ipoteki.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-ipoteki.html",
+      "socialDraft": "social-drafts/2026-12-07.md",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261207-024815.tar.gz"
+    }
+  ],
+  "searchConsole": {
+    "sitemapSubmitted": "2026-11-20",
+    "sitemapStatus": "Не получено (первичный статус после отправки, ожидается перечитывание Google)",
+    "indexingRequested": [
+      "razmery-obuvi.html (2026-11-20)",
+      "kalkulyator-imt.html (2026-11-25, нажато один раз, подтверждение не зафиксировано)",
+      "kalkulyator-procentov.html (2026-11-27, нажато один раз; Google: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования»; до этого статус «URL нет в индексе Google / URL неизвестен Google»)",
+      "diagonal-televizora.html (2026-11-30, нажато один раз, подтверждение не зафиксировано; статус до запроса «URL нет в индексе Google / URL неизвестен Google»)",
+      "rimskie-cifry.html (2026-12-01, нажато один раз; Google: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования»; до этого «URL нет в индексе Google / URL неизвестен Google»)",
+      "kalkulyator-dney.html (2026-12-02, нажато один раз; Google: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования»; до этого «URL нет в индексе Google / URL неизвестен Google»)",
+      "perevod-temperatury.html (2026-12-04, нажато один раз; статус до запроса «URL нет в индексе Google / URL неизвестен Google»; итоговое подтверждение не зафиксировано)",
+      "perevod-dliny.html (2026-12-05): проверка URL — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, подтверждение: «Отправлен запрос на индексирование. URL добавлен в приоритетную очередь сканирования.»",
+      "perevod-vesa.html (2026-12-06): проверка URL — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, подтверждение: «Отправлен запрос на индексирование. URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся."
+    ]
   },
-  {
-   "date": "2026-11-25",
-   "topic": "Калькулятор ИМТ (индекс массы тела)",
-   "file": "kalkulyator-imt.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-imt.html",
-   "socialDraft": "social-drafts/2026-11-25.md",
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261125-025257.tar.gz",
-   "checks": "HTML/JS синтаксис ok, sitemap.xml валиден, страница и главная загружаются в jsdom без ошибок консоли (headless Chrome на box завис при запуске, проверка заменена на jsdom), ИМТ 70 кг/175 см = 22,86 (метрика и 703,0696×фунты/дюймы² совпадают), google-site-verification на месте",
-   "published": {
-    "commit": "67e59f9",
-    "status": "ok, kalkulyator-imt.html и sitemap.xml отдают HTTP 200 на GitHub Pages (проверено 2026-11-25 ~03:03 MSK), новая страница есть в sitemap, google-site-verification на главной на месте"
-   }
-  },
-  {
-   "date": "2026-11-27",
-   "topic": "Калькулятор процентов",
-   "file": "kalkulyator-procentov.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-procentov.html",
-   "socialDraft": "social-drafts/2026-11-27.md",
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261127-025607.tar.gz",
-   "checks": "HTML/JS синтаксис ok, sitemap.xml валиден, страница и главная загружаются в jsdom без ошибок консоли (headless Chrome на box снова завис по таймауту, проверка заменена на jsdom); проверены расчёты: 15% от 2400 = 360, 45 от 180 = 25%, 1000 ±20% = 1200/800, с 80 до 100 = +25%, со 100 до 80 = −20%; google-site-verification на главной на месте",
-   "published": {
-    "commit": "2e496d0",
-    "status": "ok, kalkulyator-procentov.html, sitemap.xml (с новой страницей) и главная отдают HTTP 200 на GitHub Pages (проверено 2026-11-27 ~02:59 MSK), google-site-verification на главной на месте"
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "topic": "Диагональ телевизора в сантиметрах",
-   "file": "diagonal-televizora.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/diagonal-televizora.html",
-   "socialDraft": "social-drafts/2026-11-30.md",
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261130-025527.tar.gz",
-   "checks": "HTML/JS синтаксис ok (inline-скрипты, JSON-LD, app.js, conversions.js), sitemap.xml валиден, новая страница и главная загружаются в jsdom без ошибок консоли (headless Chrome не использовался, как и в прошлые ночи); проверены расчёты: 1 дюйм = 2,54 см, 55″ = 139,7 см, 16:9 ширина 121,76 / высота 68,49 см, 65″ ширина 143,90 см, 139 см = 54,72″; google-site-verification на главной на месте",
-   "published": {
-    "commit": "dc3f470",
-    "status": "ok, diagonal-televizora.html и sitemap.xml (с новой страницей) отдают HTTP 200 на GitHub Pages (проверено 2026-11-30 ~02:59 MSK), на опубликованной главной есть ссылка на страницу и тег google-site-verification"
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "topic": "Римские цифры",
-   "file": "rimskie-cifry.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/rimskie-cifry.html",
-   "socialDraft": "social-drafts/2026-12-01.md",
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261201-025715.tar.gz",
-   "checks": "HTML (теги сбалансированы), JSON-LD и inline-JS без синтаксических ошибок, sitemap.xml валиден, новая страница и главная загружаются в jsdom без ошибок консоли; проверено: все числа 1–3999 переводятся туда и обратно без ошибок, 2026 = MMXXVI, 1987 = MCMLXXXVII, 3999 = MMMCMXCIX, 444 = CDXLIV, 99 = XCIX, XIX = 19, MCMXLIV = 1944, нестандартные IIII/IC распознаются; google-site-verification на главной на месте",
-   "published": {
-    "commit": "44b06dd",
-    "status": "ok, rimskie-cifry.html и sitemap.xml (с новой страницей) отдают HTTP 200 на GitHub Pages (проверено 2026-12-01 ~03:00 MSK), на опубликованной главной есть ссылка на страницу и тег google-site-verification"
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "topic": "Калькулятор дней между датами",
-   "file": "kalkulyator-dney.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-dney.html",
-   "socialDraft": "social-drafts/2026-12-02.md",
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-025557.tar.gz",
-   "checks": "HTML (теги сбалансированы), JSON-LD и inline-JS без синтаксических ошибок, sitemap.xml валиден, новая страница и главная загружаются в jsdom без ошибок консоли, tests/test-conversions.js — 87/87; проверено (сверено с Python datetime): 02.12.2026→01.01.2027 = 30 дней (31 с обоими днями, 4 недели 2 дня, 23 рабочих дня), 2026 год = 365 дней / 262 рабочих, 2028 = 366, 20.01→10.03.2027 = 49 дней, 15.01→15.03.2027 = ровно 2 мес., 15.01→14.03.2027 = 1 мес. 27 дн., 02.12.2026 + 100 дней = 12.03.2027 (пт), −100 = 24.08.2026 (пн), 29.02.2026 отклоняется, 29.02.2028 принимается, високосность 1900/2000/2026/2028 верна, подсчёт рабочих дней совпал с перебором на 16 000 интервалов; google-site-verification на главной на месте (совпадает с бэкапом/предыдущим коммитом)",
-   "published": {
-    "commit": "d42f17d",
-    "status": "ok, kalkulyator-dney.html и sitemap.xml (с новой страницей) отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~03:00 MSK), опубликованная страница совпадает с исходником, на опубликованной главной есть ссылка на страницу и тег google-site-verification"
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "topic": "Сколько грамм в стакане и ложке",
-   "file": "skolko-gramm-v-stakane.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/skolko-gramm-v-stakane.html",
-   "socialDraft": "social-drafts/2026-12-02-extra.md",
-   "published": {
-    "commit": "375100a",
-    "status": "ok, страница, sitemap.xml (10 URL), robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~16:43 MSK)"
-   },
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-163149.tar.gz",
-   "checks": "HTML (теги сбалансированы), JSON-LD валиден, jsdom без ошибок консоли и без битых внутренних ссылок на всех 10 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте; НДС сверен с Decimal (22/122), кулинарные меры по плотностям из conversions.js, перевод времени сверен с zoneinfo на 374 случаях (0 расхождений)"
-  },
-  {
-   "date": "2026-12-02",
-   "topic": "Часовые пояса России: время и разница с Москвой",
-   "file": "chasovye-poyasa-rossii.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/chasovye-poyasa-rossii.html",
-   "socialDraft": "social-drafts/2026-12-02-extra.md",
-   "published": {
-    "commit": "375100a",
-    "status": "ok, страница, sitemap.xml (10 URL), robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~16:43 MSK)"
-   },
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-163149.tar.gz",
-   "checks": "HTML (теги сбалансированы), JSON-LD валиден, jsdom без ошибок консоли и без битых внутренних ссылок на всех 10 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте; НДС сверен с Decimal (22/122), кулинарные меры по плотностям из conversions.js, перевод времени сверен с zoneinfo на 374 случаях (0 расхождений)"
-  },
-  {
-   "date": "2026-12-02",
-   "topic": "Калькулятор НДС",
-   "file": "kalkulyator-nds.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-nds.html",
-   "socialDraft": "social-drafts/2026-12-02-extra.md",
-   "published": {
-    "commit": "375100a",
-    "status": "ok, страница, sitemap.xml (10 URL), robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (проверено 2026-12-02 ~16:43 MSK)"
-   },
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-163149.tar.gz",
-   "checks": "HTML (теги сбалансированы), JSON-LD валиден, jsdom без ошибок консоли и без битых внутренних ссылок на всех 10 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте; НДС сверен с Decimal (22/122), кулинарные меры по плотностям из conversions.js, перевод времени сверен с zoneinfo на 374 случаях (0 расхождений)"
-  },
-  {
-   "date": "2026-12-03",
-   "topic": "Калькулятор возраста: сколько мне лет",
-   "file": "kalkulyator-vozrasta.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vozrasta.html",
-   "socialDraft": "social-drafts/2026-12-03.md",
-   "published": {
-    "commit": "8ad6de9",
-    "status": "ok, страница, sitemap.xml (11 URL), главная, robots.txt, og-image.png отдают HTTP 200 на GitHub Pages (сборка pages-build-deployment success, проверено 2026-12-03 ~02:55 MSK)"
-   },
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261203-024958.tar.gz",
-   "checks": "HTML (теги сбалансированы) на всех 11 страницах, JSON-LD валиден, node --check 21 inline-скрипта без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 11 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте и совпадает с бэкапом (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw); расчёт возраста сверен с python dateutil.relativedelta на 8041 паре дат, включая 29 февраля и 31-е числа (0 расхождений): годы/месяцы/дни, всего дней и недель, дни до дня рождения, день недели"
-  },
-  {
-   "date": "2026-12-04",
-   "topic": "Перевод температуры: Цельсий, Фаренгейт, Кельвин",
-   "file": "perevod-temperatury.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-temperatury.html",
-   "socialDraft": "social-drafts/2026-12-04.md",
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261204-025135.tar.gz",
-   "published": {
-    "commit": "10bd577",
-    "status": "ok, страница, sitemap.xml (12 URL), главная отдают HTTP 200 на GitHub Pages (проверено 2026-12-04 ~03:00 MSK)"
-   },
-   "checks": "HTML (теги сбалансированы) на всех 12 страницах, JSON-LD валиден, node --check 23 inline-скриптов без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 12 страницах (служебный ._index.html от macOS не в счёт, в репозиторий не попадает), самопроверка __tempSelfTest: 20 °C = 68 °F = 293,15 K, 98,6 °F = 37 °C, 0 K = −273,15 °C = −459,67 °F, −40 °C = −40 °F, 350 °F = 176,67 °C; все 54 строки таблиц сверены с точными формулами (python Fraction, 0 расхождений); tests/test-conversions.js 87/87; google-site-verification на главной на месте (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw). Headless Chrome на box не запустился (таймаут 60 с), проверка в браузере выполнена через jsdom."
-  },
-  {
-   "date": "2026-12-05",
-   "topic": "Перевод длины: мили, футы, дюймы, ярды и километры",
-   "file": "perevod-dliny.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-dliny.html",
-   "socialDraft": "social-drafts/2026-12-05.md",
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261205-025410.tar.gz",
-   "published": {
-    "commit": "4c944db",
-    "status": "ok, perevod-dliny.html 200, sitemap.xml 200 (13 URL, содержит новую страницу), главная 200 (ссылка на новую страницу и тег верификации на месте) через ~15 с после пуша"
-   },
-   "checks": "HTML (теги сбалансированы) на всех 13 страницах, JSON-LD валиден, node --check всех inline-скриптов, app.js и conversions.js без ошибок; jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 13 страницах, блок «Другие калькуляторы» 12 ссылок; самопроверка __lenSelfTest: 1 миля = 1,609344 км, 1 км = 0,621371 мили, 1 дюйм = 2,54 см, 6 футов = 1,8288 м, 1 ярд = 0,9144 м, морская миля = 1852 м, сажень = 7 футов, 5′11″ = 180,34 см, 180 см = 5′10,9″; все 83 строки таблиц сверены с точными определениями (python Fraction, 0 расхождений); tests/test-conversions.js 87/87; google-site-verification на главной на месте (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw)."
-  },
-  {
-   "date": "2026-12-06",
-   "topic": "Перевод веса: фунты, унции, стоуны и килограммы",
-   "file": "perevod-vesa.html",
-   "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-vesa.html",
-   "socialDraft": "social-drafts/2026-12-06.md",
-   "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261206-025451.tar.gz",
-   "published": {
-    "commit": "38b49f1",
-    "status": "ok, perevod-vesa.html 200, sitemap.xml 200 (14 URL, содержит новую страницу), главная 200 (ссылка на новую страницу и тег верификации на месте) через ~15 с после пуша"
-   },
-   "checks": "HTML (теги сбалансированы) на всех 14 страницах (единственное замечание парсера — самозакрывающийся тег google-site-verification на главной, не трогали), JSON-LD валиден, node --check всех inline-скриптов, app.js и conversions.js без ошибок; jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 14 страницах, блок «Другие калькуляторы» 13 ссылок; самопроверка __wtSelfTest: 1 фунт = 0,45359237 кг, 1 кг = 2,2046226 фунта, 1 унция = 28,349523125 г, 1 стоун = 6,35029318 кг, тройская унция = 31,1034768 г, гран = 64,79891 мг, карат = 0,2 г, пуд = 16,3804964 кг, короткая тонна = 907,18474 кг, длинная тонна = 1016,0469088 кг, 11 st 4 lb = 71,6676 кг, 70 кг = 11 st 0,3 lb; все строки таблиц сгенерированы из точных определений (python Fraction); русский фунт 409,51241 г сверен с Положением 1899 г. (booksite.ru, opoccuu.com); tests/test-conversions.js 87/87; google-site-verification на главной на месте."
-  }
- ],
- "searchConsole": {
-  "sitemapSubmitted": "2026-11-20",
-  "sitemapStatus": "Не получено (первичный статус после отправки, ожидается перечитывание Google)",
-  "indexingRequested": [
-   "razmery-obuvi.html (2026-11-20)",
-   "kalkulyator-imt.html (2026-11-25, нажато один раз, подтверждение не зафиксировано)",
-   "kalkulyator-procentov.html (2026-11-27, нажато один раз; Google: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования»; до этого статус «URL нет в индексе Google / URL неизвестен Google»)",
-   "diagonal-televizora.html (2026-11-30, нажато один раз, подтверждение не зафиксировано; статус до запроса «URL нет в индексе Google / URL неизвестен Google»)",
-   "rimskie-cifry.html (2026-12-01, нажато один раз; Google: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования»; до этого «URL нет в индексе Google / URL неизвестен Google»)",
-   "kalkulyator-dney.html (2026-12-02, нажато один раз; Google: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования»; до этого «URL нет в индексе Google / URL неизвестен Google»)",
-   "perevod-temperatury.html (2026-12-04, нажато один раз; статус до запроса «URL нет в индексе Google / URL неизвестен Google»; итоговое подтверждение не зафиксировано)",
-   "perevod-dliny.html (2026-12-05): проверка URL — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, подтверждение: «Отправлен запрос на индексирование. URL добавлен в приоритетную очередь сканирования.»",
-   "perevod-vesa.html (2026-12-06): проверка URL — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, подтверждение: «Отправлен запрос на индексирование. URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся."
+  "runs": [
+    {
+      "date": "2026-11-20T02:50 MSK",
+      "routine": "Ночная публикация",
+      "result": "Пропущено: страница за 2026-11-20 (Таблица размеров обуви) уже добавлена и опубликована вручную в 01:41 MSK; вторую страницу за ночь не добавлял. Sitemap в Search Console уже отправлен, повторно не отправлять."
+    },
+    {
+      "date": "2026-11-25T03:05 MSK",
+      "routine": "Ночная публикация",
+      "result": "Добавлена и опубликована страница «Калькулятор ИМТ»: https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-imt.html (коммит 67e59f9). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google»; «Запросить индексирование» нажато один раз, окно «Проверяется возможность индексации URL…» появилось и закрылось, итоговое подтверждение не зафиксировано — результат не определён, повторно не запрашивал. Черновик анонса (Telegram + X): social-drafts/2026-11-25.md, ничего не публиковалось. Примечание: проект теперь лежит в ~/Desktop/Сайты и проекты/unit-converter, бэкапы — в ~/Desktop/Бэкапы/unit-converter-backups (в задаче указан старый путь ~/Desktop/unit-converter)."
+    },
+    {
+      "date": "2026-11-27T03:01 MSK",
+      "routine": "Ночная публикация",
+      "result": "Добавлена и опубликована страница «Калькулятор процентов»: https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-procentov.html (коммит 2e496d0). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-11-27). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261127-025607.tar.gz. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google»; «Запросить индексирование» нажато один раз — подтверждено «Отправлен запрос на индексирование». Черновик анонса (Telegram + X): social-drafts/2026-11-27.md, ничего не публиковалось (папка social-drafts в .gitignore, на GitHub не попадает). Headless Chrome на box по-прежнему зависает, проверка выполнена в jsdom. Примечание: за ночь 2026-11-26 записи о запуске нет."
+    },
+    {
+      "date": "2026-11-30T03:05 MSK",
+      "routine": "Ночная публикация",
+      "result": "Добавлена и опубликована страница «Диагональ телевизора в сантиметрах» (дюймы → см, ширина и высота экрана для 16:9/21:9/16:10/4:3, таблица 24–100″): https://adiga01fcb-coder.github.io/unit-converter/diagonal-televizora.html (коммит dc3f470). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-11-30). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261130-025527.tar.gz. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, появилось окно «Проверяется возможность индексации URL…», итоговое подтверждение не зафиксировано — повторно не запрашивал. Черновик анонса (Telegram + X): social-drafts/2026-11-30.md, ничего не публиковалось. Примечание: во время работы Mac ненадолго был недоступен (~1–2 мин), затем связь восстановилась; на 2026-11-28 и 2026-11-29 записей о запуске нет."
+    },
+    {
+      "date": "2026-12-01T03:05 MSK",
+      "routine": "Ночная публикация",
+      "result": "Добавлена и опубликована страница «Римские цифры» (перевод чисел 1–3999 в обе стороны, правила, таблица по разрядам, века I–XXI с годами): https://adiga01fcb-coder.github.io/unit-converter/rimskie-cifry.html (коммит 44b06dd). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-12-01). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261201-025715.tar.gz. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз — подтверждено «Отправлен запрос на индексирование». Черновик анонса (Telegram + X): social-drafts/2026-12-01.md, ничего не публиковалось. Примечание: в задаче указан старый путь ~/Desktop/unit-converter — проект в ~/Desktop/Сайты и проекты/unit-converter. Во время работы Mac ушёл в офлайн."
+    },
+    {
+      "date": "2026-12-02T03:01 MSK",
+      "routine": "Ночная публикация",
+      "result": "Добавлена и опубликована страница «Калькулятор дней между датами» (дни, недели, календарные месяцы и рабочие дни пн–пт между датами, дата через N дней / N дней назад, таблица дней в месяцах и правило високосного года): https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-dney.html (коммит d42f17d). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-12-02). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-025557.tar.gz (обычных архивов 6, ротация не потребовалась). Все проверки пройдены, страница и sitemap.xml отдают HTTP 200. Sitemap в Search Console не отправлялся повторно. Черновик анонса (Telegram + X): social-drafts/2026-12-02.md, ничего не публиковалось. Примечание: в начале работы Mac кратковременно сообщался как офлайн, повторное подключение прошло сразу. Search Console: sitemap уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL kalkulyator-dney.html: «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз — подтверждено «Отправлен запрос на индексирование». Примечание: проект в ~/Desktop/Сайты и проекты/unit-converter (в задаче старый путь)."
+    },
+    {
+      "date": "2026-12-02T16:45 MSK",
+      "routine": "Масштабирование (вручную по поручению Азамата)",
+      "result": "SEO по всем страницам (OG/Twitter с og-image.png, BreadcrumbList, хлебные крошки, блок «Другие калькуляторы», robots.txt), 3 новые страницы (граммы в стакане и ложке, часовые пояса России, калькулятор НДС), sitemap на 10 URL, коммиты 22242b9 и 375100a. После новой страницы запускать python3 tools/seo-sync.py. Анонсы — черновики social-drafts/2026-12-02-extra.md, ничего не публиковалось. План: growth-plan.md."
+    },
+    {
+      "date": "2026-12-03T02:55 MSK",
+      "routine": "Ночная публикация",
+      "result": "Добавлена и опубликована страница «Калькулятор возраста: сколько мне лет» (kalkulyator-vozrasta.html): точный возраст в годах, месяцах и днях на любую дату, всего месяцев, недель и дней, дни до следующего дня рождения, день недели рождения, таблица возраста по году рождения, 4 вопроса (FAQPage). URL: https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vozrasta.html. Коммит 8ad6de9 «Новая страница: Калькулятор возраста». tools/seo-sync.py: ссылка в навигации и «Справочнике» главной, блок «Другие калькуляторы» на всех страницах, хлебные крошки, sitemap.xml на 11 URL; в seo-sync.py добавлены короткое название и описание новой страницы, в tests/pages-jsdom-check.mjs — самопроверка __ageSelfTest. Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261203-024958.tar.gz. Проверки: HTML (теги сбалансированы) на всех 11 страницах, JSON-LD валиден, node --check 21 inline-скрипта без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 11 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте и совпадает с бэкапом (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw); расчёт возраста сверен с python dateutil.relativedelta на 8041 паре дат, включая 29 февраля и 31-е числа (0 расхождений): годы/месяцы/дни, всего дней и недель, дни до дня рождения, день недели. HTTP: страница 200 (через ~35 с после пуша), sitemap.xml 200 (содержит новый URL), главная 200, robots.txt 200, og-image.png 200. growth-plan.md: пункт 1 отмечен как сделанный. Черновик анонса (Telegram 630 симв., X 203 симв. с t.co): social-drafts/2026-12-03.md, ничего не публиковалось. Search Console: проверка URL kalkulyator-vozrasta.html — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз — подтверждено «Отправлен запрос на индексирование». Sitemap повторно не отправлялся.."
+    },
+    {
+      "date": "2026-12-04T03:00 MSK",
+      "routine": "Ночная публикация",
+      "result": "Добавлена и опубликована страница «Перевод температуры: Цельсий, Фаренгейт, Кельвин» (perevod-temperatury.html), пункт 3 бэклога: калькулятор °C ↔ °F ↔ K с защитой от значений ниже абсолютного нуля, формулы, таблица °C → °F/K (32 строки) и °F → °C (22 строки: погода, тело, духовка), 4 вопроса (FAQPage). URL: https://adiga01fcb-coder.github.io/unit-converter/perevod-temperatury.html. Коммит 10bd577 «Новая страница: Перевод температуры». tools/seo-sync.py: ссылка в навигации и «Справочнике» главной, блок «Другие калькуляторы» на всех страницах, хлебные крошки, sitemap.xml на 12 URL; в seo-sync.py добавлены короткое название и описание, в tests/pages-jsdom-check.mjs — самопроверка __tempSelfTest. Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261204-025135.tar.gz. Проверки: HTML (теги сбалансированы) на всех 12 страницах, JSON-LD валиден, node --check 23 inline-скриптов без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 12 страницах (служебный ._index.html от macOS не в счёт, в репозиторий не попадает), самопроверка __tempSelfTest: 20 °C = 68 °F = 293,15 K, 98,6 °F = 37 °C, 0 K = −273,15 °C = −459,67 °F, −40 °C = −40 °F, 350 °F = 176,67 °C; все 54 строки таблиц сверены с точными формулами (python Fraction, 0 расхождений); tests/test-conversions.js 87/87; google-site-verification на главной на месте (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw). Headless Chrome на box не запустился (таймаут 60 с), проверка в браузере выполнена через jsdom. HTTP: страница 200 (≈30 с после пуша), sitemap.xml 200 (содержит новый URL), главная 200 (тег верификации на месте). growth-plan.md: пункт 3 отмечен как сделанный. Черновик анонса (Telegram 513 симв., X 176 симв. с t.co): social-drafts/2026-12-04.md, ничего не публиковалось. Search Console: проверка URL — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, появилось окно «Проверяется возможность индексации URL…», итоговое подтверждение зафиксировать не удалось (окно закрылось раньше). Повторно не нажималось. Sitemap повторно не отправлялся."
+    },
+    {
+      "date": "2026-12-05T03:10 MSK",
+      "routine": "Ночная публикация",
+      "result": "Добавлена и опубликована страница «Перевод длины: мили, футы, дюймы, ярды и километры» (perevod-dliny.html), пункт 4 бэклога: калькулятор длины на 13 единиц (мм, см, м, км, дюймы, футы, ярды, мили, морские мили, вершки, аршины, сажени, вёрсты), перевод роста футы/дюймы ↔ см, точные коэффициенты, таблицы (мили→км, км→мили с полумарафоном и марафоном, дюймы→см, футы→м, ярды→м, рост 4′10″–6′6″, старорусские меры), 4 вопроса (FAQPage). URL: https://adiga01fcb-coder.github.io/unit-converter/perevod-dliny.html. Коммит 4c944db «Новая страница: Перевод длины». tools/seo-sync.py: ссылка в навигации и «Справочнике» главной, блок «Другие калькуляторы» на всех страницах, хлебные крошки, sitemap.xml на 13 URL; в seo-sync.py добавлены короткое название и описание, в tests/pages-jsdom-check.mjs — самопроверка __lenSelfTest. Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261205-025410.tar.gz. Проверки: HTML (теги сбалансированы) на всех 13 страницах, JSON-LD валиден, node --check всех inline-скриптов, app.js и conversions.js без ошибок; jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 13 страницах, блок «Другие калькуляторы» 12 ссылок; самопроверка __lenSelfTest: 1 миля = 1,609344 км, 1 км = 0,621371 мили, 1 дюйм = 2,54 см, 6 футов = 1,8288 м, 1 ярд = 0,9144 м, морская миля = 1852 м, сажень = 7 футов, 5′11″ = 180,34 см, 180 см = 5′10,9″; все 83 строки таблиц сверены с точными определениями (python Fraction, 0 расхождений); tests/test-conversions.js 87/87; google-site-verification на главной на месте (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw). HTTP: ok, perevod-dliny.html 200, sitemap.xml 200 (13 URL, содержит новую страницу), главная 200 (ссылка на новую страницу и тег верификации на месте) через ~15 с после пуша. growth-plan.md: пункт 4 отмечен как сделанный. Черновик анонса (Telegram 480 симв., X 191 симв. с t.co): social-drafts/2026-12-05.md, ничего не публиковалось. Search Console: perevod-dliny.html (2026-12-05): проверка URL — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, подтверждение: «Отправлен запрос на индексирование. URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся."
+    },
+    {
+      "date": "2026-12-06T03:01 MSK",
+      "routine": "Ночная публикация",
+      "result": "Добавлена и опубликована страница «Перевод веса: фунты, унции, стоуны и килограммы» (perevod-vesa.html), пункт 5 бэклога: калькулятор веса на 15 единиц (мг, г, кг, т, караты, граны, унции, тройские унции, фунты, стоуны, короткие и длинные тонны, золотники, русские фунты, пуды), перевод стоуны/фунты ↔ кг, точные коэффициенты, таблицы (фунты→кг, кг→фунты, унции→г, г→унции, стоуны→кг, тройские унции→г, старорусские меры), 4 вопроса (FAQPage). URL: https://adiga01fcb-coder.github.io/unit-converter/perevod-vesa.html. Коммит 38b49f1 «Новая страница: Перевод веса». tools/seo-sync.py: ссылка в навигации и «Справочнике» главной, блок «Другие калькуляторы» на всех страницах, хлебные крошки, sitemap.xml на 14 URL; в seo-sync.py добавлены короткое название и описание, в tests/pages-jsdom-check.mjs — самопроверка __wtSelfTest. Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261206-025451.tar.gz. Проверки: HTML (теги сбалансированы) на всех 14 страницах (единственное замечание парсера — самозакрывающийся тег google-site-verification на главной, не трогали), JSON-LD валиден, node --check всех inline-скриптов, app.js и conversions.js без ошибок; jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 14 страницах, блок «Другие калькуляторы» 13 ссылок; самопроверка __wtSelfTest: 1 фунт = 0,45359237 кг, 1 кг = 2,2046226 фунта, 1 унция = 28,349523125 г, 1 стоун = 6,35029318 кг, тройская унция = 31,1034768 г, гран = 64,79891 мг, карат = 0,2 г, пуд = 16,3804964 кг, короткая тонна = 907,18474 кг, длинная тонна = 1016,0469088 кг, 11 st 4 lb = 71,6676 кг, 70 кг = 11 st 0,3 lb; все строки таблиц сгенерированы из точных определений (python Fraction); русский фунт 409,51241 г сверен с Положением 1899 г. (booksite.ru, opoccuu.com); tests/test-conversions.js 87/87; google-site-verification на главной на месте. HTTP: ok, perevod-vesa.html 200, sitemap.xml 200 (14 URL, содержит новую страницу), главная 200 (ссылка на новую страницу и тег верификации на месте) через ~15 с после пуша. growth-plan.md: пункт 5 отмечен как сделанный. Черновик анонса (Telegram 494 симв., X 168 симв. с t.co): social-drafts/2026-12-06.md, ничего не публиковалось. Search Console: perevod-vesa.html (2026-12-06): проверка URL — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, подтверждение: «Отправлен запрос на индексирование. URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся."
+    }
   ]
- },
- "runs": [
-  {
-   "date": "2026-11-20T02:50 MSK",
-   "routine": "Ночная публикация",
-   "result": "Пропущено: страница за 2026-11-20 (Таблица размеров обуви) уже добавлена и опубликована вручную в 01:41 MSK; вторую страницу за ночь не добавлял. Sitemap в Search Console уже отправлен, повторно не отправлять."
-  },
-  {
-   "date": "2026-11-25T03:05 MSK",
-   "routine": "Ночная публикация",
-   "result": "Добавлена и опубликована страница «Калькулятор ИМТ»: https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-imt.html (коммит 67e59f9). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google»; «Запросить индексирование» нажато один раз, окно «Проверяется возможность индексации URL…» появилось и закрылось, итоговое подтверждение не зафиксировано — результат не определён, повторно не запрашивал. Черновик анонса (Telegram + X): social-drafts/2026-11-25.md, ничего не публиковалось. Примечание: проект теперь лежит в ~/Desktop/Сайты и проекты/unit-converter, бэкапы — в ~/Desktop/Бэкапы/unit-converter-backups (в задаче указан старый путь ~/Desktop/unit-converter)."
-  },
-  {
-   "date": "2026-11-27T03:01 MSK",
-   "routine": "Ночная публикация",
-   "result": "Добавлена и опубликована страница «Калькулятор процентов»: https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-procentov.html (коммит 2e496d0). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-11-27). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261127-025607.tar.gz. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google»; «Запросить индексирование» нажато один раз — подтверждено «Отправлен запрос на индексирование». Черновик анонса (Telegram + X): social-drafts/2026-11-27.md, ничего не публиковалось (папка social-drafts в .gitignore, на GitHub не попадает). Headless Chrome на box по-прежнему зависает, проверка выполнена в jsdom. Примечание: за ночь 2026-11-26 записи о запуске нет."
-  },
-  {
-   "date": "2026-11-30T03:05 MSK",
-   "routine": "Ночная публикация",
-   "result": "Добавлена и опубликована страница «Диагональ телевизора в сантиметрах» (дюймы → см, ширина и высота экрана для 16:9/21:9/16:10/4:3, таблица 24–100″): https://adiga01fcb-coder.github.io/unit-converter/diagonal-televizora.html (коммит dc3f470). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-11-30). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261130-025527.tar.gz. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, появилось окно «Проверяется возможность индексации URL…», итоговое подтверждение не зафиксировано — повторно не запрашивал. Черновик анонса (Telegram + X): social-drafts/2026-11-30.md, ничего не публиковалось. Примечание: во время работы Mac ненадолго был недоступен (~1–2 мин), затем связь восстановилась; на 2026-11-28 и 2026-11-29 записей о запуске нет."
-  },
-  {
-   "date": "2026-12-01T03:05 MSK",
-   "routine": "Ночная публикация",
-   "result": "Добавлена и опубликована страница «Римские цифры» (перевод чисел 1–3999 в обе стороны, правила, таблица по разрядам, века I–XXI с годами): https://adiga01fcb-coder.github.io/unit-converter/rimskie-cifry.html (коммит 44b06dd). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-12-01). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261201-025715.tar.gz. Sitemap в Search Console уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL: «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз — подтверждено «Отправлен запрос на индексирование». Черновик анонса (Telegram + X): social-drafts/2026-12-01.md, ничего не публиковалось. Примечание: в задаче указан старый путь ~/Desktop/unit-converter — проект в ~/Desktop/Сайты и проекты/unit-converter. Во время работы Mac ушёл в офлайн."
-  },
-  {
-   "date": "2026-12-02T03:01 MSK",
-   "routine": "Ночная публикация",
-   "result": "Добавлена и опубликована страница «Калькулятор дней между датами» (дни, недели, календарные месяцы и рабочие дни пн–пт между датами, дата через N дней / N дней назад, таблица дней в месяцах и правило високосного года): https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-dney.html (коммит d42f17d). Ссылки добавлены в навигацию и «Справочник» главной, sitemap.xml обновлён (lastmod главной 2026-12-02). Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261202-025557.tar.gz (обычных архивов 6, ротация не потребовалась). Все проверки пройдены, страница и sitemap.xml отдают HTTP 200. Sitemap в Search Console не отправлялся повторно. Черновик анонса (Telegram + X): social-drafts/2026-12-02.md, ничего не публиковалось. Примечание: в начале работы Mac кратковременно сообщался как офлайн, повторное подключение прошло сразу. Search Console: sitemap уже отправлен ранее (2026-11-20), повторно не отправлял. Проверка URL kalkulyator-dney.html: «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз — подтверждено «Отправлен запрос на индексирование». Примечание: проект в ~/Desktop/Сайты и проекты/unit-converter (в задаче старый путь)."
-  },
-  {
-   "date": "2026-12-02T16:45 MSK",
-   "routine": "Масштабирование (вручную по поручению Азамата)",
-   "result": "SEO по всем страницам (OG/Twitter с og-image.png, BreadcrumbList, хлебные крошки, блок «Другие калькуляторы», robots.txt), 3 новые страницы (граммы в стакане и ложке, часовые пояса России, калькулятор НДС), sitemap на 10 URL, коммиты 22242b9 и 375100a. После новой страницы запускать python3 tools/seo-sync.py. Анонсы — черновики social-drafts/2026-12-02-extra.md, ничего не публиковалось. План: growth-plan.md."
-  },
-  {
-   "date": "2026-12-03T02:55 MSK",
-   "routine": "Ночная публикация",
-   "result": "Добавлена и опубликована страница «Калькулятор возраста: сколько мне лет» (kalkulyator-vozrasta.html): точный возраст в годах, месяцах и днях на любую дату, всего месяцев, недель и дней, дни до следующего дня рождения, день недели рождения, таблица возраста по году рождения, 4 вопроса (FAQPage). URL: https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vozrasta.html. Коммит 8ad6de9 «Новая страница: Калькулятор возраста». tools/seo-sync.py: ссылка в навигации и «Справочнике» главной, блок «Другие калькуляторы» на всех страницах, хлебные крошки, sitemap.xml на 11 URL; в seo-sync.py добавлены короткое название и описание новой страницы, в tests/pages-jsdom-check.mjs — самопроверка __ageSelfTest. Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261203-024958.tar.gz. Проверки: HTML (теги сбалансированы) на всех 11 страницах, JSON-LD валиден, node --check 21 inline-скрипта без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 11 страницах, tests/test-conversions.js 87/87, google-site-verification на главной на месте и совпадает с бэкапом (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw); расчёт возраста сверен с python dateutil.relativedelta на 8041 паре дат, включая 29 февраля и 31-е числа (0 расхождений): годы/месяцы/дни, всего дней и недель, дни до дня рождения, день недели. HTTP: страница 200 (через ~35 с после пуша), sitemap.xml 200 (содержит новый URL), главная 200, robots.txt 200, og-image.png 200. growth-plan.md: пункт 1 отмечен как сделанный. Черновик анонса (Telegram 630 симв., X 203 симв. с t.co): social-drafts/2026-12-03.md, ничего не публиковалось. Search Console: проверка URL kalkulyator-vozrasta.html — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз — подтверждено «Отправлен запрос на индексирование». Sitemap повторно не отправлялся.."
-  },
-  {
-   "date": "2026-12-04T03:00 MSK",
-   "routine": "Ночная публикация",
-   "result": "Добавлена и опубликована страница «Перевод температуры: Цельсий, Фаренгейт, Кельвин» (perevod-temperatury.html), пункт 3 бэклога: калькулятор °C ↔ °F ↔ K с защитой от значений ниже абсолютного нуля, формулы, таблица °C → °F/K (32 строки) и °F → °C (22 строки: погода, тело, духовка), 4 вопроса (FAQPage). URL: https://adiga01fcb-coder.github.io/unit-converter/perevod-temperatury.html. Коммит 10bd577 «Новая страница: Перевод температуры». tools/seo-sync.py: ссылка в навигации и «Справочнике» главной, блок «Другие калькуляторы» на всех страницах, хлебные крошки, sitemap.xml на 12 URL; в seo-sync.py добавлены короткое название и описание, в tests/pages-jsdom-check.mjs — самопроверка __tempSelfTest. Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261204-025135.tar.gz. Проверки: HTML (теги сбалансированы) на всех 12 страницах, JSON-LD валиден, node --check 23 inline-скриптов без ошибок, jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 12 страницах (служебный ._index.html от macOS не в счёт, в репозиторий не попадает), самопроверка __tempSelfTest: 20 °C = 68 °F = 293,15 K, 98,6 °F = 37 °C, 0 K = −273,15 °C = −459,67 °F, −40 °C = −40 °F, 350 °F = 176,67 °C; все 54 строки таблиц сверены с точными формулами (python Fraction, 0 расхождений); tests/test-conversions.js 87/87; google-site-verification на главной на месте (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw). Headless Chrome на box не запустился (таймаут 60 с), проверка в браузере выполнена через jsdom. HTTP: страница 200 (≈30 с после пуша), sitemap.xml 200 (содержит новый URL), главная 200 (тег верификации на месте). growth-plan.md: пункт 3 отмечен как сделанный. Черновик анонса (Telegram 513 симв., X 176 симв. с t.co): social-drafts/2026-12-04.md, ничего не публиковалось. Search Console: проверка URL — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, появилось окно «Проверяется возможность индексации URL…», итоговое подтверждение зафиксировать не удалось (окно закрылось раньше). Повторно не нажималось. Sitemap повторно не отправлялся."
-  },
-  {
-   "date": "2026-12-05T03:10 MSK",
-   "routine": "Ночная публикация",
-   "result": "Добавлена и опубликована страница «Перевод длины: мили, футы, дюймы, ярды и километры» (perevod-dliny.html), пункт 4 бэклога: калькулятор длины на 13 единиц (мм, см, м, км, дюймы, футы, ярды, мили, морские мили, вершки, аршины, сажени, вёрсты), перевод роста футы/дюймы ↔ см, точные коэффициенты, таблицы (мили→км, км→мили с полумарафоном и марафоном, дюймы→см, футы→м, ярды→м, рост 4′10″–6′6″, старорусские меры), 4 вопроса (FAQPage). URL: https://adiga01fcb-coder.github.io/unit-converter/perevod-dliny.html. Коммит 4c944db «Новая страница: Перевод длины». tools/seo-sync.py: ссылка в навигации и «Справочнике» главной, блок «Другие калькуляторы» на всех страницах, хлебные крошки, sitemap.xml на 13 URL; в seo-sync.py добавлены короткое название и описание, в tests/pages-jsdom-check.mjs — самопроверка __lenSelfTest. Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261205-025410.tar.gz. Проверки: HTML (теги сбалансированы) на всех 13 страницах, JSON-LD валиден, node --check всех inline-скриптов, app.js и conversions.js без ошибок; jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 13 страницах, блок «Другие калькуляторы» 12 ссылок; самопроверка __lenSelfTest: 1 миля = 1,609344 км, 1 км = 0,621371 мили, 1 дюйм = 2,54 см, 6 футов = 1,8288 м, 1 ярд = 0,9144 м, морская миля = 1852 м, сажень = 7 футов, 5′11″ = 180,34 см, 180 см = 5′10,9″; все 83 строки таблиц сверены с точными определениями (python Fraction, 0 расхождений); tests/test-conversions.js 87/87; google-site-verification на главной на месте (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw). HTTP: ok, perevod-dliny.html 200, sitemap.xml 200 (13 URL, содержит новую страницу), главная 200 (ссылка на новую страницу и тег верификации на месте) через ~15 с после пуша. growth-plan.md: пункт 4 отмечен как сделанный. Черновик анонса (Telegram 480 симв., X 191 симв. с t.co): social-drafts/2026-12-05.md, ничего не публиковалось. Search Console: perevod-dliny.html (2026-12-05): проверка URL — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, подтверждение: «Отправлен запрос на индексирование. URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся."
-  },
-  {
-   "date": "2026-12-06T03:01 MSK",
-   "routine": "Ночная публикация",
-   "result": "Добавлена и опубликована страница «Перевод веса: фунты, унции, стоуны и килограммы» (perevod-vesa.html), пункт 5 бэклога: калькулятор веса на 15 единиц (мг, г, кг, т, караты, граны, унции, тройские унции, фунты, стоуны, короткие и длинные тонны, золотники, русские фунты, пуды), перевод стоуны/фунты ↔ кг, точные коэффициенты, таблицы (фунты→кг, кг→фунты, унции→г, г→унции, стоуны→кг, тройские унции→г, старорусские меры), 4 вопроса (FAQPage). URL: https://adiga01fcb-coder.github.io/unit-converter/perevod-vesa.html. Коммит 38b49f1 «Новая страница: Перевод веса». tools/seo-sync.py: ссылка в навигации и «Справочнике» главной, блок «Другие калькуляторы» на всех страницах, хлебные крошки, sitemap.xml на 14 URL; в seo-sync.py добавлены короткое название и описание, в tests/pages-jsdom-check.mjs — самопроверка __wtSelfTest. Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261206-025451.tar.gz. Проверки: HTML (теги сбалансированы) на всех 14 страницах (единственное замечание парсера — самозакрывающийся тег google-site-verification на главной, не трогали), JSON-LD валиден, node --check всех inline-скриптов, app.js и conversions.js без ошибок; jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 14 страницах, блок «Другие калькуляторы» 13 ссылок; самопроверка __wtSelfTest: 1 фунт = 0,45359237 кг, 1 кг = 2,2046226 фунта, 1 унция = 28,349523125 г, 1 стоун = 6,35029318 кг, тройская унция = 31,1034768 г, гран = 64,79891 мг, карат = 0,2 г, пуд = 16,3804964 кг, короткая тонна = 907,18474 кг, длинная тонна = 1016,0469088 кг, 11 st 4 lb = 71,6676 кг, 70 кг = 11 st 0,3 lb; все строки таблиц сгенерированы из точных определений (python Fraction); русский фунт 409,51241 г сверен с Положением 1899 г. (booksite.ru, opoccuu.com); tests/test-conversions.js 87/87; google-site-verification на главной на месте. HTTP: ok, perevod-vesa.html 200, sitemap.xml 200 (14 URL, содержит новую страницу), главная 200 (ссылка на новую страницу и тег верификации на месте) через ~15 с после пуша. growth-plan.md: пункт 5 отмечен как сделанный. Черновик анонса (Telegram 494 симв., X 168 симв. с t.co): social-drafts/2026-12-06.md, ничего не публиковалось. Search Console: perevod-vesa.html (2026-12-06): проверка URL — «URL нет в индексе Google / URL неизвестен Google»; «Запросить индексирование» нажато один раз, подтверждение: «Отправлен запрос на индексирование. URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся."
-  }
- ]
 }

@@ -22,6 +22,7 @@ SHORT = {  # короткие названия для хлебных кроше�
     'kalkulyator-nds.html': 'Калькулятор НДС', 'kalkulyator-vozrasta.html': 'Калькулятор возраста',
     'perevod-temperatury.html': 'Перевод температуры', 'perevod-dliny.html': 'Перевод длины',
     'perevod-vesa.html': 'Перевод веса', 'kalkulyator-ipoteki.html': 'Калькулятор ипотеки',
+    'kalkulyator-kredita.html': 'Калькулятор кредита',
 }
 def short(f, topic): return SHORT.get(f, topic)
 
@@ -112,6 +113,7 @@ HANDBOOK = {
     'perevod-dliny.html': '<li><a href="perevod-dliny.html">Перевод длины</a> — мили, футы, дюймы и ярды в километры, метры и сантиметры и обратно, рост в футах и дюймах, старорусские меры, точные коэффициенты и таблицы.</li>',
     'perevod-vesa.html': '<li><a href="perevod-vesa.html">Перевод веса</a> — фунты, унции, стоуны, тройские унции и пуды в килограммы и граммы и обратно, вес в стоунах и фунтах, точные коэффициенты и таблицы.</li>',
     'kalkulyator-ipoteki.html': '<li><a href="kalkulyator-ipoteki.html">Калькулятор ипотеки</a> — ежемесячный платёж, переплата и график погашения по годам, аннуитетные и дифференцированные платежи, таблица платежей на 1 млн ₽.</li>',
+    'kalkulyator-kredita.html': '<li><a href="kalkulyator-kredita.html">Калькулятор кредита</a> — ежемесячный платёж и переплата по потребительскому кредиту, помесячный график погашения, аннуитетные и дифференцированные платежи, таблица платежей на 100 000 ₽.</li>',
 }
 def index_handbook():
     p = ROOT + 'index.html'

@@ -29,6 +29,7 @@ for (const f of files) {
   if (f === "perevod-dliny.html") o.self = w.__lenSelfTest(), o.main = d.querySelector("[data-ln-main]").textContent, o.h = d.querySelector("[data-h-main]").textContent;
   if (f === "perevod-vesa.html") o.self = w.__wtSelfTest(), o.main = d.querySelector("[data-wt-main]").textContent, o.s = d.querySelector("[data-s-main]").textContent;
   if (f === "kalkulyator-ipoteki.html") o.self = w.__mortSelfTest(), o.main = d.querySelector("[data-m-main]").textContent;
+  if (f === "kalkulyator-kredita.html") o.self = w.__credSelfTest(), o.main = d.querySelector("[data-c-main]").textContent;
   if (f === "index.html") o.gsv = d.querySelector('meta[name="google-site-verification"]')?.content;
   if (errs.length || broken.length || o.h1 !== 1) bad++;
   out[f] = o; dom.window.close();

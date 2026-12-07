@@ -179,6 +179,13 @@
         "status": "ok, kalkulyator-ipoteki.html 200, sitemap.xml 200 (15 URL, содержит новую страницу), главная 200 (ссылка на новую страницу и тег верификации на месте) через ~1 мин после пуша"
       },
       "checks": "HTML новой страницы сбалансирован, JSON-LD валиден (WebApplication+FAQPage+BreadcrumbList), node --check inline-скрипта ok; jsdom: 0 ошибок консоли и 0 битых внутренних ссылок на всех 15 страницах, один h1, блок «Другие калькуляторы» 14 ссылок; самопроверка __mortSelfTest совпала до копейки с независимым расчётом в python Fraction: 4 500 000 ₽, 18 %, 20 лет — аннуитет 69 449,02 ₽, всего 16 667 760,80 ₽, переплата 12 167 760,80 ₽; дифференцированный 86 250 → 19 031,25 ₽, переплата 8 133 750 ₽; 15 лет — 72 468,95 ₽ / 8 544 408,11 ₽; 30 лет — 67 818,84 ₽ / 19 914 810,80 ₽; 1 млн ₽ под 10 % на 10 лет — 13 215,07 ₽; все 35 ячеек таблицы на 1 млн ₽ совпали; tests/test-conversions.js 87/87; google-site-verification на главной на месте."
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "Калькулятор кредита",
+      "file": "kalkulyator-kredita.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-kredita.html",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261208-024956.tar.gz"
     }
   ],
   "searchConsole": {

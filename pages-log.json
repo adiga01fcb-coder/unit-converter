@@ -192,6 +192,21 @@
         "status": "ok, kalkulyator-kredita.html 200, sitemap.xml 200 (16 URL, содержит новую страницу), главная 200 (ссылка на новую страницу и тег верификации на месте) через ~20 с после пуша"
       },
       "checks": "HTML и JS ок (node --check inline-скрипта), JSON-LD валиден (WebApplication+FAQPage+BreadcrumbList); jsdom: 0 ошибок консоли, 0 битых внутренних ссылок и один h1 на всех 16 страницах, «Другие калькуляторы» 15 ссылок; самопроверка __credSelfTest совпала до копейки с независимым расчётом в python Fraction: 300 000 ₽ под 25 % — 12 мес. 28 513,26 ₽ / всего 342 159,13 ₽ / переплата 42 159,13 ₽; 24 мес. 16 011,46 ₽ / 84 274,95 ₽; 36 мес. 11 927,95 ₽ / 429 406,05 ₽ / 129 406,05 ₽; 60 мес. 8 805,40 ₽ / 228 323,71 ₽; дифференцированный 36 мес. 14 583,33 → 8 507,06 ₽, переплата 115 625,05 ₽; все 42 ячейки таблицы на 100 000 ₽ (10–40 %, 6–60 мес.) совпали; tests/test-conversions.js 87/87; google-site-verification на главной на месте."
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Калькулятор НДФЛ",
+      "file": "kalkulyator-ndfl.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-ndfl.html",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261209-025004.tar.gz",
+      "socialDraft": "social-drafts/2026-12-09.md",
+      "published": {
+        "commit": "",
+        "status": "в процессе"
+      },
+      "checks": "",
+      "ratesSource": "ст. 224 НК РФ (ред. 176-ФЗ от 12.07.2024; consultant.ru, ред. от 30.11.2026), nalog.gov.ru (rn61/taxation/taxes/ndfl, nu/, новость УФНС Ставрополь 02.10.2026: пример 3 млн ₽ → 402 000 ₽); сверено 2026-12-09",
+      "searchConsole": "(не трогалось ночным прогоном — допишет Азамат)"
     }
   ],
   "searchConsole": {

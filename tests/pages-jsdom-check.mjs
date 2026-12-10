@@ -31,6 +31,7 @@ for (const f of files) {
   if (f === "kalkulyator-ipoteki.html") o.self = w.__mortSelfTest(), o.main = d.querySelector("[data-m-main]").textContent;
   if (f === "kalkulyator-kredita.html") o.self = w.__credSelfTest(), o.main = d.querySelector("[data-c-main]").textContent;
   if (f === "kalkulyator-ndfl.html") o.self = w.__ndflSelfTest(), o.main = d.querySelector("[data-f-main]").textContent;
+  if (f === "kalkulyator-otpusknyh.html") o.self = w.__vacSelfTest(), o.main = d.querySelector("[data-o-main]").textContent, o.dates = d.querySelector("[data-o-dates]").textContent;
   if (f === "index.html") o.gsv = d.querySelector('meta[name="google-site-verification"]')?.content;
   if (errs.length || broken.length || o.h1 !== 1) bad++;
   out[f] = o; dom.window.close();

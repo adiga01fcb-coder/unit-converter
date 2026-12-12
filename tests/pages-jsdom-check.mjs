@@ -33,6 +33,7 @@ for (const f of files) {
   if (f === "kalkulyator-ndfl.html") o.self = w.__ndflSelfTest(), o.main = d.querySelector("[data-f-main]").textContent;
   if (f === "kalkulyator-otpusknyh.html") o.self = w.__vacSelfTest(), o.main = d.querySelector("[data-o-main]").textContent, o.dates = d.querySelector("[data-o-dates]").textContent;
   if (f === "proizvodstvennyj-kalendar.html") o.self = w.__workSelfTest(), o.main = d.querySelector("[data-w-main]").textContent, o.add = d.querySelector("[data-w-add]").textContent;
+  if (f === "kalkulyator-ploshchadi-i-obema.html") o.self = w.__areaSelfTest(), o.main = d.querySelector("[data-p-main]").textContent, o.vol = d.querySelector("[data-v-main]").textContent;
   if (f === "index.html") o.gsv = d.querySelector('meta[name="google-site-verification"]')?.content;
   if (errs.length || broken.length || o.h1 !== 1) bad++;
   out[f] = o; dom.window.close();

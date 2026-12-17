@@ -38,6 +38,7 @@ for (const f of files) {
   if (f === "kalkulyator-kraski-i-plitki.html") o.self = w.__paintTileSelfTest(), o.main = d.querySelector("[data-k-main]").textContent, o.tiles = d.querySelector("[data-p-main]").textContent;
   if (f === "perevod-skorosti.html") o.self = w.__speedSelfTest(), o.main = d.querySelector("[data-sp-main]").textContent, o.pace = d.querySelector("[data-pc-main]").textContent;
   if (f === "perevod-davleniya.html") o.self = w.__pressureSelfTest(), o.main = d.querySelector("[data-pr-main]").textContent;
+  if (f === "perevod-moshchnosti-i-energii.html") o.self = w.__powerSelfTest(), o.main = d.querySelector("[data-pw-main]").textContent, o.en = d.querySelector("[data-en-main]").textContent, o.ec = d.querySelector("[data-ec-main]").textContent;
   if (f === "index.html") o.gsv = d.querySelector('meta[name="google-site-verification"]')?.content;
   if (errs.length || broken.length || o.h1 !== 1) bad++;
   out[f] = o; dom.window.close();

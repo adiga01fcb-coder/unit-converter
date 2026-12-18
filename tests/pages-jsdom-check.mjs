@@ -40,6 +40,7 @@ for (const f of files) {
   if (f === "perevod-davleniya.html") o.self = w.__pressureSelfTest(), o.main = d.querySelector("[data-pr-main]").textContent;
   if (f === "perevod-moshchnosti-i-energii.html") o.self = w.__powerSelfTest(), o.main = d.querySelector("[data-pw-main]").textContent, o.en = d.querySelector("[data-en-main]").textContent, o.ec = d.querySelector("[data-ec-main]").textContent;
   if (f === "perevod-dannyh-i-skorosti-interneta.html") o.self = w.__dataSelfTest(), o.main = d.querySelector("[data-dt-main]").textContent, o.sp = d.querySelector("[data-sp-main]").textContent, o.dl = d.querySelector("[data-dl-main]").textContent;
+  if (f === "razmery-bumagi.html") o.self = w.__paperSelfTest(), o.main = d.querySelector("[data-pg-main]").textContent, o.px = d.querySelector("[data-px-main]").textContent, o.wt = d.querySelector("[data-wt-main]").textContent;
   if (f === "index.html") o.gsv = d.querySelector('meta[name="google-site-verification"]')?.content;
   if (errs.length || broken.length || o.h1 !== 1) bad++;
   out[f] = o; dom.window.close();

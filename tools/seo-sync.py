@@ -32,6 +32,7 @@ SHORT = {  # короткие названия для хлебных кроше�
     'perevod-davleniya.html': 'Перевод давления',
     'perevod-moshchnosti-i-energii.html': 'Мощность и энергия',
     'perevod-dannyh-i-skorosti-interneta.html': 'Данные и интернет',
+    'razmery-bumagi.html': 'Размеры бумаги',
 }
 def short(f, topic): return SHORT.get(f, topic)
 

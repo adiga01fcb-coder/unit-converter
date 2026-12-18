@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8XR64HK3S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8XR64HK3S');
+  </script>
+  <title>Перевод байтов в биты, Мбит/с в МБ/с — калькулятор данных и скорости интернета</title>
+  <meta name="description" content="Онлайн-перевод объёма данных (биты, байты, КБ/КиБ, МБ/МиБ, ГБ/ГиБ, ТБ/ТиБ) и скорости интернета (Мбит/с в МБ/с и МиБ/с). Калькулятор времени скачивания файла, точные коэффициенты IEC/SI и таблицы.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://adiga01fcb-coder.github.io/unit-converter/perevod-dannyh-i-skorosti-interneta.html">
+  <meta property="og:title" content="Перевод данных и скорости интернета: биты, байты, Мбит/с и МБ/с">
+  <meta property="og:description" content="Калькулятор объёма данных (SI и IEC), скорости интернета (Мбит/с ↔ МБ/с) и времени скачивания файла. Таблицы тарифов и реального объёма дисков в Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/perevod-dannyh-i-skorosti-interneta.html">
+  <meta property="og:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <meta property="og:site_name" content="Конвертер единиц">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Перевод данных и скорости интернета: биты, байты, Мбит/с и МБ/с">
+  <meta name="twitter:description" content="Калькулятор объёма данных (SI и IEC), скорости интернета (Мбит/с ↔ МБ/с) и времени скачивания файла. Таблицы тарифов и реального объёма дисков в Windows.">
+  <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Перевод данных и скорости интернета",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "ru",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
+        "description": "Перевод объёма данных (бит, байт, КБ/КиБ, МБ/МиБ, ГБ/ГиБ, ТБ/ТиБ, ПБ), скорости интернета (бит/с, кбит/с, Мбит/с, Гбит/с, КБ/с, МБ/с, МиБ/с) и расчёт времени скачивания файла."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Почему 100 Мбит/с — это 12,5 МБ/с, а не 100?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "В 1 байте 8 бит, а провайдеры указывают скорость канала в мегабитах в секунду (Мбит/с). Чтобы получить мегабайты в секунду (МБ/с), нужно разделить Мбит/с на 8: 100 / 8 = 12,5 МБ/с (или ≈ 11,92 МиБ/с, если программа считает по двоичной системе 1024)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "В чём разница между МБ (SI) и МиБ (IEC)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Десятичный мегабайт (МБ, стандарт SI) равен 1 000 000 байт (10⁶). Двоичный мебибайт (МиБ, стандарт IEC 80000-13) равен 1 048 576 байт (2²⁰), то есть на 4,86 % больше. Для гигабайта и гибибайта разница составляет 7,37 %, для терабайта и тебибайта — 9,95 %."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Почему диск на 1 ТБ показывает в Windows 931 ГБ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Производители накопителей указывают объём в десятичных терабайтах: 1 ТБ = 1 000 000 000 000 байт. Windows делит это число на 1 073 741 824 (2³⁰, гибибайты), но подписывает результат как «ГБ»: 10¹² / 2³⁰ ≈ 931,32 ГиБ. Объём диска никуда не пропал — различается только система подсчёта."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Почему реальная скорость скачивания ниже тарифной?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Около 5–10 % канала уходит на служебные заголовки сетевых протоколов (Ethernet, IP, TCP/TLS). Дополнительно скорость могут ограничивать Wi-Fi, роутер, загруженность сервера или диска. При тарифе 100 Мбит/с (теоретически 12,5 МБ/с) реальная загрузка файла обычно держится в районе 11–11,8 МБ/с."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Данные и интернет",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/perevod-dannyh-i-skorosti-interneta.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#osnovnoe">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" width="32" height="32" alt="">
+        Конвертер единиц
+      </a>
+      <nav class="toc" aria-label="Содержание">
+        <a href="index.html">На главную</a>
+        <a href="index.html#spravochnik">Все калькуляторы</a>
+        <a href="#obyem">Объём данных</a>
+        <a href="#skorost">Скорость интернета</a>
+        <a href="#skachivanie">Время скачивания</a>
+        <a href="#koeffitsienty">SI и IEC</a>
+        <a href="#tarify">Тарифы</a>
+        <a href="#nakopiteli">Диски в Windows</a>
+        <a href="#voprosy">Вопросы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="osnovnoe">
+    <div class="wrap">
+      <!-- bc:start -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Данные и интернет</li>
+        </ol>
+      </nav>
+      <!-- bc:end -->
+      <header class="hero" id="verh">
+        <h1>Перевод данных и скорости интернета: байты, биты, Мбит/с</h1>
+        <p>Переводите объём файлов и дисков между битами, байтами, десятичными (КБ, МБ, ГБ, ТБ) и двоичными (КиБ, МиБ, ГиБ, ТиБ) единицами, а скорость интернета — из мегабит в секунду в мегабайты в секунду и обратно. Ниже — калькулятор времени скачивания файла, точные коэффициенты стандарта IEC 80000-13 и таблицы тарифов и накопителей.</p>
+      </header>
+
+      <!--
+        Подключение Google AdSense (неактивно, пока нет настоящего идентификатора):
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+      -->
+      <div class="ad-slot ad-slot--banner" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" aria-label="Рекламный блок">
+        <span class="ad-slot__label">Реклама</span>
+        <span class="ad-slot__note">Место для рекламного блока (заглушка, код не загружается)</span>
+      </div>
+
+      <section class="card" id="obyem">
+        <h2>Калькулятор объёма данных</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="dt-val">Объём данных</label>
+            <input id="dt-val" type="text" inputmode="decimal" autocomplete="off" value="1">
+          </div>
+          <div class="field">
+            <label for="dt-unit">Единица</label>
+            <select id="dt-unit">
+              <option value="bit">Биты, бит</option>
+              <option value="b">Байты, Б</option>
+              <option value="kb">Килобайты (SI, 10³), КБ</option>
+              <option value="kib">Кибибайты (IEC, 2¹⁰), КиБ</option>
+              <option value="mb">Мегабайты (SI, 10⁶), МБ</option>
+              <option value="mib">Мебибайты (IEC, 2²⁰), МиБ</option>
+              <option value="gb" selected>Гигабайты (SI, 10⁹), ГБ</option>
+              <option value="gib">Гибибайты (IEC, 2³⁰), ГиБ</option>
+              <option value="tb">Терабайты (SI, 10¹²), ТБ</option>
+              <option value="tib">Тебибайты (IEC, 2⁴⁰), ТиБ</option>
+              <option value="pb">Петабайты (SI, 10¹⁵), ПБ</option>
+            </select>
+          </div>
+        </div>
+        <p class="result-line" data-dt-main aria-live="polite"></p>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Объём данных во всех единицах</caption>
+            <thead><tr><th>Единица</th><th>Значение</th></tr></thead>
+            <tbody data-dt-out></tbody>
+          </table>
+        </div>
+
+        <h2 id="skorost">Калькулятор скорости интернета</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="sp-val">Скорость</label>
+            <input id="sp-val" type="text" inputmode="decimal" autocomplete="off" value="100">
+          </div>
+          <div class="field">
+            <label for="sp-unit">Единица</label>
+            <select id="sp-unit">
+              <option value="bps">Биты в секунду, бит/с</option>
+              <option value="kbps">Килобиты в секунду, кбит/с</option>
+              <option value="mbps" selected>Мегабиты в секунду, Мбит/с</option>
+              <option value="gbps">Гигабиты в секунду, Гбит/с</option>
+              <option value="Bs">Байты в секунду, Б/с</option>
+              <option value="kBs">Килобайты в секунду (SI), КБ/с</option>
+              <option value="kiBs">Кибибайты в секунду (IEC), КиБ/с</option>
+              <option value="MBs">Мегабайты в секунду (SI), МБ/с</option>
+              <option value="MiBs">Мебибайты в секунду (IEC), МиБ/с</option>
+              <option value="GBs">Гигабайты в секунду (SI), ГБ/с</option>
+            </select>
+          </div>
+        </div>
+        <p class="result-line" data-sp-main aria-live="polite"></p>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Скорость передачи данных во всех единицах</caption>
+            <thead><tr><th>Единица</th><th>Значение</th></tr></thead>
+            <tbody data-sp-out></tbody>
+          </table>
+        </div>
+        <p class="note">По стандарту IEC 80000-13: 1 байт = 8 бит, десятичные приставки SI (КБ, МБ, ГБ, ТБ и скорости кбит/с, Мбит/с, Гбит/с) кратны 1000, двоичные приставки IEC (КиБ, МиБ, ГиБ, ТиБ) кратны 1024.</p>
+      </section>
+
+      <section class="card" id="skachivanie">
+        <h2>Калькулятор времени скачивания файла</h2>
+        <p>Посчитайте, сколько времени займёт загрузка фильма, игры или резервной копии при вашей скорости интернета. При эффективности 100 % показан теоретический минимум; для реальной загрузки по TCP/IP и Wi-Fi обычно задают 85–90 %.</p>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="dl-size">Размер файла</label>
+            <input id="dl-size" type="text" inputmode="decimal" autocomplete="off" value="10">
+          </div>
+          <div class="field">
+            <label for="dl-sunit">Единица размера</label>
+            <select id="dl-sunit">
+              <option value="kb">КБ (SI)</option>
+              <option value="mb">МБ (SI)</option>
+              <option value="mib">МиБ (IEC)</option>
+              <option value="gb" selected>ГБ (SI)</option>
+              <option value="gib">ГиБ (IEC)</option>
+              <option value="tb">ТБ (SI)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="dl-speed">Скорость интернета</label>
+            <input id="dl-speed" type="text" inputmode="decimal" autocomplete="off" value="100">
+          </div>
+          <div class="field">
+            <label for="dl-vunit">Единица скорости</label>
+            <select id="dl-vunit">
+              <option value="kbps">кбит/с</option>
+              <option value="mbps" selected>Мбит/с</option>
+              <option value="gbps">Гбит/с</option>
+              <option value="MBs">МБ/с (SI)</option>
+              <option value="MiBs">МиБ/с (IEC)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="dl-eff">Эффективность канала, %</label>
+            <input id="dl-eff" type="text" inputmode="decimal" autocomplete="off" value="100">
+          </div>
+        </div>
+        <p class="result-line" data-dl-main aria-live="polite"></p>
+      </section>
+
+      <section class="card" id="koeffitsienty">
+        <h2>Десятичные (SI) и двоичные (IEC) единицы</h2>
+        <p>Путаница с размерами файлов и дисков возникает из-за двух систем приставок. В системе SI шаг равен 1000 (10³): так маркируют жёсткие диски, SSD, флешки, трафик и так показывает размеры macOS. В двоичной системе IEC 80000-13 шаг равен 1024 (2¹⁰): так считают оперативную память и файловые размеры в Windows (хотя в интерфейсе Windows вместо «ГиБ» часто пишут «ГБ»).</p>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Сравнение десятичных (SI) и двоичных (IEC) приставок</caption>
+            <thead><tr><th>Десятичная (SI)</th><th>Байт</th><th>Двоичная (IEC)</th><th>Байт</th><th>Разница</th></tr></thead>
+            <tbody>
+              <tr><td>1 КБ (килобайт) (10³)</td><td>1 000</td><td>1 КиБ (кибибайт) (2¹⁰)</td><td>1 024</td><td>+2,40 %</td></tr>
+              <tr><td>1 МБ (мегабайт) (10⁶)</td><td>1 000 000</td><td>1 МиБ (мебибайт) (2²⁰)</td><td>1 048 576</td><td>+4,86 %</td></tr>
+              <tr><td>1 ГБ (гигабайт) (10⁹)</td><td>1 000 000 000</td><td>1 ГиБ (гибибайт) (2³⁰)</td><td>1 073 741 824</td><td>+7,37 %</td></tr>
+              <tr><td>1 ТБ (терабайт) (10¹²)</td><td>1 000 000 000 000</td><td>1 ТиБ (тебибайт) (2⁴⁰)</td><td>1 099 511 627 776</td><td>+9,95 %</td></tr>
+              <tr><td>1 ПБ (петабайт) (10¹⁵)</td><td>10¹⁵</td><td>1 ПиБ (пебибайт) (2⁵⁰)</td><td>1 125 899 906 842 624</td><td>+12,59 %</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="tarify">
+        <h2>Скорость интернета: Мбит/с в МБ/с и время скачивания</h2>
+        <p>Провайдеры измеряют пропускную способность канала в мегабитах в секунду (Мбит/с, Mbps), а браузеры, торрент-клиенты и загрузчики игр — в мегабайтах (МБ/с) или мебибайтах (МиБ/с) в секунду. Поскольку в 1 байте 8 бит, скорость в МБ/с всегда ровно в 8 раз меньше значения в Мбит/с.</p>
+        <h3>Популярные тарифы интернета</h3>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Перевод Мбит/с в МБ/с и МиБ/с (теоретический максимум)</caption>
+            <thead><tr><th>Тариф</th><th>МБ/с (SI)</th><th>МиБ/с (IEC)</th><th>1 ГБ</th><th>10 ГБ</th></tr></thead>
+            <tbody>
+              <tr><td>10 Мбит/с</td><td>1,25</td><td>1,19</td><td>13 мин 20 с</td><td>2 ч 13 мин 20 с</td></tr>
+              <tr><td>25 Мбит/с</td><td>3,13</td><td>2,98</td><td>5 мин 20 с</td><td>53 мин 20 с</td></tr>
+              <tr><td>50 Мбит/с</td><td>6,25</td><td>5,96</td><td>2 мин 40 с</td><td>26 мин 40 с</td></tr>
+              <tr><td>100 Мбит/с</td><td>12,5</td><td>11,92</td><td>1 мин 20 с</td><td>13 мин 20 с</td></tr>
+              <tr><td>200 Мбит/с</td><td>25</td><td>23,84</td><td>40 с</td><td>6 мин 40 с</td></tr>
+              <tr><td>300 Мбит/с</td><td>37,5</td><td>35,76</td><td>27 с</td><td>4 мин 27 с</td></tr>
+              <tr><td>500 Мбит/с</td><td>62,5</td><td>59,60</td><td>16 с</td><td>2 мин 40 с</td></tr>
+              <tr><td>1 Гбит/с</td><td>125</td><td>119,21</td><td>8 с</td><td>1 мин 20 с</td></tr>
+              <tr><td>2,5 Гбит/с</td><td>312,5</td><td>298,02</td><td>3 с</td><td>32 с</td></tr>
+              <tr><td>10 Гбит/с</td><td>1250</td><td>1192,09</td><td>1 с</td><td>8 с</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Сколько качается файл на разных тарифах</h3>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Теоретическое время скачивания (эффективность 100 %)</caption>
+            <thead><tr><th>Размер файла</th><th>50 Мбит/с</th><th>100 Мбит/с</th><th>300 Мбит/с</th><th>500 Мбит/с</th><th>1 Гбит/с</th></tr></thead>
+            <tbody>
+              <tr><td>100 МБ</td><td>16 с</td><td>8 с</td><td>3 с</td><td>2 с</td><td>1 с</td></tr>
+              <tr><td>1 ГБ</td><td>2 мин 40 с</td><td>1 мин 20 с</td><td>27 с</td><td>16 с</td><td>8 с</td></tr>
+              <tr><td>10 ГБ</td><td>26 мин 40 с</td><td>13 мин 20 с</td><td>4 мин 27 с</td><td>2 мин 40 с</td><td>1 мин 20 с</td></tr>
+              <tr><td>50 ГБ</td><td>2 ч 13 мин 20 с</td><td>1 ч 6 мин 40 с</td><td>22 мин 13 с</td><td>13 мин 20 с</td><td>6 мин 40 с</td></tr>
+              <tr><td>100 ГБ</td><td>4 ч 26 мин 40 с</td><td>2 ч 13 мин 20 с</td><td>44 мин 27 с</td><td>26 мин 40 с</td><td>13 мин 20 с</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="nakopiteli">
+        <h2>Реальный объём дисков и флешек в Windows</h2>
+        <p>Если на коробке SSD или жёсткого диска написано «1 ТБ», это 1 000 000 000 000 байт. Windows делит этот объём на 1024³ (гибибайты) и показывает 931,32 ГБ. Чем больше накопитель, тем заметнее расхождение между маркировкой и числом в проводнике.</p>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Объём накопителя на этикетке и в Windows (до разметки)</caption>
+            <thead><tr><th>На этикетке (SI)</th><th>В Windows (ГиБ)</th><th>В ТиБ (IEC)</th></tr></thead>
+            <tbody>
+              <tr><td>64 ГБ</td><td>59,60 ГиБ</td><td>—</td></tr>
+              <tr><td>128 ГБ</td><td>119,21 ГиБ</td><td>—</td></tr>
+              <tr><td>256 ГБ</td><td>238,42 ГиБ</td><td>—</td></tr>
+              <tr><td>500 ГБ</td><td>465,66 ГиБ</td><td>—</td></tr>
+              <tr><td>512 ГБ</td><td>476,84 ГиБ</td><td>—</td></tr>
+              <tr><td>1 ТБ</td><td>931,32 ГиБ</td><td>0,91 ТиБ</td></tr>
+              <tr><td>2 ТБ</td><td>1862,65 ГиБ</td><td>1,82 ТиБ</td></tr>
+              <tr><td>4 ТБ</td><td>3725,29 ГиБ</td><td>3,64 ТиБ</td></tr>
+              <tr><td>8 ТБ</td><td>7450,58 ГиБ</td><td>7,28 ТиБ</td></tr>
+              <tr><td>10 ТБ</td><td>9313,23 ГиБ</td><td>9,09 ТиБ</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="voprosy">
+        <h2>Частые вопросы</h2>
+        <p><strong>Почему 100 Мбит/с — это 12,5 МБ/с, а не 100?</strong> В 1 байте 8 бит, а провайдеры указывают скорость канала в мегабитах в секунду (Мбит/с). Чтобы получить мегабайты в секунду (МБ/с), нужно разделить Мбит/с на 8: 100 / 8 = 12,5 МБ/с (или ≈ 11,92 МиБ/с, если программа считает по двоичной системе 1024).</p>
+        <p><strong>В чём разница между МБ (SI) и МиБ (IEC)?</strong> Десятичный мегабайт (МБ, стандарт SI) равен 1 000 000 байт (10⁶). Двоичный мебибайт (МиБ, стандарт IEC 80000-13) равен 1 048 576 байт (2²⁰), то есть на 4,86 % больше. Для гигабайта и гибибайта разница составляет 7,37 %, для терабайта и тебибайта — 9,95 %.</p>
+        <p><strong>Почему диск на 1 ТБ показывает в Windows 931 ГБ?</strong> Производители накопителей указывают объём в десятичных терабайтах: 1 ТБ = 1 000 000 000 000 байт. Windows делит это число на 1 073 741 824 (2³⁰, гибибайты), но подписывает результат как «ГБ»: 10¹² / 2³⁰ ≈ 931,32 ГиБ. Объём диска никуда не пропал — различается только система подсчёта.</p>
+        <p><strong>Почему реальная скорость скачивания ниже тарифной?</strong> Около 5–10 % канала уходит на служебные заголовки сетевых протоколов (Ethernet, IP, TCP/TLS). Дополнительно скорость могут ограничивать Wi-Fi, роутер, загруженность сервера или диска. При тарифе 100 Мбит/с (теоретически 12,5 МБ/с) реальная загрузка файла обычно держится в районе 11–11,8 МБ/с.</p>
+      </section>
+
+      <!-- related:start -->
+      <section class="card related" id="drugie-kalkulyatory">
+        <h2>Другие калькуляторы и таблицы</h2>
+        <ul>
+          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>
+          <li><a href="razmery-obuvi.html">Размеры обуви</a></li>
+          <li><a href="kalkulyator-imt.html">Калькулятор ИМТ</a></li>
+          <li><a href="kalkulyator-procentov.html">Калькулятор процентов</a></li>
+          <li><a href="diagonal-televizora.html">Диагональ телевизора</a></li>
+          <li><a href="rimskie-cifry.html">Римские цифры</a></li>
+          <li><a href="kalkulyator-dney.html">Дни между датами</a></li>
+          <li><a href="skolko-gramm-v-stakane.html">Граммы в стакане и ложке</a></li>
+          <li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a></li>
+          <li><a href="kalkulyator-nds.html">Калькулятор НДС</a></li>
+          <li><a href="kalkulyator-vozrasta.html">Калькулятор возраста</a></li>
+          <li><a href="perevod-temperatury.html">Перевод температуры</a></li>
+          <li><a href="perevod-dliny.html">Перевод длины</a></li>
+          <li><a href="perevod-vesa.html">Перевод веса</a></li>
+          <li><a href="kalkulyator-ipoteki.html">Калькулятор ипотеки</a></li>
+          <li><a href="kalkulyator-kredita.html">Калькулятор кредита</a></li>
+          <li><a href="kalkulyator-ndfl.html">Калькулятор НДФЛ</a></li>
+          <li><a href="kalkulyator-otpusknyh.html">Калькулятор отпускных</a></li>
+          <li><a href="proizvodstvennyj-kalendar.html">Производственный календарь</a></li>
+          <li><a href="kalkulyator-ploshchadi-i-obema.html">Площадь и объём</a></li>
+          <li><a href="kalkulyator-oboev.html">Калькулятор обоев</a></li>
+          <li><a href="kalkulyator-kraski-i-plitki.html">Краска и плитка</a></li>
+          <li><a href="perevod-skorosti.html">Перевод скорости</a></li>
+          <li><a href="perevod-davleniya.html">Перевод давления</a></li>
+          <li><a href="perevod-moshchnosti-i-energii.html">Мощность и энергия</a></li>
+        </ul>
+      </section>
+      <!-- related:end -->
+
+      <footer class="site-footer">
+        <p><a href="index.html">На главную: конвертер единиц</a></p>
+        <p>Расчёты выполняются в браузере по точным определениям IEC 80000-13 и SI; значения в таблицах округлены.</p>
+      </footer>
+    </div>
+  </main>
+  <script>
+  (function () {
+    "use strict";
+    function $(id) { return document.getElementById(id); }
+    // объём данных в байтах: 1 байт = 8 бит; SI = 1000^n; IEC = 1024^n
+    var DT = { bit: 0.125, b: 1, kb: 1e3, kib: 1024, mb: 1e6, mib: 1048576, gb: 1e9, gib: 1073741824, tb: 1e12, tib: 1099511627776, pb: 1e15 };
+    var DT_ORDER = ["bit", "b", "kb", "kib", "mb", "mib", "gb", "gib", "tb", "tib", "pb"];
+    var DT_NAMES = { bit: "Биты, бит", b: "Байты, Б", kb: "Килобайты (SI), КБ", kib: "Кибибайты (IEC), КиБ", mb: "Мегабайты (SI), МБ", mib: "Мебибайты (IEC), МиБ", gb: "Гигабайты (SI), ГБ", gib: "Гибибайты (IEC), ГиБ", tb: "Терабайты (SI), ТБ", tib: "Тебибайты (IEC), ТиБ", pb: "Петабайты (SI), ПБ" };
+    var DT_SHORT = { bit: " бит", b: " Б", kb: " КБ", kib: " КиБ", mb: " МБ", mib: " МиБ", gb: " ГБ", gib: " ГиБ", tb: " ТБ", tib: " ТиБ", pb: " ПБ" };
+    var DT_PICK = { bit: "b", b: "bit", kb: "kib", kib: "kb", mb: "mib", mib: "mb", gb: "gib", gib: "gb", tb: "gib", tib: "tb", pb: "tb" };
+    // скорость передачи данных в бит/с
+    var SP = { bps: 1, kbps: 1e3, mbps: 1e6, gbps: 1e9, Bs: 8, kBs: 8e3, kiBs: 8192, MBs: 8e6, MiBs: 8388608, GBs: 8e9 };
+    var SP_ORDER = ["bps", "kbps", "mbps", "gbps", "Bs", "kBs", "kiBs", "MBs", "MiBs", "GBs"];
+    var SP_NAMES = { bps: "Биты в секунду, бит/с", kbps: "Килобиты в секунду, кбит/с", mbps: "Мегабиты в секунду, Мбит/с", gbps: "Гигабиты в секунду, Гбит/с", Bs: "Байты в секунду, Б/с", kBs: "Килобайты в секунду (SI), КБ/с", kiBs: "Кибибайты в секунду (IEC), КиБ/с", MBs: "Мегабайты в секунду (SI), МБ/с", MiBs: "Мебибайты в секунду (IEC), МиБ/с", GBs: "Гигабайты в секунду (SI), ГБ/с" };
+    var SP_SHORT = { bps: " бит/с", kbps: " кбит/с", mbps: " Мбит/с", gbps: " Гбит/с", Bs: " Б/с", kBs: " КБ/с", kiBs: " КиБ/с", MBs: " МБ/с", MiBs: " МиБ/с", GBs: " ГБ/с" };
+    var SP_PICK = { bps: "Bs", kbps: "kBs", mbps: "MBs", gbps: "MBs", Bs: "bps", kBs: "kbps", kiBs: "kbps", MBs: "mbps", MiBs: "mbps", GBs: "gbps" };
+    function conv(T, v, a, b) { return v * T[a] / T[b]; }
+    function fmt(x) {
+      var r = Number(x.toPrecision(12));
+      if (r !== 0 && Math.abs(r) < 1e-6) {
+        var e = r.toExponential(5).split("e"), m = String(Number(e[0])).replace(".", ","), p = Number(e[1]);
+        return m + "\u00b710" + String(p).replace("-", "\u207b").replace(/\d/g, function (d) { return "\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079".charAt(Number(d)); });
+      }
+      if (r !== 0 && Math.abs(r) < 1) r = Number(r.toPrecision(6)); else r = Math.round(r * 1e6) / 1e6;
+      if (r === 0) r = 0;
+      var parts = String(Math.abs(r)).split("."), ip = parts[0];
+      if (/e/.test(ip)) return (r < 0 ? "\u2212" : "") + String(Math.abs(r)).replace(".", ",");
+      if (ip.length > 4) ip = ip.replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
+      return (r < 0 ? "\u2212" : "") + (parts[1] ? ip + "," + parts[1] : ip);
+    }
+    function num(s) {
+      var t = String(s).trim().replace(/\s+/g, "").replace(",", ".");
+      if (!t || !/^[+-]?(\d+\.?\d*|\.\d+)$/.test(t)) return null;
+      var n = Number(t);
+      return Number.isFinite(n) && n >= 0 ? n : null;
+    }
+    function fmtTime(sec) {
+      if (sec < 1) return fmt(sec) + " с";
+      var s = Math.round(sec);
+      if (s < 60) return s + " с";
+      var d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
+      var parts = [];
+      if (d) parts.push(d + " д");
+      if (h) parts.push(h + " ч");
+      if (m) parts.push(m + " мин");
+      if (r && !d) parts.push(r + " с");
+      return parts.join(" ");
+    }
+    function downloadTime(size, sunit, speed, vunit, eff) {
+      if (!(size > 0) || !(speed > 0) || !(eff > 0 && eff <= 100)) return null;
+      var bits = size * DT[sunit] * 8;
+      var bps = speed * SP[vunit] * (eff / 100);
+      var sec = bits / bps;
+      return { sec: sec, text: fmtTime(sec), mbs: bps / 8e6, mibs: bps / 8388608 };
+    }
+    function fill(tbody, T, order, names, val, unit) {
+      tbody.textContent = "";
+      order.forEach(function (k) {
+        var tr = document.createElement("tr"), td1 = document.createElement("td"), td2 = document.createElement("td");
+        td1.textContent = names[k];
+        td2.textContent = fmt(conv(T, val, unit, k));
+        tr.appendChild(td1); tr.appendChild(td2); tbody.appendChild(tr);
+      });
+    }
+    function runDt() {
+      var v = num($("dt-val").value), u = $("dt-unit").value, main = document.querySelector("[data-dt-main]"), out = document.querySelector("[data-dt-out]");
+      if (v === null) { main.textContent = "Введите неотрицательное число."; out.textContent = ""; return; }
+      var p = DT_PICK[u];
+      var extra = u === "gb" ? " (" + fmt(conv(DT, v, u, "mib")) + " МиБ)" : u === "tb" ? " (в Windows ≈ " + fmt(conv(DT, v, u, "gib")) + " ГиБ)" : "";
+      main.textContent = fmt(v) + DT_SHORT[u] + " = " + fmt(conv(DT, v, u, p)) + DT_SHORT[p] + extra;
+      fill(out, DT, DT_ORDER, DT_NAMES, v, u);
+    }
+    function runSp() {
+      var v = num($("sp-val").value), u = $("sp-unit").value, main = document.querySelector("[data-sp-main]"), out = document.querySelector("[data-sp-out]");
+      if (v === null) { main.textContent = "Введите неотрицательное число."; out.textContent = ""; return; }
+      var p = SP_PICK[u];
+      var extra = (u === "mbps" || u === "gbps") ? " (" + fmt(conv(SP, v, u, "MiBs")) + " МиБ/с)" : "";
+      main.textContent = fmt(v) + SP_SHORT[u] + " = " + fmt(conv(SP, v, u, p)) + SP_SHORT[p] + extra;
+      fill(out, SP, SP_ORDER, SP_NAMES, v, u);
+    }
+    function runDl() {
+      var sz = num($("dl-size").value), su = $("dl-sunit").value, sp = num($("dl-speed").value), vu = $("dl-vunit").value, ef = num($("dl-eff").value);
+      var main = document.querySelector("[data-dl-main]");
+      if (sz === null || sz === 0 || sp === null || sp === 0 || ef === null || ef === 0 || ef > 100) {
+        main.textContent = "Введите положительные размер, скорость и эффективность канала (1–100 %).";
+        return;
+      }
+      var res = downloadTime(sz, su, sp, vu, ef);
+      main.textContent = "Время скачивания: " + res.text + " (скорость " + fmt(res.mbs) + " МБ/с / " + fmt(res.mibs) + " МиБ/с).";
+    }
+    $("dt-val").addEventListener("input", runDt); $("dt-unit").addEventListener("change", runDt);
+    $("sp-val").addEventListener("input", runSp); $("sp-unit").addEventListener("change", runSp);
+    ["dl-size", "dl-speed", "dl-eff"].forEach(function (id) { $(id).addEventListener("input", runDl); });
+    ["dl-sunit", "dl-vunit"].forEach(function (id) { $(id).addEventListener("change", runDl); });
+    runDt(); runSp(); runDl();
+    window.__dataSelfTest = function () {
+      var d10 = downloadTime(10, "gb", 100, "mbps", 100);
+      var d50 = downloadTime(50, "gib", 100, "mbps", 100);
+      return {
+        b_bit: fmt(conv(DT, 1, "b", "bit")),
+        bit_b: fmt(conv(DT, 8, "bit", "b")),
+        tb_gib: fmt(conv(DT, 1, "tb", "gib")),
+        gb500_gib: fmt(conv(DT, 500, "gb", "gib")),
+        gb_mib: fmt(conv(DT, 1, "gb", "mib")),
+        gib_gb: fmt(conv(DT, 1, "gib", "gb")),
+        mbps100_mbs: fmt(conv(SP, 100, "mbps", "MBs")),
+        mbps100_mibs: fmt(conv(SP, 100, "mbps", "MiBs")),
+        gbps1_mbs: fmt(conv(SP, 1, "gbps", "MBs")),
+        mbs12_5_mbps: fmt(conv(SP, 12.5, "MBs", "mbps")),
+        dl10gb_100mbps: d10 ? d10.text + " (" + fmt(d10.sec) + "s)" : null,
+        dl50gib_100mbps: d50 ? d50.text : null,
+        bad: [num("abc"), num("-1"), num("2,5"), downloadTime(10, "gb", 100, "mbps", 101), downloadTime(0, "gb", 100, "mbps", 100)]
+      };
+    };
+  })();
+  </script>
+</body>
+</html>

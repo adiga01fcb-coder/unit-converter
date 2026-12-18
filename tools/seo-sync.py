@@ -31,6 +31,7 @@ SHORT = {  # короткие названия для хлебных кроше�
     'perevod-skorosti.html': 'Перевод скорости',
     'perevod-davleniya.html': 'Перевод давления',
     'perevod-moshchnosti-i-energii.html': 'Мощность и энергия',
+    'perevod-dannyh-i-skorosti-interneta.html': 'Данные и интернет',
 }
 def short(f, topic): return SHORT.get(f, topic)
 
@@ -130,6 +131,7 @@ HANDBOOK = {
     'perevod-skorosti.html': '<li><a href="perevod-skorosti.html">Перевод скорости</a> — км/ч в м/с и обратно, мили в час и узлы в км/ч, темп бега в мин/км и время на 5 км, 10 км, полумарафоне и марафоне, сила ветра по шкале Бофорта в м/с, км/ч и узлах, точные коэффициенты и таблицы.</li>',
     'perevod-davleniya.html': '<li><a href="perevod-davleniya.html">Перевод давления</a> — мм рт. ст. в гПа и кПа, бары в атмосферы и psi, кгс/см² в МПа, таблицы для прогноза погоды, давления в шинах и систем отопления, атмосферное давление на высоте, точные коэффициенты.</li>',
     'perevod-moshchnosti-i-energii.html': '<li><a href="perevod-moshchnosti-i-energii.html">Перевод мощности и энергии</a> — киловатты в лошадиные силы и обратно (как в ПТС и для налога), кВт·ч в ккал, Гкал и джоули, ккал в кДж для этикеток, BTU кондиционера в кВт, расчёт расхода электроэнергии прибора, точные коэффициенты и таблицы.</li>',
+    'perevod-dannyh-i-skorosti-interneta.html': '<li><a href="perevod-dannyh-i-skorosti-interneta.html">Перевод данных и скорости интернета</a> — биты и байты, десятичные (КБ, МБ, ГБ, ТБ) и двоичные (КиБ, МиБ, ГиБ, ТиБ) единицы, Мбит/с в МБ/с и МиБ/с, калькулятор времени скачивания файла, таблицы тарифов и реального объёма накопителей в Windows.</li>',
 }
 def index_handbook():
     p = ROOT + 'index.html'

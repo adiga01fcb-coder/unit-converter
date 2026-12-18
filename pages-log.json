@@ -331,6 +331,24 @@
         "status": "ok, perevod-moshchnosti-i-energii.html 200 (h1 на месте), sitemap.xml 200 (25 URL, содержит новую страницу), главная 200 (ссылки на новую страницу в навигации и справочнике, тег google-site-verification на месте и не изменён); выборочно perevod-davleniya.html, razmery-obuvi.html, styles.css — 200; GitHub Pages build af0dabf — built; проверено ~03:02 MSK 17.12.2026."
       },
       "ratesSource": "NIST Special Publication 811 (2008), приложения B.8/B.9 (horsepower metric, horsepower 550 ft·lbf/s, horsepower electric, calorie IT, Btu IT, kW·h); ГОСТ 8.417-2002 «Единицы величин»; ТР ТС 022/2011, приложение 2 (1 кал = 4,1868 Дж точно); письмо ФНС России от 29.10.2020 № БС-4-21/17774@ (1 кВт = 1,35962 л.с.). Сверено 2026-12-17."
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Перевод данных и скорости интернета: биты, байты, Мбит/с и МБ/с",
+      "file": "perevod-dannyh-i-skorosti-interneta.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-dannyh-i-skorosti-interneta.html",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261218-025810.tar.gz",
+      "socialDraft": "social-drafts/2026-12-18.md",
+      "checks": "Коэффициенты сверены с IEC 80000-13 и SI: 1 байт = 8 бит; десятичные приставки SI кратны 1000 (1 КБ = 10³ Б, 1 МБ = 10⁶ Б, 1 ГБ = 10⁹ Б, 1 ТБ = 10¹² Б, 1 ПБ = 10¹⁵ Б); двоичные приставки IEC кратны 1024 (1 КиБ = 2¹⁰ Б, 1 МиБ = 2²⁰ Б, 1 ГиБ = 2³⁰ Б, 1 ТиБ = 2⁴⁰ Б); скорости передачи данных в битах/с по SI (1 Мбит/с = 10⁶ бит/с = 0,125 МБ/с ≈ 0,119209 МиБ/с). Все 4 таблицы (тарифы Мбит/с→МБ/с/МиБ/с, приставки SI/IEC, объём дисков в Windows, матрица времени скачивания) сгенерированы из точных определений. Самопроверка __dataSelfTest в jsdom: 1 Б = 8 бит, 8 бит = 1 Б, 1 ТБ = 931,322575 ГиБ, 500 ГБ = 465,661287 ГиБ, 1 ГБ = 953,674316 МиБ, 1 ГиБ = 1,073742 ГБ, 100 Мбит/с = 12,5 МБ/с = 11,920929 МиБ/с, 1 Гбит/с = 125 МБ/с, 12,5 МБ/с = 100 Мбит/с, скачивание 10 ГБ на 100 Мбит/с = 13 мин 20 с (800 с), 50 ГиБ на 100 Мбит/с = 1 ч 11 мин 35 с; ввод «abc», «-1», эффективность 101 % и размер 0 отклоняются, «2,5» принимается как 2.5. HTML сбалансирован на всех 26 страницах, node --check inline-скриптов ок, JSON-LD валиден (WebApplication+FAQPage+BreadcrumbList), sitemap.xml валиден (26 URL); tests/pages-jsdom-check.mjs: PROBLEM FILES 0 (0 ошибок консоли, 0 битых ссылок, один h1, «Другие калькуляторы» 25 ссылок); tests/test-conversions.js 87/87; google-site-verification на главной на месте и не изменён (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw).",
+      "searchConsole": {
+        "status": "pending",
+        "date": "2026-12-18 MSK",
+        "note": ""
+      },
+      "published": {
+        "commit": "",
+        "status": "pending"
+      }
     }
   ],
   "searchConsole": {

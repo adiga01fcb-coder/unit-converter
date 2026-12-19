@@ -367,6 +367,21 @@
         "commit": "4e9e422",
         "status": "ok, razmery-bumagi.html 200 (h1 на месте), sitemap.xml 200 (27 URL, содержит новую страницу), главная 200 (ссылка на новую страницу на месте, тег google-site-verification на месте и не изменён); проверено ~03:00 MSK 19.12.2026."
       }
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Калькулятор PPI экрана: пиксели на дюйм, шаг пикселя и размер дисплея",
+      "file": "kalkulyator-ppi-ekrana.html",
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-ppi-ekrana.html",
+      "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261220-025355.tar.gz",
+      "socialDraft": "social-drafts/2026-12-20.md",
+      "checks": "Самопроверка __ppiSelfTest в jsdom: 24″ Full HD = 91,79 PPI (равен 32″ QHD), 27″ QHD = 108,79 PPI (шаг 0,233 мм), 27″ 4K = 163,18 PPI, 27″ 5K = 217,57 PPI, 55″ 4K ТВ = 80,11 PPI (Retina 1,09 м), порог Retina с 60 см = 146 PPI; невалидный ввод (abc, -5, 0) отклоняется, 27,5 принимается. Все 22 строки статических таблиц (мониторы + устройства) вычислены программно по единым формулам: 0 расхождений. HTML сбалансирован на всех 28 страницах, node --check всех inline-скриптов ок, JSON-LD валиден (WebApplication+FAQPage+BreadcrumbList), sitemap.xml валиден (28 URL); tests/pages-jsdom-check.mjs: PROBLEM FILES 0 — 0 ошибок консоли, 0 битых внутренних ссылок, один h1 на всех 28 страницах, «Другие калькуляторы» 27 ссылок; tests/test-conversions.js 87/87; google-site-verification на главной на месте и не изменён (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw).",
+      "searchConsole": "в процессе",
+      "ratesSource": "Международный дюйм = ровно 25,4 мм (NIST SP 811); формула PPI = √(W² + H²) / D и шаг пикселя 25,4 / PPI для квадратных пикселей; порог дистанции Retina — угловое разрешение 1 угловая минута (1/60°, 2·tan(π/21600)). Сверено 2026-12-20.",
+      "published": {
+        "commit": "",
+        "status": "в процессе"
+      }
     }
   ],
   "searchConsole": {

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8XR64HK3S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8XR64HK3S');
+  </script>
+  <title>Калькулятор PPI экрана: пиксели на дюйм, шаг пикселя и размер дисплея</title>
+  <meta name="description" content="Рассчитайте плотность пикселей (PPI и PPCM), шаг пикселя в мм, физический размер экрана в см и дистанцию Retina по разрешению и диагонали в дюймах. Таблицы PPI мониторов, ноутбуков, смартфонов и ТВ.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-ppi-ekrana.html">
+  <meta property="og:title" content="Калькулятор PPI экрана: плотность пикселей, шаг пикселя и размер дисплея">
+  <meta property="og:description" content="Онлайн-расчёт PPI, PPCM, шага пикселя, ширины и высоты экрана в см, дистанции Retina и сравнение двух дисплеев. Таблицы для мониторов 24–49″, ноутбуков, смартфонов и 4K ТВ.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-ppi-ekrana.html">
+  <meta property="og:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <meta property="og:site_name" content="Конвертер единиц">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор PPI экрана: плотность пикселей, шаг пикселя и размер дисплея">
+  <meta name="twitter:description" content="Онлайн-расчёт PPI, PPCM, шага пикселя, ширины и высоты экрана в см, дистанции Retina и сравнение двух дисплеев. Таблицы для мониторов 24–49″, ноутбуков, смартфонов и 4K ТВ.">
+  <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Калькулятор PPI и размера экрана",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "ru",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
+        "description": "Расчёт плотности пикселей (PPI и PPCM), шага пикселя (dot pitch), физических размеров и площади экрана, дистанции Retina и сравнение двух дисплеев по диагонали и разрешению."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Как рассчитать PPI экрана по разрешению и диагонали?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Плотность пикселей на дюйм вычисляется по теореме Пифагора: PPI = √(ширина² + высота²) / диагональ_в_дюймах. Например, для 27-дюймового монитора 2560 × 1440: √(2560² + 1440²) / 27 = 2937,21 / 27 = 108,79 PPI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Какой PPI считается комфортным для монитора?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Для работы в Windows без масштабирования (100%) оптимально 92–110 PPI (например, 24″ Full HD — 91,79 PPI или 27″ QHD — 108,79 PPI). Для чёткого сглаженного текста с масштабированием 150–200% подходят экраны 138–218 PPI (32″ 4K — 137,68 PPI, 27″ 4K — 163,18 PPI, 27″ 5K — 217,57 PPI)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "В чём разница между PPI и DPI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PPI (pixels per inch) — количество пикселей на дюйм физического экрана или цифрового изображения. DPI (dots per inch) — плотность точек краски при печати на принтере. В характеристиках дисплеев правильно указывать PPI, хотя в быту термины часто путают."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Что такое дистанция Retina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Это минимальное расстояние до экрана, с которого человеческий глаз со стандартной остротой зрения (угловое разрешение 1 угловая минута) перестаёт различать отдельные пиксели. Она равна примерно 8732 / PPI в сантиметрах: для 27″ QHD (108,79 PPI) это около 80 см, для 27″ 4K (163,18 PPI) — 54 см, а для смартфона 460 PPI — 19 см."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "PPI и размер экрана",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-ppi-ekrana.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#osnovnoe">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" width="32" height="32" alt="">
+        Конвертер единиц
+      </a>
+      <nav class="toc" aria-label="Содержание">
+        <a href="index.html">На главную</a>
+        <a href="index.html#spravochnik">Все калькуляторы</a>
+        <a href="#ppi-calc">Калькулятор PPI</a>
+        <a href="#cmp-calc">Сравнение экранов</a>
+        <a href="#rev-calc">Подбор диагонали</a>
+        <a href="#tablica-monitory">Мониторы</a>
+        <a href="#tablica-ustrojstva">Ноутбуки, смартфоны, ТВ</a>
+        <a href="#masshtab">Масштабирование</a>
+        <a href="#voprosy">Вопросы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="osnovnoe">
+    <div class="wrap">
+      <!-- bc:start -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">PPI и размер экрана</li>
+        </ol>
+      </nav>
+      <!-- bc:end -->
+      <header class="hero" id="verh">
+        <h1>Калькулятор PPI экрана: пиксели на дюйм, шаг пикселя и размер дисплея</h1>
+        <p>Рассчитайте плотность пикселей (PPI и PPCM), шаг пикселя в миллиметрах, точные размеры и площадь экрана в сантиметрах, количество мегапикселей и дистанцию Retina по разрешению и диагонали. Ниже — сравнение двух экранов, обратный подбор диагонали под нужный PPI и справочные таблицы для мониторов, ноутбуков, смартфонов и 4K-телевизоров.</p>
+      </header>
+
+      <!--
+        Подключение Google AdSense (неактивно, пока нет настоящего идентификатора):
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+      -->
+      <div class="ad-slot ad-slot--banner" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" aria-label="Рекламный блок">
+        <span class="ad-slot__label">Реклама</span>
+        <span class="ad-slot__note">Место для рекламного блока (заглушка, код не загружается)</span>
+      </div>
+
+      <section class="card" id="ppi-calc">
+        <h2>Калькулятор PPI, шага пикселя и размеров экрана</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="ppi-preset">Быстрый выбор экрана</label>
+            <select id="ppi-preset">
+              <option value="">— Свои значения —</option>
+              <option value="1920,1080,24">Монитор 24″ Full HD (1920 × 1080)</option>
+              <option value="2560,1440,27" selected>Монитор 27″ QHD (2560 × 1440)</option>
+              <option value="3840,2160,27">Монитор 27″ 4K UHD (3840 × 2160)</option>
+              <option value="5120,2880,27">Монитор 27″ 5K (5120 × 2880)</option>
+              <option value="3840,2160,32">Монитор 32″ 4K UHD (3840 × 2160)</option>
+              <option value="3440,1440,34">Монитор 34″ UWQHD (3440 × 1440)</option>
+              <option value="3024,1964,14.2">Ноутбук 14,2″ (3024 × 1964)</option>
+              <option value="1920,1080,15.6">Ноутбук 15,6″ Full HD (1920 × 1080)</option>
+              <option value="2556,1179,6.1">Смартфон 6,1″ (2556 × 1179)</option>
+              <option value="2796,1290,6.7">Смартфон 6,7″ (2796 × 1290)</option>
+              <option value="3840,2160,55">Телевизор 55″ 4K (3840 × 2160)</option>
+              <option value="3840,2160,65">Телевизор 65″ 4K (3840 × 2160)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ppi-w">Ширина, px</label>
+            <input id="ppi-w" type="text" inputmode="numeric" autocomplete="off" value="2560">
+          </div>
+          <div class="field">
+            <label for="ppi-h">Высота, px</label>
+            <input id="ppi-h" type="text" inputmode="numeric" autocomplete="off" value="1440">
+          </div>
+          <div class="field">
+            <label for="ppi-d">Диагональ, дюймы</label>
+            <input id="ppi-d" type="text" inputmode="decimal" autocomplete="off" value="27">
+          </div>
+        </div>
+        <p class="result-line" data-ppi-main aria-live="polite"></p>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Все характеристики выбранного экрана</caption>
+            <thead><tr><th>Параметр</th><th>Значение</th></tr></thead>
+            <tbody data-ppi-out></tbody>
+          </table>
+        </div>
+        <p class="note">Формулы: <code>PPI = √(W² + H²) / D</code>, шаг пикселя <code>25,4 / PPI</code> (мм), 1 дюйм = ровно 25,4 мм. Если нужен только физический размер ТВ по диагонали без разрешения — откройте <a href="diagonal-televizora.html">калькулятор диагонали телевизора</a>.</p>
+      </section>
+
+      <section class="card" id="cmp-calc">
+        <h2>Сравнение двух экранов по PPI и площади</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="cmp-w1">Экран 1: ширина, px</label>
+            <input id="cmp-w1" type="text" inputmode="numeric" autocomplete="off" value="1920">
+          </div>
+          <div class="field">
+            <label for="cmp-h1">Экран 1: высота, px</label>
+            <input id="cmp-h1" type="text" inputmode="numeric" autocomplete="off" value="1080">
+          </div>
+          <div class="field">
+            <label for="cmp-d1">Экран 1: диагональ, ″</label>
+            <input id="cmp-d1" type="text" inputmode="decimal" autocomplete="off" value="27">
+          </div>
+          <div class="field">
+            <label for="cmp-w2">Экран 2: ширина, px</label>
+            <input id="cmp-w2" type="text" inputmode="numeric" autocomplete="off" value="3840">
+          </div>
+          <div class="field">
+            <label for="cmp-h2">Экран 2: высота, px</label>
+            <input id="cmp-h2" type="text" inputmode="numeric" autocomplete="off" value="2160">
+          </div>
+          <div class="field">
+            <label for="cmp-d2">Экран 2: диагональ, ″</label>
+            <input id="cmp-d2" type="text" inputmode="decimal" autocomplete="off" value="27">
+          </div>
+        </div>
+        <p class="result-line" data-cmp-main aria-live="polite"></p>
+        <p class="note">Полезно при выборе монитора: например, 27″ 4K даёт в 2 раза выше PPI и в 4 раза больше пикселей, чем 27″ Full HD на той же площади, а 32″ QHD по плотности пикселей (91,79 PPI) точно совпадает с 24″ Full HD.</p>
+      </section>
+
+      <section class="card" id="rev-calc">
+        <h2>Обратный расчёт: диагональ под целевой PPI и дистанция Retina</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="rev-w">Ширина, px</label>
+            <input id="rev-w" type="text" inputmode="numeric" autocomplete="off" value="3840">
+          </div>
+          <div class="field">
+            <label for="rev-h">Высота, px</label>
+            <input id="rev-h" type="text" inputmode="numeric" autocomplete="off" value="2160">
+          </div>
+          <div class="field">
+            <label for="rev-ppi">Целевой PPI</label>
+            <input id="rev-ppi" type="text" inputmode="decimal" autocomplete="off" value="163">
+          </div>
+          <div class="field">
+            <label for="rev-dist">Дистанция до глаз, см</label>
+            <input id="rev-dist" type="text" inputmode="decimal" autocomplete="off" value="60">
+          </div>
+        </div>
+        <p class="result-line" data-rev-main aria-live="polite"></p>
+        <p class="note">Порог Retina рассчитывается по угловому разрешению глаза 1 угловая минута (1/60°): <code>PPI_retina = 8731,88 / дистанция_см</code>. С 60 см для эффекта Retina достаточно около 146 PPI, с 30 см (смартфон) — от 291 PPI.</p>
+      </section>
+
+      <section class="card" id="tablica-monitory">
+        <h2>Таблица PPI популярных мониторов (24″–49″)</h2>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Плотность пикселей, шаг пикселя, размеры и дистанция Retina для мониторов</caption>
+            <thead>
+              <tr>
+                <th>Монитор</th>
+                <th>Разрешение</th>
+                <th>Соотношение</th>
+                <th>PPI</th>
+                <th>Шаг пикселя</th>
+                <th>Ш × В экрана</th>
+                <th>Retina от</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>24″ Full HD</td><td>1920 × 1080</td><td>16:9</td><td>91,79</td><td>0,277 мм</td><td>53,1 × 29,9 см</td><td>95 см</td></tr>
+              <tr><td>24″ QHD</td><td>2560 × 1440</td><td>16:9</td><td>122,38</td><td>0,208 мм</td><td>53,1 × 29,9 см</td><td>71 см</td></tr>
+              <tr><td>27″ Full HD</td><td>1920 × 1080</td><td>16:9</td><td>81,59</td><td>0,311 мм</td><td>59,8 × 33,6 см</td><td>1,07 м</td></tr>
+              <tr><td>27″ QHD</td><td>2560 × 1440</td><td>16:9</td><td>108,79</td><td>0,233 мм</td><td>59,8 × 33,6 см</td><td>80 см</td></tr>
+              <tr><td>27″ 4K UHD</td><td>3840 × 2160</td><td>16:9</td><td>163,18</td><td>0,156 мм</td><td>59,8 × 33,6 см</td><td>54 см</td></tr>
+              <tr><td>27″ 5K</td><td>5120 × 2880</td><td>16:9</td><td>217,57</td><td>0,117 мм</td><td>59,8 × 33,6 см</td><td>40 см</td></tr>
+              <tr><td>32″ QHD</td><td>2560 × 1440</td><td>16:9</td><td>91,79</td><td>0,277 мм</td><td>70,8 × 39,8 см</td><td>95 см</td></tr>
+              <tr><td>32″ 4K UHD</td><td>3840 × 2160</td><td>16:9</td><td>137,68</td><td>0,184 мм</td><td>70,8 × 39,8 см</td><td>63 см</td></tr>
+              <tr><td>34″ UWQHD</td><td>3440 × 1440</td><td>21:9 (43:18)</td><td>109,68</td><td>0,232 мм</td><td>79,7 × 33,3 см</td><td>80 см</td></tr>
+              <tr><td>38″ UWQHD+</td><td>3840 × 1600</td><td>21:9 (12:5)</td><td>109,47</td><td>0,232 мм</td><td>89,1 × 37,1 см</td><td>80 см</td></tr>
+              <tr><td>49″ DQHD</td><td>5120 × 1440</td><td>32:9</td><td>108,54</td><td>0,234 мм</td><td>119,8 × 33,7 см</td><td>80 см</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="tablica-ustrojstva">
+        <h2>Таблица PPI ноутбуков, планшетов, смартфонов и 4K-телевизоров</h2>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Сравнение плотности пикселей на разных классах устройств</caption>
+            <thead>
+              <tr>
+                <th>Устройство</th>
+                <th>Разрешение</th>
+                <th>PPI</th>
+                <th>Шаг пикселя</th>
+                <th>Ш × В экрана</th>
+                <th>Retina от</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Ноутбук 13,3″ Full HD</td><td>1920 × 1080</td><td>165,63</td><td>0,153 мм</td><td>29,4 × 16,6 см</td><td>53 см</td></tr>
+              <tr><td>Ноутбук 14,2″ Liquid Retina</td><td>3024 × 1964</td><td>253,93</td><td>0,100 мм</td><td>30,2 × 19,6 см</td><td>34 см</td></tr>
+              <tr><td>Ноутбук 15,6″ Full HD</td><td>1920 × 1080</td><td>141,21</td><td>0,180 мм</td><td>34,5 × 19,4 см</td><td>62 см</td></tr>
+              <tr><td>Ноутбук 16,2″ Liquid Retina</td><td>3456 × 2234</td><td>254,02</td><td>0,100 мм</td><td>34,6 × 22,3 см</td><td>34 см</td></tr>
+              <tr><td>Планшет 11″</td><td>2388 × 1668</td><td>264,81</td><td>0,096 мм</td><td>22,9 × 16,0 см</td><td>33 см</td></tr>
+              <tr><td>Смартфон 6,1″</td><td>2556 × 1179</td><td>461,44</td><td>0,055 мм</td><td>14,1 × 6,5 см</td><td>19 см</td></tr>
+              <tr><td>Смартфон 6,7″</td><td>2796 × 1290</td><td>459,59</td><td>0,055 мм</td><td>15,5 × 7,1 см</td><td>19 см</td></tr>
+              <tr><td>Телевизор 43″ 4K UHD</td><td>3840 × 2160</td><td>102,46</td><td>0,248 мм</td><td>95,2 × 53,5 см</td><td>85 см</td></tr>
+              <tr><td>Телевизор 55″ 4K UHD</td><td>3840 × 2160</td><td>80,11</td><td>0,317 мм</td><td>121,8 × 68,5 см</td><td>1,09 м</td></tr>
+              <tr><td>Телевизор 65″ 4K UHD</td><td>3840 × 2160</td><td>67,78</td><td>0,375 мм</td><td>143,9 × 80,9 см</td><td>1,29 м</td></tr>
+              <tr><td>Телевизор 75″ 4K UHD</td><td>3840 × 2160</td><td>58,74</td><td>0,432 мм</td><td>166,0 × 93,4 см</td><td>1,49 м</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">У смартфонов и ноутбуков реальная диагональ иногда округляется производителем до десятых (например, 6,12″ указывают как 6,1″), поэтому паспортный PPI может отличаться на 1–2 единицы. Для полиграфии и печати смотрите <a href="razmery-bumagi.html">размеры бумаги в мм и пикселях (DPI)</a>.</p>
+      </section>
+
+      <section class="card" id="masshtab">
+        <h2>Какой PPI выбрать под Windows и macOS</h2>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Ориентиры по комфортному масштабированию интерфейса</caption>
+            <thead>
+              <tr>
+                <th>Диапазон PPI</th>
+                <th>Типичные экраны</th>
+                <th>Масштаб Windows</th>
+                <th>Поведение в macOS</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>80–95 PPI</td><td>27″ Full HD, 24″ Full HD, 32″ QHD</td><td>100%</td><td>Без HiDPI (1×), шрифты заметно зернистые</td></tr>
+              <tr><td>105–115 PPI</td><td>27″ QHD, 34″ UWQHD, 49″ DQHD</td><td>100%</td><td>Нативный 1×, комфортный размер элементов</td></tr>
+              <tr><td>135–165 PPI</td><td>32″ 4K, 27″ 4K, 15,6″ Full HD</td><td>125–150%</td><td>HiDPI с дробным рендерингом (чётко, нагрузка выше)</td></tr>
+              <tr><td>215–260 PPI</td><td>27″ 5K, MacBook 14″/16″, планшеты</td><td>200%</td><td>Идеальный целочисленный Retina 2× (≈109–127 логических ppi)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="voprosy">
+        <h2>Частые вопросы</h2>
+        <p><strong>Как рассчитать PPI экрана по разрешению и диагонали?</strong> По теореме Пифагора находят диагональ в пикселях и делят на физическую диагональ в дюймах: <code>PPI = √(W² + H²) / D</code>. Например, для 27″ QHD (2560 × 1440): <code>√(2560² + 1440²) / 27 = 2937,21 / 27 = 108,79 PPI</code>.</p>
+        <p><strong>Какой PPI считается комфортным для монитора?</strong> Если вы работаете в Windows с масштабом 100%, удобнее всего 92–110 PPI (24″ Full HD — 91,79 PPI, 27″ QHD — 108,79 PPI, 34″ UWQHD — 109,68 PPI). Для максимально гладких шрифтов с масштабированием 150–200% выбирайте 138–218 PPI: 32″ 4K (137,68 PPI), 27″ 4K (163,18 PPI) или 27″ 5K (217,57 PPI).</p>
+        <p><strong>В чём разница между PPI и DPI?</strong> PPI (pixels per inch) описывает плотность пикселей на дисплее или в растровом файле. DPI (dots per inch) — количество точек чернил на дюйм при печати. На экране правильнее говорить PPI, хотя в настройках программ часто встречается «DPI».</p>
+        <p><strong>Что такое шаг пикселя (dot pitch) и чем он меньше, тем лучше?</strong> Шаг пикселя — это расстояние между центрами соседних пикселей в миллиметрах (<code>25,4 / PPI</code>). Чем он меньше, тем незаметнее сетка пикселей и глаже контуры текста: у 27″ Full HD шаг 0,311 мм (пиксели видны с 60–70 см), у 27″ QHD — 0,233 мм, у 27″ 4K — 0,156 мм, у 27″ 5K — 0,117 мм.</p>
+        <p><strong>Что такое дистанция Retina?</strong> Это минимальное расстояние, с которого человек с нормальным зрением (1,0 — угловое разрешение 1 угловая минута) перестаёт различать отдельные пиксели. Для монитора 27″ 4K (163,18 PPI) порог составляет около 54 см, а для 55″ 4K-телевизора (80,11 PPI) — около 1,09 м.</p>
+      </section>
+
+      <!-- related:start -->
+      <section class="card related" id="drugie-kalkulyatory">
+        <h2>Другие калькуляторы и таблицы</h2>
+        <ul>
+          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>
+          <li><a href="razmery-obuvi.html">Размеры обуви</a></li>
+          <li><a href="kalkulyator-imt.html">Калькулятор ИМТ</a></li>
+          <li><a href="kalkulyator-procentov.html">Калькулятор процентов</a></li>
+          <li><a href="diagonal-televizora.html">Диагональ телевизора</a></li>
+          <li><a href="rimskie-cifry.html">Римские цифры</a></li>
+          <li><a href="kalkulyator-dney.html">Дни между датами</a></li>
+          <li><a href="skolko-gramm-v-stakane.html">Граммы в стакане и ложке</a></li>
+          <li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a></li>
+          <li><a href="kalkulyator-nds.html">Калькулятор НДС</a></li>
+          <li><a href="kalkulyator-vozrasta.html">Калькулятор возраста</a></li>
+          <li><a href="perevod-temperatury.html">Перевод температуры</a></li>
+          <li><a href="perevod-dliny.html">Перевод длины</a></li>
+          <li><a href="perevod-vesa.html">Перевод веса</a></li>
+          <li><a href="kalkulyator-ipoteki.html">Калькулятор ипотеки</a></li>
+          <li><a href="kalkulyator-kredita.html">Калькулятор кредита</a></li>
+          <li><a href="kalkulyator-ndfl.html">Калькулятор НДФЛ</a></li>
+          <li><a href="kalkulyator-otpusknyh.html">Калькулятор отпускных</a></li>
+          <li><a href="proizvodstvennyj-kalendar.html">Производственный календарь</a></li>
+          <li><a href="kalkulyator-ploshchadi-i-obema.html">Площадь и объём</a></li>
+          <li><a href="kalkulyator-oboev.html">Калькулятор обоев</a></li>
+          <li><a href="kalkulyator-kraski-i-plitki.html">Краска и плитка</a></li>
+          <li><a href="perevod-skorosti.html">Перевод скорости</a></li>
+          <li><a href="perevod-davleniya.html">Перевод давления</a></li>
+          <li><a href="perevod-moshchnosti-i-energii.html">Мощность и энергия</a></li>
+          <li><a href="perevod-dannyh-i-skorosti-interneta.html">Данные и интернет</a></li>
+          <li><a href="razmery-bumagi.html">Размеры бумаги</a></li>
+        </ul>
+      </section>
+      <!-- related:end -->
+
+      <footer class="site-footer">
+        <p><a href="index.html">На главную: конвертер единиц</a></p>
+        <p>Расчёты выполняются в браузере по определению международного дюйма (25,4 мм) и теореме Пифагора для квадратных пикселей; дистанция Retina — по критерию углового разрешения 1 угловая минута.</p>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+  (function () {
+    "use strict";
+    var INCH_MM = 25.4;
+    var INCH_CM = 2.54;
+    var RETINA_K_CM = INCH_CM / (2 * Math.tan(Math.PI / 21600));
+    function $(id) { return document.getElementById(id); }
+    function num(s, allowZero) {
+      var v = parseFloat(String(s).trim().replace(/\s+/g, "").replace(",", "."));
+      if (!isFinite(v)) return null;
+      if (allowZero ? v < 0 : v <= 0) return null;
+      return v;
+    }
+    function fmt(n, d) {
+      var s = n.toFixed(d);
+      if (d > 0) s = s.replace(/\.?0+$/, "");
+      return s.replace(".", ",");
+    }
+    function fmtFixed(n, d) {
+      return n.toFixed(d).replace(".", ",");
+    }
+    function fmtInt(n) {
+      return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, "\u00A0");
+    }
+    function gcd(a, b) {
+      a = Math.abs(Math.round(a));
+      b = Math.abs(Math.round(b));
+      while (b) { var t = a % b; a = b; b = t; }
+      return a || 1;
+    }
+    function calcScreen(w, h, d) {
+      var diagPx = Math.sqrt(w * w + h * h);
+      var ppi = diagPx / d;
+      var ppcm = ppi / INCH_CM;
+      var pitchMm = INCH_MM / ppi;
+      var wIn = w / ppi;
+      var hIn = h / ppi;
+      var wCm = wIn * INCH_CM;
+      var hCm = hIn * INCH_CM;
+      var areaCm2 = wCm * hCm;
+      var totalPx = w * h;
+      var mp = totalPx / 1000000;
+      var g = gcd(w, h);
+      var retinaCm = RETINA_K_CM / ppi;
+      return {
+        diagPx: diagPx, ppi: ppi, ppcm: ppcm, pitchMm: pitchMm,
+        wIn: wIn, hIn: hIn, wCm: wCm, hCm: hCm, areaCm2: areaCm2,
+        totalPx: totalPx, mp: mp, aspect: (w / g) + ":" + (h / g),
+        ratio: w / h, retinaCm: retinaCm
+      };
+    }
+    function fmtDist(cm) {
+      return cm >= 100 ? fmtFixed(cm / 100, 2) + " м (" + Math.round(cm) + " см)" : Math.round(cm) + " см";
+    }
+    function runPpi() {
+      var w = num($("ppi-w").value, false);
+      var h = num($("ppi-h").value, false);
+      var d = num($("ppi-d").value, false);
+      var main = document.querySelector("[data-ppi-main]");
+      var tbody = document.querySelector("[data-ppi-out]");
+      if (w === null || h === null || d === null || w > 100000 || h > 100000 || d > 1000 || Math.floor(w) !== w || Math.floor(h) !== h) {
+        main.textContent = "Введите целые ширину и высоту в пикселях (1–100 000) и диагональ в дюймах (до 1000).";
+        tbody.innerHTML = "";
+        return;
+      }
+      var r = calcScreen(w, h, d);
+      main.textContent = "Плотность: " + fmtFixed(r.ppi, 2) + " PPI (" + fmtFixed(r.ppcm, 2) + " пикс./см) — шаг пикселя " +
+        fmtFixed(r.pitchMm, 3) + " мм, экран " + fmtFixed(r.wCm, 1) + " × " + fmtFixed(r.hCm, 1) + " см.";
+      var rows = [
+        ["Плотность пикселей (PPI)", fmtFixed(r.ppi, 2) + " пикс./дюйм (" + fmtInt(r.ppi * r.ppi) + " пикс./дюйм²)"],
+        ["Плотность на сантиметр (PPCM)", fmtFixed(r.ppcm, 2) + " пикс./см"],
+        ["Шаг пикселя (dot pitch)", fmtFixed(r.pitchMm, 3) + " мм (" + fmtFixed(r.pitchMm * 1000, 1) + " мкм)"],
+        ["Размер экрана (Ш × В)", fmtFixed(r.wCm, 2) + " × " + fmtFixed(r.hCm, 2) + " см (" + fmtFixed(r.wIn, 2) + " × " + fmtFixed(r.hIn, 2) + " дюйма)"],
+        ["Диагональ", fmt(d, 2) + " дюйма (" + fmtFixed(d * INCH_CM, 2) + " см; " + fmtFixed(r.diagPx, 1) + " px)"],
+        ["Площадь экрана", fmtFixed(r.areaCm2, 1) + " см² (" + fmtFixed(r.areaCm2 / 10000, 4) + " м²)"],
+        ["Соотношение сторон", r.aspect + " (" + fmtFixed(r.ratio, 3) + ":1)"],
+        ["Всего пикселей", fmtInt(r.totalPx) + " (" + fmtFixed(r.mp, 2) + " МП)"],
+        ["Минимальная дистанция Retina", fmtDist(r.retinaCm)]
+      ];
+      tbody.innerHTML = rows.map(function (row) {
+        return "<tr><td>" + row[0] + "</td><td>" + row[1] + "</td></tr>";
+      }).join("");
+    }
+    function runCmp() {
+      var w1 = num($("cmp-w1").value, false), h1 = num($("cmp-h1").value, false), d1 = num($("cmp-d1").value, false);
+      var w2 = num($("cmp-w2").value, false), h2 = num($("cmp-h2").value, false), d2 = num($("cmp-d2").value, false);
+      var main = document.querySelector("[data-cmp-main]");
+      if (w1 === null || h1 === null || d1 === null || w2 === null || h2 === null || d2 === null ||
+          w1 > 100000 || h1 > 100000 || w2 > 100000 || h2 > 100000 || d1 > 1000 || d2 > 1000) {
+        main.textContent = "Введите корректные разрешение (в пикселях) и диагональ (в дюймах) для обоих экранов.";
+        return;
+      }
+      var r1 = calcScreen(w1, h1, d1);
+      var r2 = calcScreen(w2, h2, d2);
+      var ppiRatio = r2.ppi / r1.ppi;
+      var ppiDiffPct = (ppiRatio - 1) * 100;
+      var areaDiffPct = (r2.areaCm2 / r1.areaCm2 - 1) * 100;
+      var pxRatio = r2.totalPx / r1.totalPx;
+      var signPpi = ppiDiffPct >= 0 ? "+" : "";
+      var signArea = areaDiffPct >= 0 ? "+" : "";
+      main.textContent = "Экран 1: " + fmtFixed(r1.ppi, 2) + " PPI (" + fmtFixed(r1.areaCm2, 0) + " см²) против Экран 2: " +
+        fmtFixed(r2.ppi, 2) + " PPI (" + fmtFixed(r2.areaCm2, 0) + " см²). Экран 2 по PPI: " +
+        signPpi + fmtFixed(ppiDiffPct, 1) + "% (×" + fmtFixed(ppiRatio, 2) + "), по площади: " +
+        signArea + fmtFixed(areaDiffPct, 1) + "%, по числу пикселей: ×" + fmtFixed(pxRatio, 2) + ".";
+    }
+    function runRev() {
+      var w = num($("rev-w").value, false);
+      var h = num($("rev-h").value, false);
+      var targetPpi = num($("rev-ppi").value, false);
+      var distCm = num($("rev-dist").value, false);
+      var main = document.querySelector("[data-rev-main]");
+      if (w === null || h === null || targetPpi === null || distCm === null ||
+          w > 100000 || h > 100000 || targetPpi > 5000 || distCm > 2000) {
+        main.textContent = "Введите разрешение, целевой PPI (до 5000) и дистанцию просмотра в см (до 2000).";
+        return;
+      }
+      var diagIn = Math.sqrt(w * w + h * h) / targetPpi;
+      var wCm = (w / targetPpi) * INCH_CM;
+      var hCm = (h / targetPpi) * INCH_CM;
+      var minRetinaPpi = RETINA_K_CM / distCm;
+      main.textContent = "Для " + fmtInt(w) + " × " + fmtInt(h) + " при " + fmt(targetPpi, 1) +
+        " PPI нужна диагональ " + fmtFixed(diagIn, 2) + " дюйма (" + fmtFixed(wCm, 1) + " × " + fmtFixed(hCm, 1) +
+        " см). Для эффекта Retina с " + fmt(distCm, 1) + " см нужно не меньше " + Math.ceil(minRetinaPpi) + " PPI.";
+    }
+    $("ppi-preset").addEventListener("change", function () {
+      var val = this.value;
+      if (!val) return;
+      var p = val.split(",");
+      $("ppi-w").value = p[0];
+      $("ppi-h").value = p[1];
+      $("ppi-d").value = p[2];
+      runPpi();
+    });
+    ["ppi-w", "ppi-h", "ppi-d"].forEach(function (id) {
+      $(id).addEventListener("input", function () {
+        $("ppi-preset").value = "";
+        runPpi();
+      });
+    });
+    ["cmp-w1", "cmp-h1", "cmp-d1", "cmp-w2", "cmp-h2", "cmp-d2"].forEach(function (id) {
+      $(id).addEventListener("input", runCmp);
+    });
+    ["rev-w", "rev-h", "rev-ppi", "rev-dist"].forEach(function (id) {
+      $(id).addEventListener("input", runRev);
+    });
+    runPpi(); runCmp(); runRev();
+    window.__ppiSelfTest = function () {
+      var m24 = calcScreen(1920, 1080, 24);
+      var m27q = calcScreen(2560, 1440, 27);
+      var m27k = calcScreen(3840, 2160, 27);
+      var m27_5k = calcScreen(5120, 2880, 27);
+      var m32q = calcScreen(2560, 1440, 32);
+      var tv55 = calcScreen(3840, 2160, 55);
+      return {
+        fhd24: fmtFixed(m24.ppi, 2),
+        qhd27: fmtFixed(m27q.ppi, 2),
+        qhd27_pitch: fmtFixed(m27q.pitchMm, 3),
+        uhd27: fmtFixed(m27k.ppi, 2),
+        k5_27: fmtFixed(m27_5k.ppi, 2),
+        qhd32_eq_fhd24: fmtFixed(m32q.ppi, 2) === fmtFixed(m24.ppi, 2),
+        tv55_ppi: fmtFixed(tv55.ppi, 2),
+        tv55_retina_m: fmtFixed(tv55.retinaCm / 100, 2),
+        retina_60cm: Math.ceil(RETINA_K_CM / 60),
+        bad: [num("abc", false), num("-5", false), num("0", false), num("27,5", false)]
+      };
+    };
+  })();
+  </script>
+</body>
+</html>

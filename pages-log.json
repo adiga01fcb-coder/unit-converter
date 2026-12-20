@@ -391,11 +391,11 @@
       "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261221-025111.tar.gz",
       "socialDraft": "social-drafts/2026-12-21.md",
       "checks": "Самопроверка __idealWeightSelfTest в jsdom: женщина 165 см — норма ИМТ 50,4–67,8 кг, Девин 56,9 кг, Лоренц 57,5 кг; мужчина 180 см — норма ИМТ 59,9–80,7 кг, Девин 75,0 кг, Лоренц 72,5 кг; BMR (30 лет, 165 см, 60 кг, жен.) = 1 320 ккал (TDEE ×1,55 = 2 046 ккал); BMR (30 лет, 180 см, 80 кг, муж.) = 1 780 ккал (TDEE ×1,55 = 2 759 ккал, −15 % = 2 345 ккал); сумма ккал БЖУ совпадает с целевой; ввод с запятой (175,5) принимается, невалидный (abc, пусто) отклоняется. Все строки статических таблиц вычислены программно по тем же формулам. node --check inline-скриптов ок, JSON-LD валиден (WebApplication+FAQPage+BreadcrumbList), sitemap.xml валиден (29 URL); tests/pages-jsdom-check.mjs: PROBLEM FILES 0 — 0 ошибок консоли, 0 битых ссылок, один h1 на всех 29 страницах, «Другие калькуляторы» 28 ссылок; tests/test-conversions.js 87/87; google-site-verification на главной на месте и не изменён (ihgsXX3nr25yl1JNaEN5GUwBnRv7LHqOLeevcveJTWw).",
-      "searchConsole": "pending",
+      "searchConsole": "2026-12-21: проверка URL — «URL нет в индексе Google» (URL неизвестен Google); «Запросить индексирование» нажато один раз, подтверждение «Отправлен запрос на индексирование. URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся, другие настройки не менялись.",
       "ratesSource": "ИМТ ВОЗ (18,5–24,9 кг/м²); Devine (1974), Robinson (1983), Miller (1983), Lorentz, уточнённая формула Брока; BMR по Mifflin–St Jeor (1990) и пересмотренной Harris–Benedict (Roza & Shizgal, 1984); 1 дюйм = 2,54 см; БЖУ 4/9/4 ккал/г. Сверено 2026-12-21.",
       "published": {
-        "commit": "pending",
-        "status": "pending"
+        "commit": "52502f3",
+        "status": "ok, kalkulyator-idealnogo-vesa-i-kalorij.html 200, sitemap.xml 200 (29 URL, содержит новую страницу), главная 200 (ссылка на новую страницу в навигации и списке, тег google-site-verification на месте и не изменён)"
       }
     }
   ],

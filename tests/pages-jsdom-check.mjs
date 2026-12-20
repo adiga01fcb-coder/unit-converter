@@ -42,6 +42,7 @@ for (const f of files) {
   if (f === "perevod-dannyh-i-skorosti-interneta.html") o.self = w.__dataSelfTest(), o.main = d.querySelector("[data-dt-main]").textContent, o.sp = d.querySelector("[data-sp-main]").textContent, o.dl = d.querySelector("[data-dl-main]").textContent;
   if (f === "razmery-bumagi.html") o.self = w.__paperSelfTest(), o.main = d.querySelector("[data-pg-main]").textContent, o.px = d.querySelector("[data-px-main]").textContent, o.wt = d.querySelector("[data-wt-main]").textContent;
   if (f === "kalkulyator-ppi-ekrana.html") o.self = w.__ppiSelfTest(), o.main = d.querySelector("[data-ppi-main]").textContent, o.cmp = d.querySelector("[data-cmp-main]").textContent, o.rev = d.querySelector("[data-rev-main]").textContent;
+  if (f === "kalkulyator-idealnogo-vesa-i-kalorij.html") o.self = w.__idealWeightSelfTest(), o.iw = d.querySelector("[data-iw-main]").textContent, o.cal = d.querySelector("[data-cal-main]").textContent;
   if (f === "index.html") o.gsv = d.querySelector('meta[name="google-site-verification"]')?.content;
   if (errs.length || broken.length || o.h1 !== 1) bad++;
   out[f] = o; dom.window.close();

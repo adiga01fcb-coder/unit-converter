@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8XR64HK3S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8XR64HK3S');
+  </script>
+  <title>Калькулятор идеального веса и нормы калорий (BMR и TDEE) онлайн</title>
+  <meta name="description" content="Рассчитайте идеальный вес по росту и полу (формулы Девина, Робинсона, Миллера, Лоренца, Брока и диапазон ИМТ ВОЗ) и суточную норму калорий BMR/TDEE по Миффлину — Сан-Жеору с расчётом БЖУ.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-idealnogo-vesa-i-kalorij.html">
+  <meta property="og:title" content="Калькулятор идеального веса и нормы калорий (BMR и TDEE)">
+  <meta property="og:description" content="Идеальный вес по 5 формулам и норме ИМТ ВОЗ, базовый обмен (BMR), суточная норма калорий (TDEE) для поддержания, похудения и набора массы и расчёт БЖУ. Таблицы по росту и активности.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-idealnogo-vesa-i-kalorij.html">
+  <meta property="og:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <meta property="og:site_name" content="Конвертер единиц">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор идеального веса и нормы калорий (BMR и TDEE)">
+  <meta name="twitter:description" content="Идеальный вес по 5 формулам и норме ИМТ ВОЗ, базовый обмен (BMR), суточная норма калорий (TDEE) для поддержания, похудения и набора массы и расчёт БЖУ. Таблицы по росту и активности.">
+  <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Калькулятор идеального веса и нормы калорий",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "ru",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
+        "description": "Онлайн-расчёт идеального веса по формулам Девина, Робинсона, Миллера, Лоренца, Брока и диапазону ИМТ ВОЗ (18,5–24,9), а также базового обмена (BMR), суточной нормы калорий (TDEE) по Миффлину — Сан-Жеору и Харрису — Бенедикту и ориентировочного баланса БЖУ.",
+        "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-idealnogo-vesa-i-kalorij.html"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Какая формула идеального веса самая точная?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Единой идеальной цифры для всех нет: вес зависит от мышечной массы, телосложения и возраста. В клинической практике чаще используют диапазон нормального ИМТ ВОЗ (18,5–24,9 кг/м²) и формулу Девина (1974). Формулы Робинсона, Миллера, Лоренца и Брока дают ориентир внутри этого коридора."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Чем отличается формула Миффлина — Сан-Жеора от Харриса — Бенедикта?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Формула Миффлина — Сан-Жеора (1990) признана Академией питания и диетологии США наиболее точной из расчётных уравнений для современных взрослых. Пересмотренная формула Харриса — Бенедикта (1984) обычно даёт результат на 50–120 ккал выше. Калькулятор показывает оба значения для сравнения."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Что такое BMR и TDEE?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BMR (базовый обмен веществ) — энергия, которую организм тратит в полном покое на дыхание, работу сердца и поддержание температуры тела. TDEE — полные суточные энергозатраты с учётом физической активности (BMR, умноженный на коэффициент от 1,2 до 1,9)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Какой дефицит калорий безопасен для снижения веса?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Обычно ориентируются на умеренный дефицит 15–20 % от TDEE (примерно 300–500 ккал в сутки). Снижать рацион ниже базового обмена (BMR) или ниже 1 200 ккал для женщин и 1 500 ккал для мужчин без наблюдения врача не рекомендуется."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Идеальный вес и калории",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-idealnogo-vesa-i-kalorij.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#osnovnoe">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" width="32" height="32" alt="">
+        Конвертер единиц
+      </a>
+      <nav class="toc" aria-label="Содержание">
+        <a href="index.html">На главную</a>
+        <a href="index.html#spravochnik">Все калькуляторы</a>
+        <a href="#weight-calc">Идеальный вес</a>
+        <a href="#cal-calc">Норма калорий и БЖУ</a>
+        <a href="#tablica-vesa">Таблица веса</a>
+        <a href="#tablica-kalorij">Таблица калорий</a>
+        <a href="#formuly">Формулы</a>
+        <a href="#voprosy">Вопросы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="osnovnoe">
+    <div class="wrap">
+      <!-- bc:start -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Идеальный вес и калории</li>
+        </ol>
+      </nav>
+      <!-- bc:end -->
+      <header class="hero" id="verh">
+        <h1>Калькулятор идеального веса и суточной нормы калорий</h1>
+        <p>Рассчитайте ориентировочный идеальный вес по росту и полу сразу по пяти формулам (Девина, Робинсона, Миллера, Лоренца, Брока) и коридору нормального ИМТ ВОЗ, а также базовый обмен веществ (BMR), суточную норму калорий (TDEE) и баланс БЖУ для поддержания, снижения или набора веса.</p>
+      </header>
+
+      <!--
+        Подключение Google AdSense (неактивно, пока нет настоящего идентификатора):
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+      -->
+      <div class="ad-slot ad-slot--banner" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" aria-label="Рекламный блок">
+        <span class="ad-slot__label">Реклама</span>
+        <span class="ad-slot__note">Место для рекламного блока (заглушка, код не загружается)</span>
+      </div>
+
+      <section class="card" id="weight-calc">
+        <h2>Калькулятор идеального веса по росту и полу</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="iw-sex">Пол</label>
+            <select id="iw-sex">
+              <option value="m" selected>Мужской</option>
+              <option value="f">Женский</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="iw-height">Рост, см</label>
+            <input id="iw-height" type="text" inputmode="decimal" autocomplete="off" value="180">
+          </div>
+          <div class="field">
+            <label for="iw-current">Текущий вес, кг (необязательно)</label>
+            <input id="iw-current" type="text" inputmode="decimal" autocomplete="off" value="80">
+          </div>
+        </div>
+        <p class="result-line" data-iw-main aria-live="polite"></p>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Результаты по формулам идеального веса</caption>
+            <thead><tr><th>Метод</th><th>Ориентир, кг</th><th>Краткое описание</th></tr></thead>
+            <tbody data-iw-out></tbody>
+          </table>
+        </div>
+        <p class="note">Классические формулы Девина, Робинсона и Миллера рассчитаны на взрослых ростом от 152,4 см (5 футов). Для подробной оценки индекса массы тела откройте <a href="kalkulyator-imt.html">калькулятор ИМТ</a>, а для перевода фунтов в килограммы — <a href="perevod-vesa.html">конвертер веса</a>.</p>
+      </section>
+
+      <section class="card" id="cal-calc">
+        <h2>Калькулятор суточной нормы калорий (BMR, TDEE и БЖУ)</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="cal-sex">Пол</label>
+            <select id="cal-sex">
+              <option value="m" selected>Мужской</option>
+              <option value="f">Женский</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cal-age">Возраст, лет</label>
+            <input id="cal-age" type="text" inputmode="numeric" autocomplete="off" value="30">
+          </div>
+          <div class="field">
+            <label for="cal-height">Рост, см</label>
+            <input id="cal-height" type="text" inputmode="decimal" autocomplete="off" value="180">
+          </div>
+          <div class="field">
+            <label for="cal-weight">Вес, кг</label>
+            <input id="cal-weight" type="text" inputmode="decimal" autocomplete="off" value="80">
+          </div>
+          <div class="field">
+            <label for="cal-act">Физическая активность</label>
+            <select id="cal-act">
+              <option value="1.2">Минимальная (×1,2 — сидячая работа, без тренировок)</option>
+              <option value="1.375">Лёгкая (×1,375 — тренировки 1–3 раза в неделю)</option>
+              <option value="1.55" selected>Умеренная (×1,55 — тренировки 3–5 раз в неделю)</option>
+              <option value="1.725">Высокая (×1,725 — тренировки 6–7 раз в неделю)</option>
+              <option value="1.9">Очень высокая (×1,9 — физический труд + спорт)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cal-goal">Цель</label>
+            <select id="cal-goal">
+              <option value="1" selected>Поддержание веса (TDEE)</option>
+              <option value="0.85">Плавное снижение веса (−15 %)</option>
+              <option value="0.8">Активное снижение веса (−20 %)</option>
+              <option value="1.15">Набор массы (+15 %)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cal-macro">Соотношение БЖУ</label>
+            <select id="cal-macro">
+              <option value="25,30,45" selected>Сбалансированное (25 / 30 / 45 %)</option>
+              <option value="30,25,45">Повышенный белок (30 / 25 / 45 %)</option>
+              <option value="20,25,55">Для выносливости (20 / 25 / 55 %)</option>
+            </select>
+          </div>
+        </div>
+        <p class="result-line" data-cal-main aria-live="polite"></p>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Расчёт энергозатрат и макронутриентов (БЖУ)</caption>
+            <thead><tr><th>Показатель</th><th>Значение</th><th>Пояснение</th></tr></thead>
+            <tbody data-cal-out></tbody>
+          </table>
+        </div>
+        <p class="note">Основной расчёт выполняется по формуле Миффлина — Сан-Жеора (1990), для сравнения приведён базовый обмен по пересмотренной формуле Харриса — Бенедикта (1984). Энергетическая ценность макронутриентов: белки — 4 ккал/г, жиры — 9 ккал/г, углеводы — 4 ккал/г.</p>
+      </section>
+
+      <section class="card" id="tablica-vesa">
+        <h2>Таблица идеального веса по росту (155–195 см)</h2>
+        <p>В таблице указан здоровый диапазон массы тела по нормальному ИМТ ВОЗ (18,5–24,9 кг/м²) и расчётные значения по формулам Девина и Лоренца для женщин и мужчин.</p>
+        <div class="table-wrap">
+          <table class="quick">
+            <thead>
+              <tr>
+                <th>Рост</th>
+                <th>Норма ИМТ (18,5–24,9)</th>
+                <th>Жен., Девин</th>
+                <th>Жен., Лоренц</th>
+                <th>Муж., Девин</th>
+                <th>Муж., Лоренц</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>155 см</td><td>44,4–59,8 кг</td><td>47,9 кг</td><td>52,5 кг</td><td>52,4 кг</td><td>53,8 кг</td></tr>
+              <tr><td>160 см</td><td>47,4–63,7 кг</td><td>52,4 кг</td><td>55,0 кг</td><td>56,9 кг</td><td>57,5 кг</td></tr>
+              <tr><td>165 см</td><td>50,4–67,8 кг</td><td>56,9 кг</td><td>57,5 кг</td><td>61,4 кг</td><td>61,3 кг</td></tr>
+              <tr><td>170 см</td><td>53,5–72,0 кг</td><td>61,4 кг</td><td>60,0 кг</td><td>65,9 кг</td><td>65,0 кг</td></tr>
+              <tr><td>175 см</td><td>56,7–76,3 кг</td><td>66,0 кг</td><td>62,5 кг</td><td>70,5 кг</td><td>68,8 кг</td></tr>
+              <tr><td>180 см</td><td>59,9–80,7 кг</td><td>70,5 кг</td><td>65,0 кг</td><td>75,0 кг</td><td>72,5 кг</td></tr>
+              <tr><td>185 см</td><td>63,3–85,2 кг</td><td>75,0 кг</td><td>67,5 кг</td><td>79,5 кг</td><td>76,3 кг</td></tr>
+              <tr><td>190 см</td><td>66,8–89,9 кг</td><td>79,5 кг</td><td>70,0 кг</td><td>84,0 кг</td><td>80,0 кг</td></tr>
+              <tr><td>195 см</td><td>70,3–94,7 кг</td><td>84,1 кг</td><td>72,5 кг</td><td>88,6 кг</td><td>83,8 кг</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="tablica-kalorij">
+        <h2>Примеры суточной нормы калорий (TDEE) по Миффлину — Сан-Жеору</h2>
+        <p>Ориентировочные суточные энергозатраты (ккал/день) для поддержания веса при разной физической активности.</p>
+        <div class="table-wrap">
+          <table class="quick">
+            <thead>
+              <tr>
+                <th>Профиль</th>
+                <th>BMR (покой)</th>
+                <th>×1,2 (сидячий)</th>
+                <th>×1,375 (лёгкая)</th>
+                <th>×1,55 (умеренная)</th>
+                <th>×1,725 (высокая)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Женщина, 30 лет, 165 см, 60 кг</td><td>1 320</td><td>1 584</td><td>1 815</td><td>2 046</td><td>2 277</td></tr>
+              <tr><td>Женщина, 30 лет, 170 см, 65 кг</td><td>1 402</td><td>1 682</td><td>1 927</td><td>2 172</td><td>2 418</td></tr>
+              <tr><td>Женщина, 35 лет, 168 см, 70 кг</td><td>1 414</td><td>1 697</td><td>1 944</td><td>2 192</td><td>2 439</td></tr>
+              <tr><td>Мужчина, 30 лет, 175 см, 75 кг</td><td>1 699</td><td>2 039</td><td>2 336</td><td>2 633</td><td>2 930</td></tr>
+              <tr><td>Мужчина, 30 лет, 180 см, 80 кг</td><td>1 780</td><td>2 136</td><td>2 448</td><td>2 759</td><td>3 071</td></tr>
+              <tr><td>Мужчина, 35 лет, 185 см, 88 кг</td><td>1 866</td><td>2 240</td><td>2 566</td><td>2 893</td><td>3 219</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="formuly">
+        <h2>Формулы расчёта и важные ограничения</h2>
+        <ul>
+          <li><strong>Диапазон ИМТ ВОЗ:</strong> <code>18,5 × (рост в м)²</code> … <code>24,9 × (рост в м)²</code>. Это наиболее универсальный медицинский ориентир для взрослых.</li>
+          <li><strong>Формула Девина (1974):</strong> мужчины — <code>50 + 2,3 × (рост/2,54 − 60)</code>; женщины — <code>45,5 + 2,3 × (рост/2,54 − 60)</code>.</li>
+          <li><strong>Формула Робинсона (1983):</strong> мужчины — <code>52 + 1,9 × (рост/2,54 − 60)</code>; женщины — <code>49 + 1,7 × (рост/2,54 − 60)</code>.</li>
+          <li><strong>Формула Миллера (1983):</strong> мужчины — <code>56,2 + 1,41 × (рост/2,54 − 60)</code>; женщины — <code>53,1 + 1,36 × (рост/2,54 − 60)</code>.</li>
+          <li><strong>Формула Лоренца:</strong> мужчины — <code>(рост − 100) − (рост − 150) / 4</code>; женщины — <code>(рост − 100) − (рост − 150) / 2</code>.</li>
+          <li><strong>Уточнённая формула Брока:</strong> мужчины — <code>(рост − 100) × 0,9</code>; женщины — <code>(рост − 100) × 0,85</code>.</li>
+          <li><strong>Миффлин — Сан-Жеор (BMR):</strong> <code>10 × вес + 6,25 × рост − 5 × возраст + 5</code> (мужчины) или <code>− 161</code> (женщины).</li>
+          <li><strong>Ограничения:</strong> формулы не различают мышечную и жировую ткань и не предназначены для детей, подростков, беременных и кормящих женщин, а также спортсменов с очень высокой мышечной массой. Расчёты носят справочный характер и не заменяют консультацию врача или диетолога.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="voprosy">
+        <h2>Частые вопросы</h2>
+        <dl class="faq">
+          <dt>Какая формула идеального веса самая точная?</dt>
+          <dd>Единой «идеальной» цифры нет: здоровый вес зависит от комплекции, доли мышц и возраста. На практике сначала смотрят на диапазон нормального ИМТ ВОЗ (18,5–24,9 кг/м²), а формулы Девина, Робинсона, Миллера, Лоренца и Брока помогают сузить ориентир внутри этого коридора.</dd>
+          <dt>Чем отличается формула Миффлина — Сан-Жеора от Харриса — Бенедикта?</dt>
+          <dd>Формула Миффлина — Сан-Жеора (1990) считается наиболее точной из расчётных уравнений для современных взрослых (по оценке Академии питания и диетологии США). Пересмотренная формула Харриса — Бенедикта (1984) чаще даёт результат примерно на 50–120 ккал выше.</dd>
+          <dt>Что такое BMR и TDEE?</dt>
+          <dd>BMR — базовый обмен веществ, то есть расход энергии в полном покое. TDEE — полные суточные энергозатраты с учётом повседневной движения и тренировок (BMR × коэффициент активности от 1,2 до 1,9).</dd>
+          <dt>Какой дефицит калорий безопасен для снижения веса?</dt>
+          <dd>Комфортный и устойчивый дефицит — 15–20 % от TDEE (около 300–500 ккал в сутки). Опускаться ниже базового обмена BMR или ниже 1 200 ккал для женщин и 1 500 ккал для мужчин без наблюдения врача не рекомендуется.</dd>
+        </dl>
+      </section>
+
+      <!-- related:start -->
+      <section class="card related" id="drugie-kalkulyatory">
+        <h2>Другие калькуляторы и таблицы</h2>
+        <ul>
+          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>
+          <li><a href="razmery-obuvi.html">Размеры обуви</a></li>
+          <li><a href="kalkulyator-imt.html">Калькулятор ИМТ</a></li>
+          <li><a href="kalkulyator-procentov.html">Калькулятор процентов</a></li>
+          <li><a href="diagonal-televizora.html">Диагональ телевизора</a></li>
+          <li><a href="rimskie-cifry.html">Римские цифры</a></li>
+          <li><a href="kalkulyator-dney.html">Дни между датами</a></li>
+          <li><a href="skolko-gramm-v-stakane.html">Граммы в стакане и ложке</a></li>
+          <li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a></li>
+          <li><a href="kalkulyator-nds.html">Калькулятор НДС</a></li>
+          <li><a href="kalkulyator-vozrasta.html">Калькулятор возраста</a></li>
+          <li><a href="perevod-temperatury.html">Перевод температуры</a></li>
+          <li><a href="perevod-dliny.html">Перевод длины</a></li>
+          <li><a href="perevod-vesa.html">Перевод веса</a></li>
+          <li><a href="kalkulyator-ipoteki.html">Калькулятор ипотеки</a></li>
+          <li><a href="kalkulyator-kredita.html">Калькулятор кредита</a></li>
+          <li><a href="kalkulyator-ndfl.html">Калькулятор НДФЛ</a></li>
+          <li><a href="kalkulyator-otpusknyh.html">Калькулятор отпускных</a></li>
+          <li><a href="proizvodstvennyj-kalendar.html">Производственный календарь</a></li>
+          <li><a href="kalkulyator-ploshchadi-i-obema.html">Площадь и объём</a></li>
+          <li><a href="kalkulyator-oboev.html">Калькулятор обоев</a></li>
+          <li><a href="kalkulyator-kraski-i-plitki.html">Краска и плитка</a></li>
+          <li><a href="perevod-skorosti.html">Перевод скорости</a></li>
+          <li><a href="perevod-davleniya.html">Перевод давления</a></li>
+          <li><a href="perevod-moshchnosti-i-energii.html">Мощность и энергия</a></li>
+          <li><a href="perevod-dannyh-i-skorosti-interneta.html">Данные и интернет</a></li>
+          <li><a href="razmery-bumagi.html">Размеры бумаги</a></li>
+          <li><a href="kalkulyator-ppi-ekrana.html">PPI и размер экрана</a></li>
+        </ul>
+      </section>
+      <!-- related:end -->
+
+      <footer class="site-footer">
+        <p><a href="index.html">На главную: конвертер единиц</a></p>
+        <p>Расчёты выполняются в браузере по формулам ИМТ ВОЗ, Девина (1974), Робинсона (1983), Миллера (1983), Лоренца, Брока, Миффлина — Сан-Жеора (1990) и Харриса — Бенедикта (1984). Справочный инструмент, не медицинская рекомендация.</p>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+  (function () {
+    "use strict";
+    function $(id) { return document.getElementById(id); }
+    function parseNum(s) {
+      var clean = String(s || "").trim().replace(/\s+/g, "").replace(",", ".");
+      if (!clean || !/^[+-]?\d+(\.\d+)?$/.test(clean)) return NaN;
+      return Number(clean);
+    }
+    function fmt1(n) { return n.toFixed(1).replace(".", ","); }
+    function fmtInt(n) { return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0"); }
+
+    function calcIdeal(sex, hCm) {
+      var hM = hCm / 100;
+      var bmiMin = 18.5 * hM * hM;
+      var bmiMax = 24.9 * hM * hM;
+      var bmiMid = 22.0 * hM * hM;
+      var over5 = hCm / 2.54 - 60;
+      var devine = (sex === "m" ? 50 : 45.5) + 2.3 * over5;
+      var robinson = (sex === "m" ? 52 : 49) + (sex === "m" ? 1.9 : 1.7) * over5;
+      var miller = (sex === "m" ? 56.2 : 53.1) + (sex === "m" ? 1.41 : 1.36) * over5;
+      var lorentz = (hCm - 100) - (hCm - 150) / (sex === "m" ? 4 : 2);
+      var broca = (hCm - 100) * (sex === "m" ? 0.9 : 0.85);
+      var avg = (devine + robinson + miller + lorentz + broca) / 5;
+      return {
+        bmiMin: bmiMin, bmiMax: bmiMax, bmiMid: bmiMid,
+        devine: devine, robinson: robinson, miller: miller,
+        lorentz: lorentz, broca: broca, avg: avg
+      };
+    }
+
+    function calcCalories(sex, age, hCm, wKg, pal, goal, macroStr) {
+      var bmrMifflin = 10 * wKg + 6.25 * hCm - 5 * age + (sex === "m" ? 5 : -161);
+      var bmrHarris = sex === "m"
+        ? 88.362 + 13.397 * wKg + 4.799 * hCm - 5.677 * age
+        : 447.593 + 9.247 * wKg + 3.098 * hCm - 4.330 * age;
+      var tdee = bmrMifflin * pal;
+      var target = tdee * goal;
+      var parts = macroStr.split(",").map(Number);
+      var pPct = parts[0], fPct = parts[1], cPct = parts[2];
+      var pKcal = target * (pPct / 100);
+      var fKcal = target * (fPct / 100);
+      var cKcal = target * (cPct / 100);
+      return {
+        bmrMifflin: bmrMifflin,
+        bmrHarris: bmrHarris,
+        tdee: tdee,
+        target: target,
+        proteinG: pKcal / 4,
+        fatG: fKcal / 9,
+        carbG: cKcal / 4,
+        pPct: pPct, fPct: fPct, cPct: cPct,
+        pKcal: pKcal, fKcal: fKcal, cKcal: cKcal
+      };
+    }
+
+    function renderRows(tbody, rows) {
+      tbody.textContent = "";
+      rows.forEach(function (cols) {
+        var tr = document.createElement("tr");
+        cols.forEach(function (text) {
+          var td = document.createElement("td");
+          td.textContent = text;
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+    }
+
+    function runIdeal() {
+      var sex = $("iw-sex").value;
+      var h = parseNum($("iw-height").value);
+      var curRaw = String($("iw-current").value || "").trim();
+      var cur = curRaw ? parseNum(curRaw) : NaN;
+      var main = document.querySelector("[data-iw-main]");
+      var tbody = document.querySelector("[data-iw-out]");
+      if (!(h >= 120 && h <= 230)) {
+        main.textContent = "Введите рост от 120 до 230 см.";
+        tbody.textContent = "";
+        return;
+      }
+      if (curRaw && !(cur >= 25 && cur <= 300)) {
+        main.textContent = "Введите корректный текущий вес от 25 до 300 кг или оставьте поле пустым.";
+        tbody.textContent = "";
+        return;
+      }
+      var r = calcIdeal(sex, h);
+      var msg = "Норма по ИМТ ВОЗ для " + fmt1(h) + " см: " + fmt1(r.bmiMin) + "–" + fmt1(r.bmiMax) +
+        " кг. Среднее по 5 формулам: " + fmt1(r.avg) + " кг.";
+      if (!isNaN(cur)) {
+        var bmi = cur / ((h / 100) * (h / 100));
+        if (cur < r.bmiMin) {
+          msg += " Текущий вес (" + fmt1(cur) + " кг, ИМТ " + fmt1(bmi) + ") ниже нормы на " + fmt1(r.bmiMin - cur) + " кг.";
+        } else if (cur > r.bmiMax) {
+          msg += " Текущий вес (" + fmt1(cur) + " кг, ИМТ " + fmt1(bmi) + ") выше верхней границы нормы на " + fmt1(cur - r.bmiMax) + " кг.";
+        } else {
+          msg += " Текущий вес (" + fmt1(cur) + " кг, ИМТ " + fmt1(bmi) + ") в пределах нормы ВОЗ.";
+        }
+      }
+      main.textContent = msg;
+      renderRows(tbody, [
+        ["Диапазон ИМТ ВОЗ (18,5–24,9)", fmt1(r.bmiMin) + "–" + fmt1(r.bmiMax) + " кг", "Здоровый коридор; середина при ИМТ 22 — " + fmt1(r.bmiMid) + " кг"],
+        ["Формула Девина (1974)", fmt1(r.devine) + " кг", "Чаще всего применяется в клинической практике"],
+        ["Формула Робинсона (1983)", fmt1(r.robinson) + " кг", "Уточнение формулы Девина по данным страховой статистики"],
+        ["Формула Миллера (1983)", fmt1(r.miller) + " кг", "Более плавная зависимость от роста"],
+        ["Формула Лоренца", fmt1(r.lorentz) + " кг", "Популярная европейская оценка с учётом пола"],
+        ["Формула Брока (уточнённая)", fmt1(r.broca) + " кг", "(рост − 100) × " + (sex === "m" ? "0,9" : "0,85")]
+      ]);
+    }
+
+    function runCal() {
+      var sex = $("cal-sex").value;
+      var age = parseNum($("cal-age").value);
+      var h = parseNum($("cal-height").value);
+      var w = parseNum($("cal-weight").value);
+      var pal = Number($("cal-act").value);
+      var goal = Number($("cal-goal").value);
+      var macroStr = $("cal-macro").value;
+      var main = document.querySelector("[data-cal-main]");
+      var tbody = document.querySelector("[data-cal-out]");
+      if (!(age >= 15 && age <= 100) || !(h >= 120 && h <= 230) || !(w >= 30 && w <= 250)) {
+        main.textContent = "Проверьте параметры: возраст 15–100 лет, рост 120–230 см, вес 30–250 кг.";
+        tbody.textContent = "";
+        return;
+      }
+      var c = calcCalories(sex, age, h, w, pal, goal, macroStr);
+      var minSafe = sex === "m" ? 1500 : 1200;
+      var warn = c.target < Math.max(c.bmrMifflin, minSafe)
+        ? " Внимание: расчётная цель ниже безопасного минимума (" + fmtInt(Math.max(c.bmrMifflin, minSafe)) + " ккал) — не снижайте рацион так сильно без врача."
+        : "";
+      main.textContent = "Базовый обмен (BMR): " + fmtInt(c.bmrMifflin) + " ккал/день. Поддержание веса (TDEE): " +
+        fmtInt(c.tdee) + " ккал/день. Целевая калорийность: " + fmtInt(c.target) + " ккал/день." + warn;
+      renderRows(tbody, [
+        ["BMR (Миффлин — Сан-Жеор)", fmtInt(c.bmrMifflin) + " ккал/день", "Базовый расход энергии в полном покое"],
+        ["BMR (Харрис — Бенедикт, 1984)", fmtInt(c.bmrHarris) + " ккал/день", "Альтернативная классическая формула для сравнения"],
+        ["TDEE (поддержание веса)", fmtInt(c.tdee) + " ккал/день", "BMR × " + String(pal).replace(".", ",")],
+        ["Целевая калорийность", fmtInt(c.target) + " ккал/день", "С учётом выбранной цели"],
+        ["Белки (" + c.pPct + " %)", fmtInt(c.proteinG) + " г/день", fmtInt(c.pKcal) + " ккал (4 ккал/г)"],
+        ["Жиры (" + c.fPct + " %)", fmtInt(c.fatG) + " г/день", fmtInt(c.fKcal) + " ккал (9 ккал/г)"],
+        ["Углеводы (" + c.cPct + " %)", fmtInt(c.carbG) + " г/день", fmtInt(c.cKcal) + " ккал (4 ккал/г)"]
+      ]);
+    }
+
+    ["iw-sex", "iw-height", "iw-current"].forEach(function (id) {
+      $(id).addEventListener("input", runIdeal);
+      $(id).addEventListener("change", runIdeal);
+    });
+    ["cal-sex", "cal-age", "cal-height", "cal-weight", "cal-act", "cal-goal", "cal-macro"].forEach(function (id) {
+      $(id).addEventListener("input", runCal);
+      $(id).addEventListener("change", runCal);
+    });
+    runIdeal();
+    runCal();
+
+    window.__idealWeightSelfTest = function () {
+      var f165 = calcIdeal("f", 165);
+      var m180 = calcIdeal("m", 180);
+      var cF = calcCalories("f", 30, 165, 60, 1.55, 1, "25,30,45");
+      var cM = calcCalories("m", 30, 180, 80, 1.55, 0.85, "25,30,45");
+      return {
+        f165_bmi: fmt1(f165.bmiMin) + "-" + fmt1(f165.bmiMax),
+        f165_devine: fmt1(f165.devine),
+        f165_lorentz: fmt1(f165.lorentz),
+        m180_bmi: fmt1(m180.bmiMin) + "-" + fmt1(m180.bmiMax),
+        m180_devine: fmt1(m180.devine),
+        m180_lorentz: fmt1(m180.lorentz),
+        bmr_f60: Math.round(cF.bmrMifflin),
+        tdee_f60_155: Math.round(cF.tdee),
+        bmr_m80: Math.round(cM.bmrMifflin),
+        tdee_m80_155: Math.round(cM.tdee),
+        target_m80_cut15: Math.round(cM.target),
+        macro_sum_ok: Math.abs((cM.pKcal + cM.fKcal + cM.cKcal) - cM.target) < 0.01,
+        parse_comma: parseNum("175,5") === 175.5,
+        parse_invalid: isNaN(parseNum("abc")) && isNaN(parseNum(""))
+      };
+    };
+  })();
+  </script>
+</body>
+</html>

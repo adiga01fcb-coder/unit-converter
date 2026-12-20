@@ -34,6 +34,8 @@ SHORT = {  # короткие названия для хлебных кроше�
     'perevod-dannyh-i-skorosti-interneta.html': 'Данные и интернет',
     'razmery-bumagi.html': 'Размеры бумаги',
     'kalkulyator-ppi-ekrana.html': 'PPI и размер экрана',
+    'kalkulyator-idealnogo-vesa-i-kalorij.html': '<li><a href="kalkulyator-idealnogo-vesa-i-kalorij.html">Идеальный вес и норма калорий</a> — расчёт идеального веса по 5 формулам (Девина, Робинсона, Миллера, Лоренца, Брока) и ИМТ ВОЗ, базовый обмен BMR, суточная норма калорий TDEE и БЖУ, таблицы по росту и активности.</li>',
+    'kalkulyator-idealnogo-vesa-i-kalorij.html': 'Идеальный вес и калории',
 }
 def short(f, topic): return SHORT.get(f, topic)
 

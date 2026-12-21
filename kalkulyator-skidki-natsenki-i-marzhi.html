@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8XR64HK3S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8XR64HK3S');
+  </script>
+  <title>Калькулятор скидки, наценки и маржи онлайн: формулы и таблицы</title>
+  <meta name="description" content="Посчитайте цену со скидкой и обратно, двойную скидку, наценку и маржу по закупочной цене и цене продажи, цену по целевой наценке или марже и перевод наценки в маржу. Точные формулы и таблицы.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-skidki-natsenki-i-marzhi.html">
+  <meta property="og:title" content="Калькулятор скидки, наценки и маржи">
+  <meta property="og:description" content="Цена со скидкой, экономия, исходная цена и двойная скидка; наценка, маржа и прибыль; цена продажи по целевой наценке или марже; таблицы соответствия наценки и маржи.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-skidki-natsenki-i-marzhi.html">
+  <meta property="og:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <meta property="og:site_name" content="Конвертер единиц">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор скидки, наценки и маржи">
+  <meta name="twitter:description" content="Цена со скидкой, экономия, исходная цена и двойная скидка; наценка, маржа и прибыль; цена продажи по целевой наценке или марже; таблицы соответствия наценки и маржи.">
+  <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Калькулятор скидки, наценки и маржи",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "ru",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
+        "description": "Онлайн-расчёт цены со скидкой, суммы и процента скидки, исходной цены, последовательных скидок, наценки, маржи (маржинальности) и прибыли, цены продажи по целевой наценке или марже и перевод наценки в маржу.",
+        "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-skidki-natsenki-i-marzhi.html"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Чем наценка отличается от маржи?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Обе считаются от одной и той же прибыли (цена продажи минус закупочная цена), но наценка делится на закупочную цену, а маржа — на цену продажи. Поэтому наценка всегда больше маржи: товар за 800 ₽, проданный за 1 000 ₽, даёт наценку 25 % и маржу 20 %."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Почему скидки −20 % и −10 % дают не −30 %, а −28 %?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Вторая скидка считается от уже сниженной цены. 1 000 ₽ − 20 % = 800 ₽, затем 800 ₽ − 10 % = 720 ₽. Итоговая скидка: 1 − 0,8 × 0,9 = 0,28, то есть 28 %."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как перевести наценку в маржу и обратно?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Маржа = наценка / (100 + наценка) × 100 %, наценка = маржа / (100 − маржа) × 100 %. Наценка 100 % соответствует марже 50 %, наценка 50 % — марже 33,33 %."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Может ли маржа быть 100 % и больше?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Нет. Маржа — доля прибыли в цене продажи, поэтому при положительной закупочной цене она всегда меньше 100 %. Наценка ограничений сверху не имеет: 300 % наценки — это 75 % маржи."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Скидка, наценка и маржа",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-skidki-natsenki-i-marzhi.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#osnovnoe">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" width="32" height="32" alt="">
+        Конвертер единиц
+      </a>
+      <nav class="toc" aria-label="Содержание">
+        <a href="index.html">На главную</a>
+        <a href="index.html#spravochnik">Все калькуляторы</a>
+        <a href="#skidka">Скидка</a>
+        <a href="#natsenka-marzha">Наценка и маржа</a>
+        <a href="#perevod">Наценка ↔ маржа</a>
+        <a href="#tablica-natsenki">Таблицы</a>
+        <a href="#formuly">Формулы</a>
+        <a href="#voprosy">Вопросы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="osnovnoe">
+    <div class="wrap">
+      <!-- bc:start -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Скидка, наценка и маржа</li>
+        </ol>
+      </nav>
+      <!-- bc:end -->
+      <header class="hero" id="verh">
+        <h1>Калькулятор скидки, наценки и маржи</h1>
+        <p>Цена со скидкой и обратный расчёт, двойная скидка, наценка и маржа (маржинальность) по закупочной цене и цене продажи, цена по целевой наценке или марже и перевод наценки в маржу. Всё считается в браузере по точным формулам.</p>
+      </header>
+
+      <!--
+        Подключение Google AdSense (неактивно, пока нет настоящего идентификатора):
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+      -->
+      <div class="ad-slot ad-slot--banner" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" aria-label="Рекламный блок">
+        <span class="ad-slot__label">Реклама</span>
+        <span class="ad-slot__note">Место для рекламного блока (заглушка, код не загружается)</span>
+      </div>
+
+      <section class="card" id="skidka">
+        <h2>Калькулятор скидки</h2>
+        <h3>Цена со скидкой</h3>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="d-price">Цена до скидки, ₽</label>
+            <input id="d-price" type="text" inputmode="decimal" autocomplete="off" value="5000">
+          </div>
+          <div class="field">
+            <label for="d-pct">Скидка, %</label>
+            <input id="d-pct" type="text" inputmode="decimal" autocomplete="off" value="15">
+          </div>
+        </div>
+        <p class="result-line" data-d-main aria-live="polite"></p>
+
+        <h3>Сколько процентов скидка</h3>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="r-old">Цена до скидки, ₽</label>
+            <input id="r-old" type="text" inputmode="decimal" autocomplete="off" value="2000">
+          </div>
+          <div class="field">
+            <label for="r-new">Цена после скидки, ₽</label>
+            <input id="r-new" type="text" inputmode="decimal" autocomplete="off" value="1500">
+          </div>
+        </div>
+        <p class="result-line" data-r-main aria-live="polite"></p>
+
+        <h3>Исходная цена по цене со скидкой</h3>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="o-final">Цена со скидкой, ₽</label>
+            <input id="o-final" type="text" inputmode="decimal" autocomplete="off" value="3600">
+          </div>
+          <div class="field">
+            <label for="o-pct">Скидка, %</label>
+            <input id="o-pct" type="text" inputmode="decimal" autocomplete="off" value="10">
+          </div>
+        </div>
+        <p class="result-line" data-o-main aria-live="polite"></p>
+
+        <h3>Двойная (последовательная) скидка</h3>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="s-price">Цена, ₽</label>
+            <input id="s-price" type="text" inputmode="decimal" autocomplete="off" value="1000">
+          </div>
+          <div class="field">
+            <label for="s-p1">Первая скидка, %</label>
+            <input id="s-p1" type="text" inputmode="decimal" autocomplete="off" value="20">
+          </div>
+          <div class="field">
+            <label for="s-p2">Вторая скидка, %</label>
+            <input id="s-p2" type="text" inputmode="decimal" autocomplete="off" value="10">
+          </div>
+        </div>
+        <p class="result-line" data-s-main aria-live="polite"></p>
+        <p class="note">Скидка в процентах должна быть от 0 до 100 %; для расчёта исходной цены — меньше 100 %. Дробные значения можно вводить через запятую. Для общих задач с процентами откройте <a href="kalkulyator-procentov.html">калькулятор процентов</a>, для налога в цене — <a href="kalkulyator-nds.html">калькулятор НДС</a>.</p>
+      </section>
+
+      <section class="card" id="natsenka-marzha">
+        <h2>Калькулятор наценки и маржи</h2>
+        <h3>Наценка, маржа и прибыль по двум ценам</h3>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="m-cost">Закупочная цена (себестоимость), ₽</label>
+            <input id="m-cost" type="text" inputmode="decimal" autocomplete="off" value="800">
+          </div>
+          <div class="field">
+            <label for="m-sale">Цена продажи, ₽</label>
+            <input id="m-sale" type="text" inputmode="decimal" autocomplete="off" value="1000">
+          </div>
+        </div>
+        <p class="result-line" data-m-main aria-live="polite"></p>
+
+        <h3>Цена продажи по целевой наценке или марже</h3>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="t-cost">Закупочная цена, ₽</label>
+            <input id="t-cost" type="text" inputmode="decimal" autocomplete="off" value="800">
+          </div>
+          <div class="field">
+            <label for="t-mode">Что задаём</label>
+            <select id="t-mode">
+              <option value="markup" selected>Наценку, %</option>
+              <option value="margin">Маржу, %</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="t-pct">Значение, %</label>
+            <input id="t-pct" type="text" inputmode="decimal" autocomplete="off" value="50">
+          </div>
+        </div>
+        <p class="result-line" data-t-main aria-live="polite"></p>
+        <p class="note">Наценка = (цена продажи − закупка) / закупка × 100 %. Маржа = (цена продажи − закупка) / цена продажи × 100 %. Целевая маржа должна быть меньше 100 %.</p>
+      </section>
+
+      <section class="card" id="perevod">
+        <h2>Перевод наценки в маржу и маржи в наценку</h2>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="c-mode">Направление</label>
+            <select id="c-mode">
+              <option value="m2g" selected>Наценка → маржа</option>
+              <option value="g2m">Маржа → наценка</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="c-val">Значение, %</label>
+            <input id="c-val" type="text" inputmode="decimal" autocomplete="off" value="25">
+          </div>
+        </div>
+        <p class="result-line" data-c-main aria-live="polite"></p>
+      </section>
+
+      <section class="card" id="tablica-natsenki">
+        <h2>Таблица соответствия наценки и маржи</h2>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Наценка → маржа (пример для закупки 1 000 ₽)</caption>
+            <thead><tr><th>Наценка</th><th>Маржа</th><th>Цена продажи</th><th>Прибыль</th></tr></thead>
+            <tbody>
+              <tr><td>5 %</td><td>4,76 %</td><td>1 050 ₽</td><td>50 ₽</td></tr>
+              <tr><td>10 %</td><td>9,09 %</td><td>1 100 ₽</td><td>100 ₽</td></tr>
+              <tr><td>15 %</td><td>13,04 %</td><td>1 150 ₽</td><td>150 ₽</td></tr>
+              <tr><td>20 %</td><td>16,67 %</td><td>1 200 ₽</td><td>200 ₽</td></tr>
+              <tr><td>25 %</td><td>20 %</td><td>1 250 ₽</td><td>250 ₽</td></tr>
+              <tr><td>30 %</td><td>23,08 %</td><td>1 300 ₽</td><td>300 ₽</td></tr>
+              <tr><td>40 %</td><td>28,57 %</td><td>1 400 ₽</td><td>400 ₽</td></tr>
+              <tr><td>50 %</td><td>33,33 %</td><td>1 500 ₽</td><td>500 ₽</td></tr>
+              <tr><td>60 %</td><td>37,5 %</td><td>1 600 ₽</td><td>600 ₽</td></tr>
+              <tr><td>70 %</td><td>41,18 %</td><td>1 700 ₽</td><td>700 ₽</td></tr>
+              <tr><td>75 %</td><td>42,86 %</td><td>1 750 ₽</td><td>750 ₽</td></tr>
+              <tr><td>80 %</td><td>44,44 %</td><td>1 800 ₽</td><td>800 ₽</td></tr>
+              <tr><td>90 %</td><td>47,37 %</td><td>1 900 ₽</td><td>900 ₽</td></tr>
+              <tr><td>100 %</td><td>50 %</td><td>2 000 ₽</td><td>1 000 ₽</td></tr>
+              <tr><td>120 %</td><td>54,55 %</td><td>2 200 ₽</td><td>1 200 ₽</td></tr>
+              <tr><td>150 %</td><td>60 %</td><td>2 500 ₽</td><td>1 500 ₽</td></tr>
+              <tr><td>200 %</td><td>66,67 %</td><td>3 000 ₽</td><td>2 000 ₽</td></tr>
+              <tr><td>250 %</td><td>71,43 %</td><td>3 500 ₽</td><td>2 500 ₽</td></tr>
+              <tr><td>300 %</td><td>75 %</td><td>4 000 ₽</td><td>3 000 ₽</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Маржа → наценка (пример для закупки 1 000 ₽)</caption>
+            <thead><tr><th>Маржа</th><th>Наценка</th><th>Цена продажи</th></tr></thead>
+            <tbody>
+              <tr><td>5 %</td><td>5,26 %</td><td>1 052,63 ₽</td></tr>
+              <tr><td>10 %</td><td>11,11 %</td><td>1 111,11 ₽</td></tr>
+              <tr><td>15 %</td><td>17,65 %</td><td>1 176,47 ₽</td></tr>
+              <tr><td>20 %</td><td>25 %</td><td>1 250 ₽</td></tr>
+              <tr><td>25 %</td><td>33,33 %</td><td>1 333,33 ₽</td></tr>
+              <tr><td>30 %</td><td>42,86 %</td><td>1 428,57 ₽</td></tr>
+              <tr><td>35 %</td><td>53,85 %</td><td>1 538,46 ₽</td></tr>
+              <tr><td>40 %</td><td>66,67 %</td><td>1 666,67 ₽</td></tr>
+              <tr><td>50 %</td><td>100 %</td><td>2 000 ₽</td></tr>
+              <tr><td>60 %</td><td>150 %</td><td>2 500 ₽</td></tr>
+              <tr><td>70 %</td><td>233,33 %</td><td>3 333,33 ₽</td></tr>
+              <tr><td>75 %</td><td>300 %</td><td>4 000 ₽</td></tr>
+              <tr><td>80 %</td><td>400 %</td><td>5 000 ₽</td></tr>
+              <tr><td>90 %</td><td>900 %</td><td>10 000 ₽</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="tablica-skidok">
+        <h2>Таблица цен со скидкой</h2>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Цена после скидки для типовых цен</caption>
+            <thead><tr><th>Цена</th><th>−5 %</th><th>−10 %</th><th>−15 %</th><th>−20 %</th><th>−25 %</th><th>−30 %</th><th>−50 %</th></tr></thead>
+            <tbody>
+              <tr><td>1 000 ₽</td><td>950 ₽</td><td>900 ₽</td><td>850 ₽</td><td>800 ₽</td><td>750 ₽</td><td>700 ₽</td><td>500 ₽</td></tr>
+              <tr><td>2 000 ₽</td><td>1 900 ₽</td><td>1 800 ₽</td><td>1 700 ₽</td><td>1 600 ₽</td><td>1 500 ₽</td><td>1 400 ₽</td><td>1 000 ₽</td></tr>
+              <tr><td>5 000 ₽</td><td>4 750 ₽</td><td>4 500 ₽</td><td>4 250 ₽</td><td>4 000 ₽</td><td>3 750 ₽</td><td>3 500 ₽</td><td>2 500 ₽</td></tr>
+              <tr><td>10 000 ₽</td><td>9 500 ₽</td><td>9 000 ₽</td><td>8 500 ₽</td><td>8 000 ₽</td><td>7 500 ₽</td><td>7 000 ₽</td><td>5 000 ₽</td></tr>
+              <tr><td>25 000 ₽</td><td>23 750 ₽</td><td>22 500 ₽</td><td>21 250 ₽</td><td>20 000 ₽</td><td>18 750 ₽</td><td>17 500 ₽</td><td>12 500 ₽</td></tr>
+              <tr><td>50 000 ₽</td><td>47 500 ₽</td><td>45 000 ₽</td><td>42 500 ₽</td><td>40 000 ₽</td><td>37 500 ₽</td><td>35 000 ₽</td><td>25 000 ₽</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="dvojnye-skidki">
+        <h2>Двойные скидки: почему −20 % и −10 % — это −28 %</h2>
+        <p>Каждая следующая скидка применяется к уже сниженной цене, поэтому проценты перемножаются, а не складываются: итоговая скидка = 1 − (1 − s₁) × (1 − s₂). Порядок скидок на результат не влияет.</p>
+        <div class="table-wrap">
+          <table class="quick">
+            <caption>Итоговая скидка при двух последовательных скидках (цена 10 000 ₽)</caption>
+            <thead><tr><th>Скидки</th><th>Кажется</th><th>На самом деле</th><th>Цена 10 000 ₽ станет</th></tr></thead>
+            <tbody>
+              <tr><td>−10 % и ещё −10 %</td><td>−20 %</td><td>19 %</td><td>8 100 ₽</td></tr>
+              <tr><td>−15 % и ещё −5 %</td><td>−20 %</td><td>19,25 %</td><td>8 075 ₽</td></tr>
+              <tr><td>−20 % и ещё −10 %</td><td>−30 %</td><td>28 %</td><td>7 200 ₽</td></tr>
+              <tr><td>−20 % и ещё −20 %</td><td>−40 %</td><td>36 %</td><td>6 400 ₽</td></tr>
+              <tr><td>−30 % и ещё −10 %</td><td>−40 %</td><td>37 %</td><td>6 300 ₽</td></tr>
+              <tr><td>−30 % и ещё −20 %</td><td>−50 %</td><td>44 %</td><td>5 600 ₽</td></tr>
+              <tr><td>−30 % и ещё −30 %</td><td>−60 %</td><td>51 %</td><td>4 900 ₽</td></tr>
+              <tr><td>−50 % и ещё −10 %</td><td>−60 %</td><td>55 %</td><td>4 500 ₽</td></tr>
+              <tr><td>−50 % и ещё −20 %</td><td>−70 %</td><td>60 %</td><td>4 000 ₽</td></tr>
+              <tr><td>−50 % и ещё −50 %</td><td>−100 %</td><td>75 %</td><td>2 500 ₽</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="formuly">
+        <h2>Формулы</h2>
+        <ul>
+          <li>Цена со скидкой = цена × (1 − скидка / 100); экономия = цена × скидка / 100.</li>
+          <li>Скидка, % = (цена до − цена после) / цена до × 100.</li>
+          <li>Исходная цена = цена со скидкой / (1 − скидка / 100). Пример: 3 600 ₽ при скидке 10 % — это 4 000 ₽, а не 3 960 ₽.</li>
+          <li>Прибыль = цена продажи − закупочная цена. Наценка, % = прибыль / закупка × 100; маржа, % = прибыль / цена продажи × 100.</li>
+          <li>Цена по наценке = закупка × (1 + наценка / 100); цена по марже = закупка / (1 − маржа / 100).</li>
+          <li>Маржа = наценка / (100 + наценка) × 100; наценка = маржа / (100 − маржа) × 100.</li>
+        </ul>
+        <p>Частая ошибка — путать наценку и маржу при назначении цены. Если нужна маржа 30 %, к закупке 800 ₽ надо прибавить не 30 %, а 42,86 %: цена составит 1 142,86 ₽. Наценка 30 % даст цену 1 040 ₽ и маржу всего 23,08 %.</p>
+      </section>
+
+      <section class="card" id="voprosy">
+        <h2>Частые вопросы</h2>
+        <dl class="faq">
+          <dt>Чем наценка отличается от маржи?</dt>
+          <dd>Обе считаются от одной и той же прибыли (цена продажи минус закупочная цена), но наценка делится на закупочную цену, а маржа — на цену продажи. Поэтому наценка всегда больше маржи: товар за 800 ₽, проданный за 1 000 ₽, даёт наценку 25 % и маржу 20 %.</dd>
+          <dt>Почему скидки −20 % и −10 % дают не −30 %, а −28 %?</dt>
+          <dd>Вторая скидка считается от уже сниженной цены. 1 000 ₽ − 20 % = 800 ₽, затем 800 ₽ − 10 % = 720 ₽. Итоговая скидка: 1 − 0,8 × 0,9 = 0,28, то есть 28 %.</dd>
+          <dt>Как перевести наценку в маржу и обратно?</dt>
+          <dd>Маржа = наценка / (100 + наценка) × 100 %, наценка = маржа / (100 − маржа) × 100 %. Наценка 100 % соответствует марже 50 %, наценка 50 % — марже 33,33 %.</dd>
+          <dt>Может ли маржа быть 100 % и больше?</dt>
+          <dd>Нет. Маржа — доля прибыли в цене продажи, поэтому при положительной закупочной цене она всегда меньше 100 %. Наценка ограничений сверху не имеет: 300 % наценки — это 75 % маржи.</dd>
+        </dl>
+      </section>
+
+      <!-- related:start -->
+      <section class="card related" id="drugie-kalkulyatory">
+        <h2>Другие калькуляторы и таблицы</h2>
+        <ul>
+          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>
+          <li><a href="razmery-obuvi.html">Размеры обуви</a></li>
+          <li><a href="kalkulyator-imt.html">Калькулятор ИМТ</a></li>
+          <li><a href="kalkulyator-procentov.html">Калькулятор процентов</a></li>
+          <li><a href="diagonal-televizora.html">Диагональ телевизора</a></li>
+          <li><a href="rimskie-cifry.html">Римские цифры</a></li>
+          <li><a href="kalkulyator-dney.html">Дни между датами</a></li>
+          <li><a href="skolko-gramm-v-stakane.html">Граммы в стакане и ложке</a></li>
+          <li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a></li>
+          <li><a href="kalkulyator-nds.html">Калькулятор НДС</a></li>
+          <li><a href="kalkulyator-vozrasta.html">Калькулятор возраста</a></li>
+          <li><a href="perevod-temperatury.html">Перевод температуры</a></li>
+          <li><a href="perevod-dliny.html">Перевод длины</a></li>
+          <li><a href="perevod-vesa.html">Перевод веса</a></li>
+          <li><a href="kalkulyator-ipoteki.html">Калькулятор ипотеки</a></li>
+          <li><a href="kalkulyator-kredita.html">Калькулятор кредита</a></li>
+          <li><a href="kalkulyator-ndfl.html">Калькулятор НДФЛ</a></li>
+          <li><a href="kalkulyator-otpusknyh.html">Калькулятор отпускных</a></li>
+          <li><a href="proizvodstvennyj-kalendar.html">Производственный календарь</a></li>
+          <li><a href="kalkulyator-ploshchadi-i-obema.html">Площадь и объём</a></li>
+          <li><a href="kalkulyator-oboev.html">Калькулятор обоев</a></li>
+          <li><a href="kalkulyator-kraski-i-plitki.html">Краска и плитка</a></li>
+          <li><a href="perevod-skorosti.html">Перевод скорости</a></li>
+          <li><a href="perevod-davleniya.html">Перевод давления</a></li>
+          <li><a href="perevod-moshchnosti-i-energii.html">Мощность и энергия</a></li>
+          <li><a href="perevod-dannyh-i-skorosti-interneta.html">Данные и интернет</a></li>
+          <li><a href="razmery-bumagi.html">Размеры бумаги</a></li>
+          <li><a href="kalkulyator-ppi-ekrana.html">PPI и размер экрана</a></li>
+          <li><a href="kalkulyator-idealnogo-vesa-i-kalorij.html">Идеальный вес и калории</a></li>
+        </ul>
+      </section>
+      <!-- related:end -->
+
+      <footer class="site-footer">
+        <p><a href="index.html">На главную: конвертер единиц</a></p>
+        <p>Расчёты выполняются в браузере. Суммы округляются до копеек, проценты — до сотых. Справочный инструмент: НДС и другие налоги в формулах не учитываются.</p>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+  (function () {
+    "use strict";
+    function $(id) { return document.getElementById(id); }
+    function parseNum(s) {
+      var clean = String(s == null ? "" : s).trim().replace(/\s+/g, "").replace(",", ".");
+      if (!clean || !/^\d+(\.\d+)?$/.test(clean)) return NaN;
+      return Number(clean);
+    }
+    function rnd(x, d) {
+      var k = Math.pow(10, d), s = x < 0 ? -1 : 1;
+      return s * Math.round(Math.abs(x) * k + 1e-7) / k;
+    }
+    function grp(str) {
+      var neg = str.charAt(0) === "-"; if (neg) str = str.slice(1);
+      var p = str.split(".");
+      var ip = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
+      return (neg ? "\u2212" : "") + ip + (p[1] ? "," + p[1] : "");
+    }
+    function fmtMoney(x) {
+      var v = rnd(x, 2), s = v.toFixed(2);
+      if (/\.00$/.test(s)) s = s.slice(0, -3);
+      if (s === "-0") s = "0";
+      return grp(s) + "\u00a0₽";
+    }
+    function fmtPct(x) {
+      var s = rnd(x, 2).toFixed(2).replace(/\.?0+$/, "");
+      if (s === "-0") s = "0";
+      return grp(s) + "\u00a0%";
+    }
+    function err(msg) { return { ok: false, err: msg }; }
+    function bad(v) { return !isFinite(v); }
+
+    function calcDiscount(price, p) {
+      if (bad(price) || bad(p)) return err("Введите неотрицательные числа.");
+      if (p > 100) return err("Скидка не может быть больше 100 %.");
+      return { ok: true, final: price * (1 - p / 100), save: price * p / 100 };
+    }
+    function calcReverse(oldP, newP) {
+      if (bad(oldP) || bad(newP)) return err("Введите неотрицательные числа.");
+      if (oldP <= 0) return err("Цена до скидки должна быть больше нуля.");
+      var diff = oldP - newP;
+      return { ok: true, diff: diff, pct: diff / oldP * 100 };
+    }
+    function calcOriginal(finalP, p) {
+      if (bad(finalP) || bad(p)) return err("Введите неотрицательные числа.");
+      if (p >= 100) return err("Скидка должна быть меньше 100 %: при 100 % исходную цену восстановить нельзя.");
+      var orig = finalP / (1 - p / 100);
+      return { ok: true, orig: orig, save: orig - finalP };
+    }
+    function calcDouble(price, p1, p2) {
+      if (bad(price) || bad(p1) || bad(p2)) return err("Введите неотрицательные числа.");
+      if (p1 > 100 || p2 > 100) return err("Каждая скидка должна быть от 0 до 100 %.");
+      var k = (1 - p1 / 100) * (1 - p2 / 100);
+      return { ok: true, final: price * k, save: price * (1 - k), total: (1 - k) * 100 };
+    }
+    function calcMarkupMargin(cost, sale) {
+      if (bad(cost) || bad(sale)) return err("Введите неотрицательные числа.");
+      if (cost <= 0) return err("Закупочная цена должна быть больше нуля.");
+      if (sale <= 0) return err("Цена продажи должна быть больше нуля.");
+      var profit = sale - cost;
+      return { ok: true, profit: profit, markup: profit / cost * 100, margin: profit / sale * 100 };
+    }
+    function priceFromMarkup(cost, m) {
+      if (bad(cost) || bad(m)) return err("Введите неотрицательные числа.");
+      if (cost <= 0) return err("Закупочная цена должна быть больше нуля.");
+      var sale = cost * (1 + m / 100);
+      return { ok: true, sale: sale, profit: sale - cost, markup: m, margin: (sale - cost) / sale * 100 };
+    }
+    function priceFromMargin(cost, g) {
+      if (bad(cost) || bad(g)) return err("Введите неотрицательные числа.");
+      if (cost <= 0) return err("Закупочная цена должна быть больше нуля.");
+      if (g >= 100) return err("Маржа должна быть меньше 100 %.");
+      var sale = cost / (1 - g / 100);
+      return { ok: true, sale: sale, profit: sale - cost, markup: (sale - cost) / cost * 100, margin: g };
+    }
+    function markupToMargin(m) {
+      if (bad(m)) return err("Введите неотрицательное число.");
+      return { ok: true, v: m / (100 + m) * 100 };
+    }
+    function marginToMarkup(g) {
+      if (bad(g)) return err("Введите неотрицательное число.");
+      if (g >= 100) return err("Маржа должна быть меньше 100 %.");
+      return { ok: true, v: g / (100 - g) * 100 };
+    }
+
+    function out(sel, r, html) {
+      var el = document.querySelector(sel);
+      if (!r.ok) { el.textContent = r.err; el.classList.add("error"); return; }
+      el.classList.remove("error");
+      el.innerHTML = html;
+    }
+    function v(id) { return parseNum($(id).value); }
+
+    function runD() {
+      var r = calcDiscount(v("d-price"), v("d-pct"));
+      out("[data-d-main]", r, r.ok ? "Цена со скидкой: <strong>" + fmtMoney(r.final) + "</strong>, экономия " + fmtMoney(r.save) + "." : "");
+    }
+    function runR() {
+      var r = calcReverse(v("r-old"), v("r-new"));
+      var html = "";
+      if (r.ok) html = r.diff >= 0
+        ? "Скидка: <strong>" + fmtPct(r.pct) + "</strong> (" + fmtMoney(r.diff) + ")."
+        : "Цена выросла на <strong>" + fmtPct(-r.pct) + "</strong> (" + fmtMoney(-r.diff) + "), это не скидка.";
+      out("[data-r-main]", r, html);
+    }
+    function runO() {
+      var r = calcOriginal(v("o-final"), v("o-pct"));
+      out("[data-o-main]", r, r.ok ? "Цена до скидки: <strong>" + fmtMoney(r.orig) + "</strong>, скидка составила " + fmtMoney(r.save) + "." : "");
+    }
+    function runS() {
+      var r = calcDouble(v("s-price"), v("s-p1"), v("s-p2"));
+      out("[data-s-main]", r, r.ok ? "Итоговая цена: <strong>" + fmtMoney(r.final) + "</strong>, общая скидка <strong>" + fmtPct(r.total) + "</strong> (" + fmtMoney(r.save) + ")." : "");
+    }
+    function runM() {
+      var r = calcMarkupMargin(v("m-cost"), v("m-sale"));
+      out("[data-m-main]", r, r.ok ? "Прибыль: <strong>" + fmtMoney(r.profit) + "</strong>, наценка <strong>" + fmtPct(r.markup) + "</strong>, маржа <strong>" + fmtPct(r.margin) + "</strong>." + (r.profit < 0 ? " Продажа в убыток." : "") : "");
+    }
+    function runT() {
+      var mode = $("t-mode").value;
+      var r = mode === "margin" ? priceFromMargin(v("t-cost"), v("t-pct")) : priceFromMarkup(v("t-cost"), v("t-pct"));
+      out("[data-t-main]", r, r.ok ? "Цена продажи: <strong>" + fmtMoney(r.sale) + "</strong>, прибыль " + fmtMoney(r.profit) + ", наценка " + fmtPct(r.markup) + ", маржа " + fmtPct(r.margin) + "." : "");
+    }
+    function runC() {
+      var mode = $("c-mode").value;
+      var r = mode === "g2m" ? marginToMarkup(v("c-val")) : markupToMargin(v("c-val"));
+      out("[data-c-main]", r, r.ok ? (mode === "g2m" ? "Наценка: <strong>" : "Маржа: <strong>") + fmtPct(r.v) + "</strong>." : "");
+    }
+    [["d-price", runD], ["d-pct", runD], ["r-old", runR], ["r-new", runR], ["o-final", runO], ["o-pct", runO],
+     ["s-price", runS], ["s-p1", runS], ["s-p2", runS], ["m-cost", runM], ["m-sale", runM],
+     ["t-cost", runT], ["t-mode", runT], ["t-pct", runT], ["c-mode", runC], ["c-val", runC]].forEach(function (p) {
+      $(p[0]).addEventListener("input", p[1]);
+      $(p[0]).addEventListener("change", p[1]);
+    });
+    runD(); runR(); runO(); runS(); runM(); runT(); runC();
+
+    window.__discountMarginSelfTest = function () {
+      var d = calcDiscount(5000, 15), r = calcReverse(2000, 1500), o = calcOriginal(3600, 10), s = calcDouble(1000, 20, 10);
+      var m = calcMarkupMargin(800, 1000), pm = priceFromMarkup(800, 50), pg = priceFromMargin(800, 20), pg30 = priceFromMargin(800, 30);
+      var res = {
+        discount_5000_15: fmtMoney(d.final) + " / " + fmtMoney(d.save),
+        reverse_2000_1500: fmtPct(r.pct) + " / " + fmtMoney(r.diff),
+        original_3600_10: fmtMoney(o.orig),
+        double_20_10: fmtMoney(s.final) + " / " + fmtPct(s.total),
+        markup_800_1000: fmtMoney(m.profit) + " / " + fmtPct(m.markup) + " / " + fmtPct(m.margin),
+        price_markup50: fmtMoney(pm.sale),
+        price_margin20: fmtMoney(pg.sale),
+        price_margin30: fmtMoney(pg30.sale) + " / " + fmtPct(pg30.markup),
+        m25_to_margin: fmtPct(markupToMargin(25).v),
+        m50_to_markup: fmtPct(marginToMarkup(50).v),
+        m300_to_margin: fmtPct(markupToMargin(300).v),
+        reject_margin100: !priceFromMargin(800, 100).ok && !marginToMarkup(100).ok,
+        reject_discount100: !calcOriginal(100, 100).ok,
+        reject_negative: isNaN(parseNum("-5")) && isNaN(parseNum("abc")) && isNaN(parseNum("")),
+        parse_comma: parseNum("12,5") === 12.5
+      };
+      var exp = { discount_5000_15: "4\u00a0250\u00a0₽ / 750\u00a0₽", reverse_2000_1500: "25\u00a0% / 500\u00a0₽", original_3600_10: "4\u00a0000\u00a0₽",
+        double_20_10: "720\u00a0₽ / 28\u00a0%", markup_800_1000: "200\u00a0₽ / 25\u00a0% / 20\u00a0%", price_markup50: "1\u00a0200\u00a0₽", price_margin20: "1\u00a0000\u00a0₽",
+        price_margin30: "1\u00a0142,86\u00a0₽ / 42,86\u00a0%", m25_to_margin: "20\u00a0%", m50_to_markup: "100\u00a0%", m300_to_margin: "75\u00a0%" };
+      var ok = res.reject_margin100 && res.reject_discount100 && res.reject_negative && res.parse_comma;
+      Object.keys(exp).forEach(function (k) { if (res[k] !== exp[k]) ok = false; });
+      res.ok = ok;
+      return res;
+    };
+  })();
+  </script>
+</body>
+</html>

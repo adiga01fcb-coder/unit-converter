@@ -34,8 +34,8 @@ SHORT = {  # короткие названия для хлебных кроше�
     'perevod-dannyh-i-skorosti-interneta.html': 'Данные и интернет',
     'razmery-bumagi.html': 'Размеры бумаги',
     'kalkulyator-ppi-ekrana.html': 'PPI и размер экрана',
-    'kalkulyator-idealnogo-vesa-i-kalorij.html': '<li><a href="kalkulyator-idealnogo-vesa-i-kalorij.html">Идеальный вес и норма калорий</a> — расчёт идеального веса по 5 формулам (Девина, Робинсона, Миллера, Лоренца, Брока) и ИМТ ВОЗ, базовый обмен BMR, суточная норма калорий TDEE и БЖУ, таблицы по росту и активности.</li>',
     'kalkulyator-idealnogo-vesa-i-kalorij.html': 'Идеальный вес и калории',
+    'kalkulyator-skidki-natsenki-i-marzhi.html': 'Скидка, наценка и маржа',
 }
 def short(f, topic): return SHORT.get(f, topic)
 
@@ -136,6 +136,9 @@ HANDBOOK = {
     'perevod-davleniya.html': '<li><a href="perevod-davleniya.html">Перевод давления</a> — мм рт. ст. в гПа и кПа, бары в атмосферы и psi, кгс/см² в МПа, таблицы для прогноза погоды, давления в шинах и систем отопления, атмосферное давление на высоте, точные коэффициенты.</li>',
     'perevod-moshchnosti-i-energii.html': '<li><a href="perevod-moshchnosti-i-energii.html">Перевод мощности и энергии</a> — киловатты в лошадиные силы и обратно (как в ПТС и для налога), кВт·ч в ккал, Гкал и джоули, ккал в кДж для этикеток, BTU кондиционера в кВт, расчёт расхода электроэнергии прибора, точные коэффициенты и таблицы.</li>',
     'perevod-dannyh-i-skorosti-interneta.html': '<li><a href="perevod-dannyh-i-skorosti-interneta.html">Перевод данных и скорости интернета</a> — биты и байты, десятичные (КБ, МБ, ГБ, ТБ) и двоичные (КиБ, МиБ, ГиБ, ТиБ) единицы, Мбит/с в МБ/с и МиБ/с, калькулятор времени скачивания файла, таблицы тарифов и реального объёма накопителей в Windows.</li>',
+    'kalkulyator-ppi-ekrana.html': '<li><a href="kalkulyator-ppi-ekrana.html">Калькулятор PPI и размера экрана</a> — плотность пикселей PPI/PPCM, шаг пикселя, физические размеры экрана, дистанция Retina, сравнение двух экранов и подбор диагонали под нужный PPI.</li>',
+    'kalkulyator-idealnogo-vesa-i-kalorij.html': '<li><a href="kalkulyator-idealnogo-vesa-i-kalorij.html">Идеальный вес и норма калорий</a> — расчёт идеального веса по 5 формулам (Девина, Робинсона, Миллера, Лоренца, Брока) и ИМТ ВОЗ, базовый обмен BMR, суточная норма калорий TDEE и БЖУ, таблицы по росту и активности.</li>',
+    'kalkulyator-skidki-natsenki-i-marzhi.html': '<li><a href="kalkulyator-skidki-natsenki-i-marzhi.html">Калькулятор скидки, наценки и маржи</a> — цена со скидкой и обратный расчёт, двойная скидка, наценка, маржа и прибыль, цена продажи по целевой наценке или марже, перевод наценки в маржу и таблицы соответствия.</li>',
 }
 def index_handbook():
     p = ROOT + 'index.html'

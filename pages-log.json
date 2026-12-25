@@ -425,9 +425,21 @@
       "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vremeni.html",
       "socialDraft": "social-drafts/2026-12-26.md",
       "ratesSource": "Точные определения единиц времени СИ и григорианского календаря: 1 мин = 60 с, 1 ч = 60 мин = 3 600 с, 1 сут = 24 ч = 86 400 с, 1 неделя = 7 сут = 604 800 с, 365 сут = 31 536 000 с, 366 сут = 31 622 400 с. Сверено 2026-12-26.",
-      "checks": {},
-      "published": {},
-      "searchConsole": {}
+      "checks": {
+        "jsdom": "ok, 0 console/page errors, 0 broken links across all 31 HTML files, h1=1, breadcrumbs=true, related=30, canonical/og:image/twitter/JSON-LD (WebApplication+FAQPage+BreadcrumbList) present",
+        "selfTest": "window.__timeCalcSelfTest() ok=true (сложение с переносом 2:45:30+1:35:45=4 ч 21 мин 15 с / 15675 с, вычитание с минусом −1 ч 15 мин, смена 09:30–18:15 минус 45 мин = 8 ч, ночная 22:30–06:15 = 7 ч 45 мин, переход через полночь 22:30+3:45=02:15 (+1 д) и 01:10−2:30=22:40 (−1 д), 1 ч 45 мин = 1,75 ч, 2,35 ч = 2 ч 21 мин, 1,30 ч = 1 ч 18 мин, отсев неверного времени/перерыва/отрицательных чисел)",
+        "unitTests": "node tests/test-conversions.js — Passed: 87, failed: 0",
+        "gsvTag": "ok, тег google-site-verification в index.html на месте и не изменён"
+      },
+      "published": {
+        "commit": "a9d0708",
+        "status": "ok, kalkulyator-vremeni.html 200, sitemap.xml 200 (31 URL, содержит новую страницу), главная 200 (ссылка на новую страницу на месте, тег google-site-verification на месте и не изменён)"
+      },
+      "searchConsole": {
+        "status": "requested",
+        "date": "2026-12-26 MSK",
+        "note": "Проверка URL: страница не в индексе (URL неизвестен Google). Запрос индексирования отправлен один раз: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся, настройки не менялись."
+      }
     }
   ],
   "searchConsole": {
@@ -572,6 +584,16 @@
         "status": "requested",
         "date": "2026-12-22 MSK",
         "note": "Проверка URL: страница не в индексе (URL неизвестен Google). Запрос индексирования отправлен один раз: «Отправлен запрос на индексирование. URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся, настройки не менялись."
+      }
+    },
+    {
+      "date": "2026-12-26 MSK",
+      "status": "published",
+      "summary": "Пункт 26 бэклога: «Калькулятор времени: сложение и вычитание часов и минут» (kalkulyator-vremeni.html). Коммит a9d0708 «Новая страница: Калькулятор времени». Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261226-025322.tar.gz, откат не понадобился. Проверки — см. pages[].checks (87/87 тестов конвертера, 0 проблем в jsdom по 31 HTML-странице). HTTP: страница, sitemap.xml (31 URL) и главная — 200. Черновик анонса: social-drafts/2026-12-26.md (X 238 симв. с t.co, Telegram 757 симв.), ничего не публиковалось.",
+      "searchConsole": {
+        "status": "requested",
+        "date": "2026-12-26 MSK",
+        "note": "Проверка URL: страница не в индексе (URL неизвестен Google). Запрос индексирования отправлен один раз: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся, настройки не менялись."
       }
     }
   ]

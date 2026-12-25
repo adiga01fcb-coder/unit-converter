@@ -416,6 +416,18 @@
         "commit": "4dec778",
         "status": "ok, kalkulyator-skidki-natsenki-i-marzhi.html 200, sitemap.xml 200 (30 URL, содержит новую страницу), главная 200 (ссылка на новую страницу в навигации и «Справочнике», тег google-site-verification на месте и не изменён)"
       }
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Калькулятор времени: сложение и вычитание часов и минут",
+      "file": "kalkulyator-vremeni.html",
+      "backlogItem": 26,
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vremeni.html",
+      "socialDraft": "social-drafts/2026-12-26.md",
+      "ratesSource": "Точные определения единиц времени СИ и григорианского календаря: 1 мин = 60 с, 1 ч = 60 мин = 3 600 с, 1 сут = 24 ч = 86 400 с, 1 неделя = 7 сут = 604 800 с, 365 сут = 31 536 000 с, 366 сут = 31 622 400 с. Сверено 2026-12-26.",
+      "checks": {},
+      "published": {},
+      "searchConsole": {}
     }
   ],
   "searchConsole": {

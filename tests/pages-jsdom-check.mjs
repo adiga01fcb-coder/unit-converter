@@ -44,6 +44,7 @@ for (const f of files) {
   if (f === "kalkulyator-ppi-ekrana.html") o.self = w.__ppiSelfTest(), o.main = d.querySelector("[data-ppi-main]").textContent, o.cmp = d.querySelector("[data-cmp-main]").textContent, o.rev = d.querySelector("[data-rev-main]").textContent;
   if (f === "kalkulyator-idealnogo-vesa-i-kalorij.html") o.self = w.__idealWeightSelfTest(), o.iw = d.querySelector("[data-iw-main]").textContent, o.cal = d.querySelector("[data-cal-main]").textContent;
   if (f === "kalkulyator-skidki-natsenki-i-marzhi.html") o.self = w.__discountMarginSelfTest(), o.d = d.querySelector("[data-d-main]").textContent, o.s = d.querySelector("[data-s-main]").textContent, o.m = d.querySelector("[data-m-main]").textContent, o.t = d.querySelector("[data-t-main]").textContent;
+  if (f === "kalkulyator-vremeni.html") o.self = w.__timeCalcSelfTest(), o.add = d.querySelector("[data-add-main]").textContent, o.diff = d.querySelector("[data-diff-main]").textContent, o.mom = d.querySelector("[data-mom-main]").textContent, o.dec = d.querySelector("[data-dec-main]").textContent, o.hms = d.querySelector("[data-hms-main]").textContent;
   if (f === "index.html") o.gsv = d.querySelector('meta[name="google-site-verification"]')?.content;
   if (errs.length || broken.length || o.h1 !== 1) bad++;
   out[f] = o; dom.window.close();

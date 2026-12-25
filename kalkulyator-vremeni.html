@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8XR64HK3S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8XR64HK3S');
+  </script>
+  <title>Калькулятор времени онлайн: сложение и вычитание часов, минут и секунд</title>
+  <meta name="description" content="Сложите и вычтите часы, минуты и секунды, посчитайте разницу между двумя моментами времени с учётом перерыва и перехода через полночь, переведите время в десятичные часы. Таблицы и формулы.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vremeni.html">
+  <meta property="og:title" content="Калькулятор времени: сложение и вычитание часов и минут">
+  <meta property="og:description" content="Сложение и вычитание часов, минут и секунд, расчёт рабочей смены с перерывом и переходом через полночь, прибавление времени к моменту и перевод минут в десятичные часы.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vremeni.html">
+  <meta property="og:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <meta property="og:site_name" content="Конвертер единиц">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Калькулятор времени: сложение и вычитание часов и минут">
+  <meta name="twitter:description" content="Сложение и вычитание часов, минут и секунд, расчёт рабочей смены с перерывом и переходом через полночь, прибавление времени к моменту и перевод минут в десятичные часы.">
+  <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Калькулятор времени",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "ru",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
+        "description": "Онлайн-калькулятор времени: сложение и вычитание дней, часов, минут и секунд, расчёт разницы между двумя моментами времени с перерывом и переходом через полночь, определение времени через заданный интервал и перевод времени в десятичные часы.",
+        "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vremeni.html"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Как перевести минуты в десятичные часы?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Разделите число минут на 60. Например, 15 минут = 0,25 часа, 30 минут = 0,5 часа, 45 минут = 0,75 часа. Время 1 ч 45 мин в десятичном виде записывается как 1,75 ч."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Почему 1,3 часа — это 1 час 18 минут, а не 1 час 30 минут?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "В десятичной записи дробная часть обозначает доли часа, а не минуты. Умножьте 0,3 на 60 минут: 0,3 × 60 = 18 минут. А 1 час 30 минут — это половина часа, то есть 1,5 ч."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как посчитать рабочую смену, если она переходит через полночь?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Если время окончания меньше времени начала, прибавьте 24 часа к времени окончания и вычтите время начала. Например, смена с 22:30 до 06:15 длится (06:15 + 24:00) − 22:30 = 7 ч 45 мин."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Сколько секунд в часе, сутках и году?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "В 1 минуте 60 секунд, в 1 часе 3 600 секунд (60 × 60), в сутках 86 400 секунд (24 × 3 600), в обычном году (365 суток) 31 536 000 секунд, в високосном (366 суток) — 31 622 400 секунд."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Калькулятор времени",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-vremeni.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#osnovnoe">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" width="32" height="32" alt="">
+        Конвертер единиц
+      </a>
+      <nav class="toc" aria-label="Содержание">
+        <a href="index.html">На главную</a>
+        <a href="index.html#spravochnik">Все калькуляторы</a>
+        <a href="#slozhenie">Сложить / вычесть</a>
+        <a href="#raznica">Интервал и смена</a>
+        <a href="#moment">Прибавить к часу</a>
+        <a href="#perevod">Десятичные часы</a>
+        <a href="#tablicy">Таблицы</a>
+        <a href="#formuly">Формулы</a>
+        <a href="#voprosy">Вопросы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="osnovnoe">
+    <div class="wrap">
+      <!-- bc:start -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Калькулятор времени</li>
+        </ol>
+      </nav>
+      <!-- bc:end -->
+      <header class="hero" id="verh">
+        <h1>Калькулятор времени: сложение и вычитание часов и минут</h1>
+        <p>Складывайте и вычитайте интервалы времени, считайте продолжительность рабочей смены с вычетом перерыва и переходом через полночь, узнавайте точное время через заданный интервал и переводите минуты в десятичные часы.</p>
+      </header>
+
+      <!--
+        Подключение Google AdSense (неактивно, пока нет настоящего идентификатора):
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+      -->
+      <div class="ad-slot ad-slot--banner" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" aria-label="Рекламный блок">
+        <span class="ad-slot__label">Реклама</span>
+        <span class="ad-slot__note">Место для рекламного блока (заглушка, код не загружается)</span>
+      </div>
+
+      <section class="card" id="slozhenie">
+        <h2>Сложение и вычитание времени</h2>
+        <p class="lead">Введите два интервала в днях, часах, минутах и секундах. Значения больше 60 минут или 60 секунд автоматически переводятся в старшие единицы.</p>
+        <h3>Первый интервал</h3>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="a-d">Дни</label>
+            <input id="a-d" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+          <div class="field">
+            <label for="a-h">Часы</label>
+            <input id="a-h" type="text" inputmode="numeric" autocomplete="off" value="2">
+          </div>
+          <div class="field">
+            <label for="a-m">Минуты</label>
+            <input id="a-m" type="text" inputmode="numeric" autocomplete="off" value="45">
+          </div>
+          <div class="field">
+            <label for="a-s">Секунды</label>
+            <input id="a-s" type="text" inputmode="numeric" autocomplete="off" value="30">
+          </div>
+          <div class="field">
+            <label for="a-op">Действие</label>
+            <select id="a-op">
+              <option value="add" selected>+ Сложить</option>
+              <option value="sub">− Вычесть</option>
+            </select>
+          </div>
+        </div>
+        <h3>Второй интервал</h3>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="b-d">Дни</label>
+            <input id="b-d" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+          <div class="field">
+            <label for="b-h">Часы</label>
+            <input id="b-h" type="text" inputmode="numeric" autocomplete="off" value="1">
+          </div>
+          <div class="field">
+            <label for="b-m">Минуты</label>
+            <input id="b-m" type="text" inputmode="numeric" autocomplete="off" value="35">
+          </div>
+          <div class="field">
+            <label for="b-s">Секунды</label>
+            <input id="b-s" type="text" inputmode="numeric" autocomplete="off" value="45">
+          </div>
+        </div>
+        <p class="result-line" data-add-main aria-live="polite"></p>
+        <p class="note">Пустое поле считается за 0. Если при вычитании второй интервал больше первого, результат показывается со знаком минус.</p>
+      </section>
+
+      <section class="card" id="raznica">
+        <h2>Разница между двумя моментами времени (рабочая смена)</h2>
+        <p class="lead">Посчитайте длительность смены, поездки или задачи. Если время окончания меньше начала (например, с 22:30 до 06:15), расчёт автоматически учитывает переход через полночь.</p>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="d-start">Начало (ЧЧ:ММ или ЧЧ:ММ:СС)</label>
+            <input id="d-start" type="text" autocomplete="off" value="09:30">
+          </div>
+          <div class="field">
+            <label for="d-end">Окончание (ЧЧ:ММ или ЧЧ:ММ:СС)</label>
+            <input id="d-end" type="text" autocomplete="off" value="18:15">
+          </div>
+          <div class="field">
+            <label for="d-break">Перерыв, минут</label>
+            <input id="d-break" type="text" inputmode="numeric" autocomplete="off" value="45">
+          </div>
+        </div>
+        <p class="result-line" data-diff-main aria-live="polite"></p>
+        <p class="note">Удобно для табеля учёта рабочего времени: сразу видно чистое время в часах и минутах и в десятичных часах. Для расчёта количества дней между датами откройте <a href="kalkulyator-dney.html">калькулятор дней</a>, а для рабочих дней в месяце — <a href="proizvodstvennyj-kalendar.html">производственный календарь</a>.</p>
+      </section>
+
+      <section class="card" id="moment">
+        <h2>Прибавить или вычесть время от момента (во сколько будет?)</h2>
+        <p class="lead">Узнайте, сколько времени покажут часы, если к заданному моменту прибавить или отнять часы и минуты.</p>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="m-base">Исходное время (ЧЧ:ММ)</label>
+            <input id="m-base" type="text" autocomplete="off" value="14:20">
+          </div>
+          <div class="field">
+            <label for="m-op">Действие</label>
+            <select id="m-op">
+              <option value="add" selected>+ Прибавить</option>
+              <option value="sub">− Вычесть</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="m-h">Часы</label>
+            <input id="m-h" type="text" inputmode="numeric" autocomplete="off" value="3">
+          </div>
+          <div class="field">
+            <label for="m-m">Минуты</label>
+            <input id="m-m" type="text" inputmode="numeric" autocomplete="off" value="50">
+          </div>
+        </div>
+        <p class="result-line" data-mom-main aria-live="polite"></p>
+        <p class="note">При переходе через 00:00 калькулятор покажет сдвиг по суткам (+1 день, −1 день и т. д.). Если нужно перевести время между городами РФ, используйте <a href="chasovye-poyasa-rossii.html">часовые пояса России</a>.</p>
+      </section>
+
+      <section class="card" id="perevod">
+        <h2>Перевод времени в десятичные часы и обратно</h2>
+        <h3>Часы, минуты и секунды → десятичные часы</h3>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="p-h">Часы</label>
+            <input id="p-h" type="text" inputmode="numeric" autocomplete="off" value="1">
+          </div>
+          <div class="field">
+            <label for="p-m">Минуты</label>
+            <input id="p-m" type="text" inputmode="numeric" autocomplete="off" value="45">
+          </div>
+          <div class="field">
+            <label for="p-s">Секунды</label>
+            <input id="p-s" type="text" inputmode="numeric" autocomplete="off" value="0">
+          </div>
+        </div>
+        <p class="result-line" data-dec-main aria-live="polite"></p>
+
+        <h3>Десятичные часы → часы, минуты и секунды</h3>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="p-dec">Десятичные часы</label>
+            <input id="p-dec" type="text" inputmode="decimal" autocomplete="off" value="2,35">
+          </div>
+        </div>
+        <p class="result-line" data-hms-main aria-live="polite"></p>
+        <p class="note">Десятичные часы нужны при умножении отработанного времени на почасовую ставку: например, 1 ч 45 мин — это 1,75 ч, а 2,35 ч — это 2 ч 21 мин.</p>
+      </section>
+
+      <section class="card" id="tablicy">
+        <h2>Таблицы перевода времени</h2>
+        <h3>Минуты в десятичные доли часа</h3>
+        <div class="table-wrap">
+          <table class="quick">
+            <thead>
+              <tr>
+                <th>Минуты</th>
+                <th>Доля часа (дробь)</th>
+                <th>Десятичные часы</th>
+                <th>Секунды</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1 мин</td><td>1/60</td><td>0,0167 ч</td><td>60 с</td></tr>
+              <tr><td>5 мин</td><td>1/12</td><td>0,0833 ч</td><td>300 с</td></tr>
+              <tr><td>6 мин</td><td>1/10</td><td>0,10 ч</td><td>360 с</td></tr>
+              <tr><td>10 мин</td><td>1/6</td><td>0,1667 ч</td><td>600 с</td></tr>
+              <tr><td>12 мин</td><td>1/5</td><td>0,20 ч</td><td>720 с</td></tr>
+              <tr><td>15 мин</td><td>1/4</td><td>0,25 ч</td><td>900 с</td></tr>
+              <tr><td>18 мин</td><td>3/10</td><td>0,30 ч</td><td>1 080 с</td></tr>
+              <tr><td>20 мин</td><td>1/3</td><td>0,3333 ч</td><td>1 200 с</td></tr>
+              <tr><td>24 мин</td><td>2/5</td><td>0,40 ч</td><td>1 440 с</td></tr>
+              <tr><td>30 мин</td><td>1/2</td><td>0,50 ч</td><td>1 800 с</td></tr>
+              <tr><td>36 мин</td><td>3/5</td><td>0,60 ч</td><td>2 160 с</td></tr>
+              <tr><td>40 мин</td><td>2/3</td><td>0,6667 ч</td><td>2 400 с</td></tr>
+              <tr><td>45 мин</td><td>3/4</td><td>0,75 ч</td><td>2 700 с</td></tr>
+              <tr><td>48 мин</td><td>4/5</td><td>0,80 ч</td><td>2 880 с</td></tr>
+              <tr><td>50 мин</td><td>5/6</td><td>0,8333 ч</td><td>3 000 с</td></tr>
+              <tr><td>54 мин</td><td>9/10</td><td>0,90 ч</td><td>3 240 с</td></tr>
+              <tr><td>60 мин</td><td>1</td><td>1,00 ч</td><td>3 600 с</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Соотношение единиц времени</h3>
+        <div class="table-wrap">
+          <table class="quick">
+            <thead>
+              <tr>
+                <th>Единица</th>
+                <th>Часы</th>
+                <th>Минуты</th>
+                <th>Секунды</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1 минута</td><td>0,0167 ч</td><td>1 мин</td><td>60 с</td></tr>
+              <tr><td>1 час</td><td>1 ч</td><td>60 мин</td><td>3 600 с</td></tr>
+              <tr><td>1 сутки (24 ч)</td><td>24 ч</td><td>1 440 мин</td><td>86 400 с</td></tr>
+              <tr><td>1 неделя (7 сут)</td><td>168 ч</td><td>10 080 мин</td><td>604 800 с</td></tr>
+              <tr><td>1 обычный год (365 сут)</td><td>8 760 ч</td><td>525 600 мин</td><td>31 536 000 с</td></tr>
+              <tr><td>1 високосный год (366 сут)</td><td>8 784 ч</td><td>527 040 мин</td><td>31 622 400 с</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card howto" id="formuly">
+        <h2>Формулы и правила расчёта времени</h2>
+        <ul>
+          <li>Перевод в секунды: <strong>T = дни × 86 400 + часы × 3 600 + минуты × 60 + секунды</strong>. Все сложения и вычитания выполняются в секундах, затем итог переводится обратно в дни, часы, минуты и секунды.</li>
+          <li>Перевод минут в десятичные часы: <strong>десятичные часы = часы + минуты / 60 + секунды / 3 600</strong>. Пример: 1 ч 45 мин = 1 + 45 / 60 = 1,75 ч.</li>
+          <li>Обратный перевод: целая часть — это часы, дробная часть умножается на 60 для получения минут. Пример: 2,35 ч → 2 ч и 0,35 × 60 = 21 мин (а не 35 мин).</li>
+          <li>Ночная смена: если время окончания меньше начала, к окончанию прибавляется 24 часа (86 400 с). Пример: с 22:30 до 06:15 → (06:15 + 24:00) − 22:30 = 7 ч 45 мин.</li>
+        </ul>
+        <p>Самая частая ошибка при подсчёте оплаты по часам — писать 1 ч 30 мин как 1,30 ч. На самом деле 1,30 ч — это 1 ч 18 мин, а полтора часа — 1,50 ч. При ставке 1 000 ₽/ч такая путаница даёт ошибку на 200 ₽ с каждых полутора часов.</p>
+      </section>
+
+      <section class="card" id="voprosy">
+        <h2>Частые вопросы</h2>
+        <dl class="faq">
+          <dt>Как перевести минуты в десятичные часы?</dt>
+          <dd>Разделите число минут на 60. Например, 15 минут = 0,25 часа, 30 минут = 0,5 часа, 45 минут = 0,75 часа. Время 1 ч 45 мин в десятичном виде записывается как 1,75 ч.</dd>
+          <dt>Почему 1,3 часа — это 1 час 18 минут, а не 1 час 30 минут?</dt>
+          <dd>В десятичной записи дробная часть обозначает десятые и сотые доли часа, а не минуты. Умножьте 0,3 на 60 минут: 0,3 × 60 = 18 минут. А 1 час 30 минут — это половина часа, то есть 1,5 ч.</dd>
+          <dt>Как посчитать рабочую смену, если она переходит через полночь?</dt>
+          <dd>Если время окончания меньше времени начала, прибавьте 24 часа к времени окончания и вычтите время начала. Например, смена с 22:30 до 06:15 длится (06:15 + 24:00) − 22:30 = 7 ч 45 мин.</dd>
+          <dt>Сколько секунд в часе, сутках и году?</dt>
+          <dd>В 1 минуте 60 секунд, в 1 часе 3 600 секунд (60 × 60), в сутках 86 400 секунд (24 × 3 600), в обычном году (365 суток) 31 536 000 секунд, в високосном (366 суток) — 31 622 400 секунд.</dd>
+        </dl>
+      </section>
+
+      <!-- related:start -->
+      <section class="card related" id="drugie-kalkulyatory">
+        <h2>Другие калькуляторы и таблицы</h2>
+        <ul>
+          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>
+          <li><a href="razmery-obuvi.html">Размеры обуви</a></li>
+          <li><a href="kalkulyator-imt.html">Калькулятор ИМТ</a></li>
+          <li><a href="kalkulyator-procentov.html">Калькулятор процентов</a></li>
+          <li><a href="diagonal-televizora.html">Диагональ телевизора</a></li>
+          <li><a href="rimskie-cifry.html">Римские цифры</a></li>
+          <li><a href="kalkulyator-dney.html">Дни между датами</a></li>
+          <li><a href="skolko-gramm-v-stakane.html">Граммы в стакане и ложке</a></li>
+          <li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a></li>
+          <li><a href="kalkulyator-nds.html">Калькулятор НДС</a></li>
+          <li><a href="kalkulyator-vozrasta.html">Калькулятор возраста</a></li>
+          <li><a href="perevod-temperatury.html">Перевод температуры</a></li>
+          <li><a href="perevod-dliny.html">Перевод длины</a></li>
+          <li><a href="perevod-vesa.html">Перевод веса</a></li>
+          <li><a href="kalkulyator-ipoteki.html">Калькулятор ипотеки</a></li>
+          <li><a href="kalkulyator-kredita.html">Калькулятор кредита</a></li>
+          <li><a href="kalkulyator-ndfl.html">Калькулятор НДФЛ</a></li>
+          <li><a href="kalkulyator-otpusknyh.html">Калькулятор отпускных</a></li>
+          <li><a href="proizvodstvennyj-kalendar.html">Производственный календарь</a></li>
+          <li><a href="kalkulyator-ploshchadi-i-obema.html">Площадь и объём</a></li>
+          <li><a href="kalkulyator-oboev.html">Калькулятор обоев</a></li>
+          <li><a href="kalkulyator-kraski-i-plitki.html">Краска и плитка</a></li>
+          <li><a href="perevod-skorosti.html">Перевод скорости</a></li>
+          <li><a href="perevod-davleniya.html">Перевод давления</a></li>
+          <li><a href="perevod-moshchnosti-i-energii.html">Мощность и энергия</a></li>
+          <li><a href="perevod-dannyh-i-skorosti-interneta.html">Данные и интернет</a></li>
+          <li><a href="razmery-bumagi.html">Размеры бумаги</a></li>
+          <li><a href="kalkulyator-ppi-ekrana.html">PPI и размер экрана</a></li>
+          <li><a href="kalkulyator-idealnogo-vesa-i-kalorij.html">Идеальный вес и калории</a></li>
+          <li><a href="kalkulyator-skidki-natsenki-i-marzhi.html">Скидка, наценка и маржа</a></li>
+        </ul>
+      </section>
+      <!-- related:end -->
+
+      <footer class="site-footer">
+        <p><a href="index.html">На главную: конвертер единиц</a></p>
+        <p>Все расчёты выполняются в браузере по точным соотношениям (1 мин = 60 с, 1 ч = 3 600 с, 1 сут = 86 400 с).</p>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+  (function () {
+    "use strict";
+    function $(id) { return document.getElementById(id); }
+    function pad2(n) { return (n < 10 ? "0" : "") + n; }
+    function parseIntNonNeg(s) {
+      var clean = String(s == null ? "" : s).trim().replace(/\s+/g, "");
+      if (clean === "") return 0;
+      if (!/^\d+$/.test(clean)) return NaN;
+      return Number(clean);
+    }
+    function parseDecNonNeg(s) {
+      var clean = String(s == null ? "" : s).trim().replace(/\s+/g, "").replace(",", ".");
+      if (!clean || !/^\d+(\.\d+)?$/.test(clean)) return NaN;
+      return Number(clean);
+    }
+    function parseClock(s) {
+      var clean = String(s == null ? "" : s).trim();
+      var m = /^(\d{1,2}):(\d{2})(?::(\d{2}))?$/.exec(clean);
+      if (!m) return NaN;
+      var h = Number(m[1]), mi = Number(m[2]), se = m[3] ? Number(m[3]) : 0;
+      if (h > 23 || mi > 59 || se > 59) return NaN;
+      return h * 3600 + mi * 60 + se;
+    }
+    function grp(str) {
+      var neg = str.charAt(0) === "-"; if (neg) str = str.slice(1);
+      var p = str.split(".");
+      var ip = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
+      return (neg ? "\u2212" : "") + ip + (p[1] ? "," + p[1] : "");
+    }
+    function fmtNum(x, d) {
+      var k = Math.pow(10, d), sgn = x < 0 ? -1 : 1;
+      var v = sgn * Math.round(Math.abs(x) * k + 1e-9) / k;
+      var s = v.toFixed(d).replace(/\.?0+$/, "");
+      if (s === "-0") s = "0";
+      return grp(s);
+    }
+    function splitSec(totalSec) {
+      var neg = totalSec < 0;
+      var a = Math.abs(Math.round(totalSec));
+      var d = Math.floor(a / 86400); a %= 86400;
+      var h = Math.floor(a / 3600); a %= 3600;
+      var m = Math.floor(a / 60);
+      var s = a % 60;
+      return { neg: neg, d: d, h: h, m: m, s: s, total: Math.round(totalSec) };
+    }
+    function fmtDuration(parts) {
+      var out = [];
+      if (parts.d > 0) out.push(grp(String(parts.d)) + "\u00a0д");
+      if (parts.h > 0 || parts.d > 0) out.push(parts.h + "\u00a0ч");
+      if (parts.m > 0 || parts.h > 0 || parts.d > 0) out.push(parts.m + "\u00a0мин");
+      if (parts.s > 0 || out.length === 0) out.push(parts.s + "\u00a0с");
+      return (parts.neg ? "\u2212" : "") + out.join(" ");
+    }
+    function fmtClock(secInDay, showSec) {
+      var h = Math.floor(secInDay / 3600);
+      var m = Math.floor((secInDay % 3600) / 60);
+      var s = secInDay % 60;
+      return pad2(h) + ":" + pad2(m) + (showSec || s > 0 ? ":" + pad2(s) : "");
+    }
+    function err(msg) { return { ok: false, err: msg }; }
+
+    function calcAddSub(ad, ah, am, as, op, bd, bh, bm, bs) {
+      if ([ad, ah, am, as, bd, bh, bm, bs].some(function (v) { return !isFinite(v); })) {
+        return err("Введите целые неотрицательные числа (пустое поле считается за 0).");
+      }
+      var s1 = ad * 86400 + ah * 3600 + am * 60 + as;
+      var s2 = bd * 86400 + bh * 3600 + bm * 60 + bs;
+      var res = op === "sub" ? s1 - s2 : s1 + s2;
+      return { ok: true, parts: splitSec(res), totalSec: res, hours: res / 3600, mins: res / 60 };
+    }
+
+    function calcDiff(startStr, endStr, breakMin) {
+      var s = parseClock(startStr), e = parseClock(endStr);
+      if (!isFinite(s) || !isFinite(e)) return err("Введите время в формате ЧЧ:ММ или ЧЧ:ММ:СС (от 00:00 до 23:59).");
+      if (!isFinite(breakMin)) return err("Перерыв должен быть целым неотрицательным числом минут.");
+      var overnight = e < s;
+      var gross = overnight ? (e + 86400 - s) : (e - s);
+      var brk = breakMin * 60;
+      if (brk > gross) return err("Перерыв больше продолжительности самого интервала.");
+      var net = gross - brk;
+      return { ok: true, overnight: overnight, gross: splitSec(gross), net: splitSec(net), netHours: net / 3600, netMins: net / 60 };
+    }
+
+    function calcMoment(baseStr, op, h, m) {
+      var base = parseClock(baseStr);
+      if (!isFinite(base)) return err("Введите исходное время в формате ЧЧ:ММ или ЧЧ:ММ:СС.");
+      if (!isFinite(h) || !isFinite(m)) return err("Введите целые неотрицательные часы и минуты.");
+      var delta = h * 3600 + m * 60;
+      var raw = op === "sub" ? base - delta : base + delta;
+      var dayShift = Math.floor(raw / 86400);
+      var inDay = ((raw % 86400) + 86400) % 86400;
+      return { ok: true, clock: fmtClock(inDay, base % 60 !== 0), dayShift: dayShift };
+    }
+
+    function calcToDec(h, m, s) {
+      if (!isFinite(h) || !isFinite(m) || !isFinite(s)) return err("Введите целые неотрицательные числа.");
+      var total = h * 3600 + m * 60 + s;
+      return { ok: true, hours: total / 3600, mins: total / 60, sec: total };
+    }
+
+    function calcFromDec(decH) {
+      if (!isFinite(decH)) return err("Введите неотрицательное число (например, 2,35).");
+      var total = Math.round(decH * 3600);
+      return { ok: true, parts: splitSec(total), totalSec: total };
+    }
+
+    function setHTML(sel, htmlStr) {
+      var el = document.querySelector(sel);
+      if (el) el.innerHTML = htmlStr;
+    }
+
+    function updateAdd() {
+      var r = calcAddSub(
+        parseIntNonNeg($("a-d").value), parseIntNonNeg($("a-h").value),
+        parseIntNonNeg($("a-m").value), parseIntNonNeg($("a-s").value),
+        $("a-op").value,
+        parseIntNonNeg($("b-d").value), parseIntNonNeg($("b-h").value),
+        parseIntNonNeg($("b-m").value), parseIntNonNeg($("b-s").value)
+      );
+      if (!r.ok) { setHTML("[data-add-main]", r.err); return; }
+      setHTML("[data-add-main]",
+        "Итого: <strong>" + fmtDuration(r.parts) + "</strong> " +
+        "(= " + fmtNum(r.hours, 4) + "\u00a0ч, или " + fmtNum(r.mins, 2) + "\u00a0мин, или " + grp(String(r.totalSec)) + "\u00a0с)."
+      );
+    }
+
+    function updateDiff() {
+      var r = calcDiff($("d-start").value, $("d-end").value, parseIntNonNeg($("d-break").value));
+      if (!r.ok) { setHTML("[data-diff-main]", r.err); return; }
+      var note = r.overnight ? " (с переходом через полночь)" : "";
+      var brkVal = parseIntNonNeg($("d-break").value);
+      var brkText = brkVal > 0 ? " Без вычета перерыва: " + fmtDuration(r.gross) + "." : "";
+      setHTML("[data-diff-main]",
+        "Чистое время: <strong>" + fmtDuration(r.net) + "</strong>" + note +
+        " (= <strong>" + fmtNum(r.netHours, 2) + "\u00a0ч</strong>, или " + fmtNum(r.netMins, 2) + "\u00a0мин)." + brkText
+      );
+    }
+
+    function updateMoment() {
+      var r = calcMoment($("m-base").value, $("m-op").value, parseIntNonNeg($("m-h").value), parseIntNonNeg($("m-m").value));
+      if (!r.ok) { setHTML("[data-mom-main]", r.err); return; }
+      var shift = "";
+      if (r.dayShift === 1) shift = " (следующий день, +1\u00a0д)";
+      else if (r.dayShift === -1) shift = " (предыдущий день, \u22121\u00a0д)";
+      else if (r.dayShift > 1) shift = " (+" + r.dayShift + "\u00a0д)";
+      else if (r.dayShift < -1) shift = " (\u2212" + Math.abs(r.dayShift) + "\u00a0д)";
+      setHTML("[data-mom-main]", "На часах будет: <strong>" + r.clock + "</strong>" + shift + ".");
+    }
+
+    function updateDec() {
+      var r = calcToDec(parseIntNonNeg($("p-h").value), parseIntNonNeg($("p-m").value), parseIntNonNeg($("p-s").value));
+      if (!r.ok) { setHTML("[data-dec-main]", r.err); return; }
+      setHTML("[data-dec-main]",
+        "Десятичные часы: <strong>" + fmtNum(r.hours, 4) + "\u00a0ч</strong> " +
+        "(= " + fmtNum(r.mins, 2) + "\u00a0мин = " + grp(String(r.sec)) + "\u00a0с)."
+      );
+    }
+
+    function updateHms() {
+      var r = calcFromDec(parseDecNonNeg($("p-dec").value));
+      if (!r.ok) { setHTML("[data-hms-main]", r.err); return; }
+      setHTML("[data-hms-main]",
+        "В часах и минутах: <strong>" + fmtDuration(r.parts) + "</strong> (= " + grp(String(r.totalSec)) + "\u00a0с)."
+      );
+    }
+
+    ["a-d","a-h","a-m","a-s","a-op","b-d","b-h","b-m","b-s"].forEach(function (id) {
+      $(id).addEventListener("input", updateAdd);
+      $(id).addEventListener("change", updateAdd);
+    });
+    ["d-start","d-end","d-break"].forEach(function (id) {
+      $(id).addEventListener("input", updateDiff);
+    });
+    ["m-base","m-op","m-h","m-m"].forEach(function (id) {
+      $(id).addEventListener("input", updateMoment);
+      $(id).addEventListener("change", updateMoment);
+    });
+    ["p-h","p-m","p-s"].forEach(function (id) {
+      $(id).addEventListener("input", updateDec);
+    });
+    $("p-dec").addEventListener("input", updateHms);
+
+    updateAdd(); updateDiff(); updateMoment(); updateDec(); updateHms();
+
+    window.__timeCalcSelfTest = function () {
+      var add1 = calcAddSub(0, 2, 45, 30, "add", 0, 1, 35, 45);
+      var sub1 = calcAddSub(0, 1, 15, 0, "sub", 0, 2, 30, 0);
+      var dif1 = calcDiff("09:30", "18:15", 45);
+      var dif2 = calcDiff("22:30", "06:15", 0);
+      var mom1 = calcMoment("14:20", "add", 3, 50);
+      var mom2 = calcMoment("22:30", "add", 3, 45);
+      var mom3 = calcMoment("01:10", "sub", 2, 30);
+      var dec1 = calcToDec(1, 45, 0);
+      var hms1 = calcFromDec(2.35);
+      var hms2 = calcFromDec(1.3);
+      var res = {
+        add_carry: fmtDuration(add1.parts) + " / " + add1.totalSec,
+        sub_neg: fmtDuration(sub1.parts),
+        shift_day: fmtDuration(dif1.net) + " / " + fmtNum(dif1.netHours, 2),
+        shift_night: fmtDuration(dif2.net) + " / " + dif2.overnight,
+        mom_same: mom1.clock + " / " + mom1.dayShift,
+        mom_next: mom2.clock + " / " + mom2.dayShift,
+        mom_prev: mom3.clock + " / " + mom3.dayShift,
+        to_dec: fmtNum(dec1.hours, 4),
+        from_dec_235: fmtDuration(hms1.parts),
+        from_dec_130: fmtDuration(hms2.parts),
+        reject_clock: !calcDiff("25:00", "10:00", 0).ok && !calcMoment("12:60", "add", 1, 0).ok,
+        reject_break: !calcDiff("10:00", "10:30", 45).ok,
+        reject_neg: isNaN(parseIntNonNeg("-5")) && isNaN(parseDecNonNeg("-1.5"))
+      };
+      var exp = {
+        add_carry: "4\u00a0ч 21\u00a0мин 15\u00a0с / 15675",
+        sub_neg: "\u22121\u00a0ч 15\u00a0мин",
+        shift_day: "8\u00a0ч 0\u00a0мин / 8",
+        shift_night: "7\u00a0ч 45\u00a0мин / true",
+        mom_same: "18:10 / 0",
+        mom_next: "02:15 / 1",
+        mom_prev: "22:40 / -1",
+        to_dec: "1,75",
+        from_dec_235: "2\u00a0ч 21\u00a0мин",
+        from_dec_130: "1\u00a0ч 18\u00a0мин"
+      };
+      var ok = res.reject_clock && res.reject_break && res.reject_neg;
+      Object.keys(exp).forEach(function (k) { if (res[k] !== exp[k]) ok = false; });
+      res.ok = ok;
+      return res;
+    };
+  })();
+  </script>
+</body>
+</html>

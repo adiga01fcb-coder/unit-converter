@@ -446,7 +446,26 @@
       "topic": "Перевод систем счисления: двоичная, десятичная, шестнадцатеричная",
       "file": "perevod-sistem-schisleniya.html",
       "backlogItem": 27,
-      "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-sistem-schisleniya.html"
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-sistem-schisleniya.html",
+      "socialDraft": "social-drafts/2026-12-27.md",
+      "ratesSource": "Определение позиционной системы счисления (значение = сумма цифр × основание в степени позиции). Проверено 2026-12-27 независимым пересчётом в Python: 2026₁₀ = 11111101010₂ = 3752₈ = 7EA₁₆ = 2210001₃; 255₁₀ = 11111111₂ = 377₈ = FF₁₆; 0,625₁₀ = 0,101₂ = 0,5₈ = 0,A₁₆; 0,1₁₀ = 0,00011…₂ (периодическая); ZZ₃₆ = 1295₁₀ = 50F₁₆; 1011₂ + 1A₁₆ = 37₁₀; 10₁₀ − FF₁₆ = −245₁₀; 377₈ × 2 = 510₁₀. Таблицы 0–32 и степеней двойки 2⁰–2³² сверены скриптом: 0 расхождений.",
+      "checks": {
+        "jsdom": "ok, 0 console/page errors, 0 broken links across all 32 HTML files, h1=1, breadcrumbs=true, related=31, canonical/og:image/twitter/JSON-LD (WebApplication+FAQPage+BreadcrumbList) present; headless Chrome: 0 ошибок консоли на новой странице",
+        "selfTest": "window.__baseConvSelfTest() ok=true (2026₁₀ = 7EA₁₆ = 7ea, двоичное 1111 1101 010, 0xFF = 255, 0,625₁₀ = 0,101₂, 0.101₂ = 0,625₁₀, 0,1₁₀ периодическая, −42₁₀ = −101010₂ = −2A₁₆, ZZ₃₆ = 1295₁₀, 0B в 16-ричной = 11, отсев цифры 2 в двоичной и недопустимых символов; 1011₂ + 1A₁₆ = 37, 10₁₀ − FF₁₆ = −245, 377₈ × 2 = 510, дробь в арифметике отклоняется)",
+        "tables": "статические таблицы 0–32 и степеней двойки 2⁰–2³²: 0 расхождений",
+        "html": "HTML-парсер: теги сбалансированы; JS компилируется без синтаксических ошибок",
+        "unitTests": "node tests/test-conversions.js — Passed: 87, failed: 0",
+        "gsvTag": "ok, тег google-site-verification в index.html на месте и не изменён"
+      },
+      "published": {
+        "commit": "9d77904",
+        "status": "ok, perevod-sistem-schisleniya.html 200 (содержимое совпадает с репозиторием), sitemap.xml 200 (32 URL, содержит новую страницу), главная 200 (ссылка на новую страницу на месте, тег google-site-verification на месте и не изменён)"
+      },
+      "searchConsole": {
+        "status": "not_requested",
+        "date": "2026-12-27 MSK",
+        "note": "Индексирование не запрошено в этом прогоне."
+      }
     }
   ],
   "searchConsole": {
@@ -601,6 +620,16 @@
         "status": "requested",
         "date": "2026-12-26 MSK",
         "note": "Проверка URL: страница не в индексе (URL неизвестен Google). Запрос индексирования отправлен один раз: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся, настройки не менялись."
+      }
+    },
+    {
+      "date": "2026-12-27 MSK",
+      "status": "published",
+      "summary": "Пункт 27 бэклога: «Перевод систем счисления: двоичная, десятичная, шестнадцатеричная» (perevod-sistem-schisleniya.html). Коммит 9d77904 «Новая страница: Перевод систем счисления». Бэкап: ~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261227-025446.tar.gz, откат не понадобился. Проверки — см. pages[].checks (87/87 тестов конвертера, 0 проблем в jsdom по 32 HTML-страницам, self-test ok). HTTP: страница, sitemap.xml (32 URL) и главная — 200. Черновик анонса: social-drafts/2026-12-27.md (X 229 симв. с t.co, Telegram 783 симв.), ничего не публиковалось.",
+      "searchConsole": {
+        "status": "not_requested",
+        "date": "2026-12-27 MSK",
+        "note": "Индексирование не запрошено в этом прогоне."
       }
     }
   ]

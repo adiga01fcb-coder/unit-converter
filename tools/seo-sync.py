@@ -37,6 +37,7 @@ SHORT = {  # короткие названия для хлебных кроше�
     'kalkulyator-idealnogo-vesa-i-kalorij.html': 'Идеальный вес и калории',
     'kalkulyator-skidki-natsenki-i-marzhi.html': 'Скидка, наценка и маржа',
     'kalkulyator-vremeni.html': 'Калькулятор времени',
+    'perevod-sistem-schisleniya.html': 'Системы счисления',
 }
 def short(f, topic): return SHORT.get(f, topic)
 

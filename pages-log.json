@@ -440,6 +440,13 @@
         "date": "2026-12-26 MSK",
         "note": "Проверка URL: страница не в индексе (URL неизвестен Google). Запрос индексирования отправлен один раз: «Отправлен запрос на индексирование — URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся, настройки не менялись."
       }
+    },
+    {
+      "date": "2026-12-27",
+      "topic": "Перевод систем счисления: двоичная, десятичная, шестнадцатеричная",
+      "file": "perevod-sistem-schisleniya.html",
+      "backlogItem": 27,
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-sistem-schisleniya.html"
     }
   ],
   "searchConsole": {

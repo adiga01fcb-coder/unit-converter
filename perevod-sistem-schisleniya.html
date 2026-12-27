@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8XR64HK3S"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Y8XR64HK3S');
+  </script>
+  <title>Перевод систем счисления онлайн: двоичная, десятичная, шестнадцатеричная</title>
+  <meta name="description" content="Переведите число из двоичной системы в десятичную и шестнадцатеричную и обратно, а также в любое основание от 2 до 36. Поддержка дробных чисел, сложение и умножение в разных системах, таблицы 0–32 и степеней двойки.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://adiga01fcb-coder.github.io/unit-converter/perevod-sistem-schisleniya.html">
+  <meta property="og:title" content="Перевод систем счисления: двоичная, десятичная, шестнадцатеричная">
+  <meta property="og:description" content="Перевод чисел между двоичной, восьмеричной, десятичной и шестнадцатеричной системами и любым основанием от 2 до 36, с дробной частью, арифметика в разных системах и таблицы соответствия.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://adiga01fcb-coder.github.io/unit-converter/perevod-sistem-schisleniya.html">
+  <meta property="og:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <meta property="og:site_name" content="Конвертер единиц">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Перевод систем счисления: двоичная, десятичная, шестнадцатеричная">
+  <meta name="twitter:description" content="Перевод чисел между двоичной, восьмеричной, десятичной и шестнадцатеричной системами и любым основанием от 2 до 36, с дробной частью, арифметика в разных системах и таблицы соответствия.">
+  <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Перевод систем счисления",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "ru",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        },
+        "description": "Онлайн-перевод чисел между двоичной, восьмеричной, десятичной, шестнадцатеричной и любой системой счисления от 2 до 36, включая дробные и отрицательные числа, а также сложение, вычитание и умножение чисел в разных системах.",
+        "url": "https://adiga01fcb-coder.github.io/unit-converter/perevod-sistem-schisleniya.html"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Как перевести десятичное число в двоичное?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Делите число на 2 и записывайте остатки (0 или 1), пока не получится 0. Затем выпишите остатки снизу вверх. Например, 2026: остатки 0, 1, 0, 1, 0, 1, 1, 1, 1, 1, 1 — значит, 2026₁₀ = 11111101010₂."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как перевести шестнадцатеричное число в десятичное?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Умножьте каждую цифру на 16 в степени её позиции, считая справа от нуля, и сложите. Буквы A–F означают 10–15. Например, 1A3₁₆ = 1 × 256 + 10 × 16 + 3 = 419₁₀."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как быстро перевести двоичное число в шестнадцатеричное?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Разбейте двоичную запись на группы по 4 бита справа налево (при необходимости допишите нули слева) и замените каждую группу одной шестнадцатеричной цифрой. Например, 1101 0110₂ = D6₁₆. Для восьмеричной системы группы состоят из 3 бит."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Что означают приставки 0x, 0b и 0o?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Это обозначения системы счисления в языках программирования: 0x — шестнадцатеричное число (0xFF = 255), 0b — двоичное (0b1010 = 10), 0o — восьмеричное (0o17 = 15). Калькулятор принимает такие приставки, если они соответствуют выбранной системе."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Почему 0,1 в двоичной системе — бесконечная дробь?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Дробь 1/10 = 1/(2 × 5) содержит в знаменателе множитель 5, который не является степенью двойки, поэтому в двоичной системе она записывается периодической дробью 0,0001100110011…₂. Точно конечной двоичной дробью можно записать только дроби со знаменателем — степенью двойки, например 0,5, 0,25 или 0,625."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Системы счисления",
+            "item": "https://adiga01fcb-coder.github.io/unit-converter/perevod-sistem-schisleniya.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#osnovnoe">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="favicon.svg" width="32" height="32" alt="">
+        Конвертер единиц
+      </a>
+      <nav class="toc" aria-label="Содержание">
+        <a href="index.html">На главную</a>
+        <a href="index.html#spravochnik">Все калькуляторы</a>
+        <a href="#perevod">Перевод</a>
+        <a href="#arifmetika">Арифметика</a>
+        <a href="#tablicy">Таблицы</a>
+        <a href="#formuly">Как переводить</a>
+        <a href="#voprosy">Вопросы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="osnovnoe">
+    <div class="wrap">
+      <!-- bc:start -->
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Системы счисления</li>
+        </ol>
+      </nav>
+      <!-- bc:end -->
+      <header class="hero" id="verh">
+        <h1>Перевод систем счисления: двоичная, десятичная, шестнадцатеричная</h1>
+        <p>Переводите целые и дробные числа между двоичной, восьмеричной, десятичной, шестнадцатеричной системами и любым основанием от 2 до 36, а также складывайте, вычитайте и умножайте числа, записанные в разных системах.</p>
+      </header>
+
+      <!--
+        Подключение Google AdSense (неактивно, пока нет настоящего идентификатора):
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+      -->
+      <div class="ad-slot ad-slot--banner" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" aria-label="Рекламный блок">
+        <span class="ad-slot__label">Реклама</span>
+        <span class="ad-slot__note">Место для рекламного блока (заглушка, код не загружается)</span>
+      </div>
+
+      <section class="card" id="perevod">
+        <h2>Перевод числа в другие системы счисления</h2>
+        <p class="lead">Введите число и выберите систему, в которой оно записано. Результат сразу появится в двоичной, восьмеричной, десятичной и шестнадцатеричной системах. Можно вводить дробную часть через запятую или точку и отрицательные числа.</p>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="c-num">Число</label>
+            <input id="c-num" type="text" autocomplete="off" spellcheck="false" value="2026">
+          </div>
+          <div class="field">
+            <label for="c-base">Система счисления исходного числа</label>
+            <select id="c-base">
+              <option value="2">2 — двоичная</option>
+              <option value="8">8 — восьмеричная</option>
+              <option value="10" selected>10 — десятичная</option>
+              <option value="16">16 — шестнадцатеричная</option>
+              <option value="custom">Другое основание (2–36)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="c-custom">Другое основание (2–36)</label>
+            <input id="c-custom" type="text" inputmode="numeric" autocomplete="off" value="3">
+          </div>
+          <div class="field">
+            <label for="c-target">Показать ещё в системе с основанием</label>
+            <input id="c-target" type="text" inputmode="numeric" autocomplete="off" value="3">
+          </div>
+        </div>
+        <p class="result-line" data-cv-main aria-live="polite"></p>
+        <div class="table-wrap">
+          <table class="quick" data-cv-table>
+            <thead><tr><th>Система счисления</th><th>Запись числа</th></tr></thead>
+            <tbody data-cv-body></tbody>
+          </table>
+        </div>
+        <p class="note" data-cv-note></p>
+        <p class="note">Буквы A–F и a–f равнозначны, пробелы и знаки подчёркивания между цифрами игнорируются. Приставки 0b, 0o и 0x допускаются, если они соответствуют выбранной системе. Расчёты выполняются точно, без округления целой части, даже для очень больших чисел.</p>
+      </section>
+
+      <section class="card" id="arifmetika">
+        <h2>Сложение, вычитание и умножение в разных системах счисления</h2>
+        <p class="lead">Введите два целых числа, каждое в своей системе счисления, и выберите действие. Результат будет показан в двоичной, восьмеричной, десятичной и шестнадцатеричной системах.</p>
+        <div class="grid-fields">
+          <div class="field">
+            <label for="a-num">Первое число</label>
+            <input id="a-num" type="text" autocomplete="off" spellcheck="false" value="1011">
+          </div>
+          <div class="field">
+            <label for="a-base">Его система</label>
+            <select id="a-base">
+              <option value="2" selected>2 — двоичная</option>
+              <option value="8">8 — восьмеричная</option>
+              <option value="10">10 — десятичная</option>
+              <option value="16">16 — шестнадцатеричная</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="a-op">Действие</label>
+            <select id="a-op">
+              <option value="add" selected>+ Сложить</option>
+              <option value="sub">− Вычесть</option>
+              <option value="mul">× Умножить</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="b-num">Второе число</label>
+            <input id="b-num" type="text" autocomplete="off" spellcheck="false" value="1A">
+          </div>
+          <div class="field">
+            <label for="b-base">Его система</label>
+            <select id="b-base">
+              <option value="2">2 — двоичная</option>
+              <option value="8">8 — восьмеричная</option>
+              <option value="10">10 — десятичная</option>
+              <option value="16" selected>16 — шестнадцатеричная</option>
+            </select>
+          </div>
+        </div>
+        <p class="result-line" data-ar-main aria-live="polite"></p>
+        <p class="note">Пример: 1011₂ = 11₁₀, 1A₁₆ = 26₁₀, поэтому 1011₂ + 1A₁₆ = 37₁₀ = 100101₂ = 25₁₆.</p>
+      </section>
+
+      <section class="card" id="tablicy">
+        <h2>Таблицы перевода систем счисления</h2>
+        <h3>Числа от 0 до 32 в двоичной, восьмеричной и шестнадцатеричной системах</h3>
+        <div class="table-wrap">
+          <table class="quick">
+            <thead>
+              <tr>
+                <th>Десятичная (10)</th>
+                <th>Двоичная (2)</th>
+                <th>Восьмеричная (8)</th>
+                <th>Шестнадцатеричная (16)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>0</td><td>00 0000</td><td>0</td><td>0</td></tr>
+              <tr><td>1</td><td>00 0001</td><td>1</td><td>1</td></tr>
+              <tr><td>2</td><td>00 0010</td><td>2</td><td>2</td></tr>
+              <tr><td>3</td><td>00 0011</td><td>3</td><td>3</td></tr>
+              <tr><td>4</td><td>00 0100</td><td>4</td><td>4</td></tr>
+              <tr><td>5</td><td>00 0101</td><td>5</td><td>5</td></tr>
+              <tr><td>6</td><td>00 0110</td><td>6</td><td>6</td></tr>
+              <tr><td>7</td><td>00 0111</td><td>7</td><td>7</td></tr>
+              <tr><td>8</td><td>00 1000</td><td>10</td><td>8</td></tr>
+              <tr><td>9</td><td>00 1001</td><td>11</td><td>9</td></tr>
+              <tr><td>10</td><td>00 1010</td><td>12</td><td>A</td></tr>
+              <tr><td>11</td><td>00 1011</td><td>13</td><td>B</td></tr>
+              <tr><td>12</td><td>00 1100</td><td>14</td><td>C</td></tr>
+              <tr><td>13</td><td>00 1101</td><td>15</td><td>D</td></tr>
+              <tr><td>14</td><td>00 1110</td><td>16</td><td>E</td></tr>
+              <tr><td>15</td><td>00 1111</td><td>17</td><td>F</td></tr>
+              <tr><td>16</td><td>01 0000</td><td>20</td><td>10</td></tr>
+              <tr><td>17</td><td>01 0001</td><td>21</td><td>11</td></tr>
+              <tr><td>18</td><td>01 0010</td><td>22</td><td>12</td></tr>
+              <tr><td>19</td><td>01 0011</td><td>23</td><td>13</td></tr>
+              <tr><td>20</td><td>01 0100</td><td>24</td><td>14</td></tr>
+              <tr><td>21</td><td>01 0101</td><td>25</td><td>15</td></tr>
+              <tr><td>22</td><td>01 0110</td><td>26</td><td>16</td></tr>
+              <tr><td>23</td><td>01 0111</td><td>27</td><td>17</td></tr>
+              <tr><td>24</td><td>01 1000</td><td>30</td><td>18</td></tr>
+              <tr><td>25</td><td>01 1001</td><td>31</td><td>19</td></tr>
+              <tr><td>26</td><td>01 1010</td><td>32</td><td>1A</td></tr>
+              <tr><td>27</td><td>01 1011</td><td>33</td><td>1B</td></tr>
+              <tr><td>28</td><td>01 1100</td><td>34</td><td>1C</td></tr>
+              <tr><td>29</td><td>01 1101</td><td>35</td><td>1D</td></tr>
+              <tr><td>30</td><td>01 1110</td><td>36</td><td>1E</td></tr>
+              <tr><td>31</td><td>01 1111</td><td>37</td><td>1F</td></tr>
+              <tr><td>32</td><td>10 0000</td><td>40</td><td>20</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Шестнадцатеричные цифры и тетрады</h3>
+        <p>Одна шестнадцатеричная цифра соответствует ровно четырём двоичным разрядам (тетраде), одна восьмеричная — трём разрядам (триаде). Поэтому перевод между системами с основаниями 2, 8 и 16 выполняется поразрядно, без деления.</p>
+        <div class="table-wrap">
+          <table class="quick">
+            <thead><tr><th>16-ричная цифра</th><th>Двоичная тетрада</th><th>Десятичное значение</th><th>8-ричная цифра</th><th>Двоичная триада</th></tr></thead>
+            <tbody>
+              <tr><td>0</td><td>0000</td><td>0</td><td>0</td><td>000</td></tr>
+              <tr><td>1</td><td>0001</td><td>1</td><td>1</td><td>001</td></tr>
+              <tr><td>2</td><td>0010</td><td>2</td><td>2</td><td>010</td></tr>
+              <tr><td>3</td><td>0011</td><td>3</td><td>3</td><td>011</td></tr>
+              <tr><td>4</td><td>0100</td><td>4</td><td>4</td><td>100</td></tr>
+              <tr><td>5</td><td>0101</td><td>5</td><td>5</td><td>101</td></tr>
+              <tr><td>6</td><td>0110</td><td>6</td><td>6</td><td>110</td></tr>
+              <tr><td>7</td><td>0111</td><td>7</td><td>7</td><td>111</td></tr>
+              <tr><td>8</td><td>1000</td><td>8</td><td colspan="2" rowspan="8">В восьмеричной системе только цифры 0–7</td></tr>
+              <tr><td>9</td><td>1001</td><td>9</td></tr>
+              <tr><td>A</td><td>1010</td><td>10</td></tr>
+              <tr><td>B</td><td>1011</td><td>11</td></tr>
+              <tr><td>C</td><td>1100</td><td>12</td></tr>
+              <tr><td>D</td><td>1101</td><td>13</td></tr>
+              <tr><td>E</td><td>1110</td><td>14</td></tr>
+              <tr><td>F</td><td>1111</td><td>15</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Степени двойки</h3>
+        <div class="table-wrap">
+          <table class="quick">
+            <thead>
+              <tr>
+                <th>Степень</th>
+                <th>Десятичное значение</th>
+                <th>Шестнадцатеричное значение</th>
+                <th>Двоичных разрядов для записи</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>2<sup>0</sup></td><td>1</td><td>1</td><td>1</td></tr>
+              <tr><td>2<sup>1</sup></td><td>2</td><td>2</td><td>2</td></tr>
+              <tr><td>2<sup>2</sup></td><td>4</td><td>4</td><td>3</td></tr>
+              <tr><td>2<sup>3</sup></td><td>8</td><td>8</td><td>4</td></tr>
+              <tr><td>2<sup>4</sup></td><td>16</td><td>10</td><td>5</td></tr>
+              <tr><td>2<sup>5</sup></td><td>32</td><td>20</td><td>6</td></tr>
+              <tr><td>2<sup>6</sup></td><td>64</td><td>40</td><td>7</td></tr>
+              <tr><td>2<sup>7</sup></td><td>128</td><td>80</td><td>8</td></tr>
+              <tr><td>2<sup>8</sup></td><td>256</td><td>100</td><td>9</td></tr>
+              <tr><td>2<sup>10</sup></td><td>1 024</td><td>400</td><td>11</td></tr>
+              <tr><td>2<sup>12</sup></td><td>4 096</td><td>1000</td><td>13</td></tr>
+              <tr><td>2<sup>15</sup></td><td>32 768</td><td>8000</td><td>16</td></tr>
+              <tr><td>2<sup>16</sup></td><td>65 536</td><td>10000</td><td>17</td></tr>
+              <tr><td>2<sup>20</sup></td><td>1 048 576</td><td>100000</td><td>21</td></tr>
+              <tr><td>2<sup>24</sup></td><td>16 777 216</td><td>1000000</td><td>25</td></tr>
+              <tr><td>2<sup>30</sup></td><td>1 073 741 824</td><td>40000000</td><td>31</td></tr>
+              <tr><td>2<sup>31</sup></td><td>2 147 483 648</td><td>80000000</td><td>32</td></tr>
+              <tr><td>2<sup>32</sup></td><td>4 294 967 296</td><td>100000000</td><td>33</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Степени двойки знакомы по объёмам памяти: 2<sup>10</sup> = 1 024 (КиБ), 2<sup>20</sup> = 1 048 576 (МиБ), 2<sup>30</sup> = 1 073 741 824 (ГиБ). Подробнее о байтах, килобайтах и кибибайтах — на странице <a href="perevod-dannyh-i-skorosti-interneta.html">перевода данных и скорости интернета</a>.</p>
+      </section>
+
+      <section class="card howto" id="formuly">
+        <h2>Как переводить числа между системами счисления</h2>
+        <ul>
+          <li><strong>Из любой системы в десятичную</strong> — разложение по степеням основания: каждая цифра умножается на основание в степени своей позиции (справа налево, начиная с 0), результаты складываются. Пример: 7EA₁₆ = 7 × 16² + 14 × 16¹ + 10 × 16⁰ = 1 792 + 224 + 10 = 2 026.</li>
+          <li><strong>Из десятичной в другую систему</strong> — деление с остатком: делите число на новое основание и записывайте остатки, пока частное не станет равно 0; затем выпишите остатки снизу вверх. Пример: 2 026 : 16 = 126 (остаток 10 = A), 126 : 16 = 7 (остаток 14 = E), 7 : 16 = 0 (остаток 7), итог 7EA₁₆.</li>
+          <li><strong>Двоичная ↔ шестнадцатеричная</strong> — группировка по 4 бита: 111 1110 1010₂ → 0111 1110 1010 → 7EA₁₆. Для восьмеричной системы группируйте по 3 бита: 011 111 101 010 → 3752₈.</li>
+          <li><strong>Дробная часть</strong> — умножение на основание: дробь умножают на новое основание, целую часть произведения записывают как очередную цифру, а с оставшейся дробью повторяют действие. Пример: 0,625 × 2 = 1,25 → 1; 0,25 × 2 = 0,5 → 0; 0,5 × 2 = 1,0 → 1, значит 0,625₁₀ = 0,101₂.</li>
+          <li><strong>Основания больше 10</strong> используют буквы: A = 10, B = 11, …, Z = 35. Поэтому максимальное основание, которое можно записать цифрами и латинскими буквами, — 36.</li>
+        </ul>
+        <p>Проверка себя: двоичное число 11111111₂ — это FF₁₆ и 255₁₀, то есть максимальное значение одного байта. А 1111111111111111₂ = FFFF₁₆ = 65 535₁₀ — максимум 16-битного беззнакового числа.</p>
+      </section>
+
+      <section class="card" id="voprosy">
+        <h2>Частые вопросы</h2>
+        <dl class="faq">
+          <dt>Как перевести десятичное число в двоичное?</dt>
+          <dd>Делите число на 2 и записывайте остатки (0 или 1), пока не получится 0. Затем выпишите остатки снизу вверх. Например, 2026: остатки 0, 1, 0, 1, 0, 1, 1, 1, 1, 1, 1 — значит, 2026₁₀ = 11111101010₂.</dd>
+          <dt>Как перевести шестнадцатеричное число в десятичное?</dt>
+          <dd>Умножьте каждую цифру на 16 в степени её позиции, считая справа от нуля, и сложите. Буквы A–F означают 10–15. Например, 1A3₁₆ = 1 × 256 + 10 × 16 + 3 = 419₁₀.</dd>
+          <dt>Как быстро перевести двоичное число в шестнадцатеричное?</dt>
+          <dd>Разбейте двоичную запись на группы по 4 бита справа налево (при необходимости допишите нули слева) и замените каждую группу одной шестнадцатеричной цифрой. Например, 1101 0110₂ = D6₁₆. Для восьмеричной системы группы состоят из 3 бит.</dd>
+          <dt>Что означают приставки 0x, 0b и 0o?</dt>
+          <dd>Это обозначения системы счисления в языках программирования: 0x — шестнадцатеричное число (0xFF = 255), 0b — двоичное (0b1010 = 10), 0o — восьмеричное (0o17 = 15). Калькулятор принимает такие приставки, если они соответствуют выбранной системе.</dd>
+          <dt>Почему 0,1 в двоичной системе — бесконечная дробь?</dt>
+          <dd>Дробь 1/10 = 1/(2 × 5) содержит в знаменателе множитель 5, который не является степенью двойки, поэтому в двоичной системе она записывается периодической дробью 0,0001100110011…₂. Точно конечной двоичной дробью можно записать только дроби со знаменателем — степенью двойки, например 0,5, 0,25 или 0,625.</dd>
+        </dl>
+      </section>
+
+      <!-- related:start -->
+      <section class="card related" id="drugie-kalkulyatory">
+        <h2>Другие калькуляторы и таблицы</h2>
+        <ul>
+          <li><a href="index.html">Конвертер единиц: граммы, мили, температура и ещё 20 пар</a></li>
+          <li><a href="razmery-obuvi.html">Размеры обуви</a></li>
+          <li><a href="kalkulyator-imt.html">Калькулятор ИМТ</a></li>
+          <li><a href="kalkulyator-procentov.html">Калькулятор процентов</a></li>
+          <li><a href="diagonal-televizora.html">Диагональ телевизора</a></li>
+          <li><a href="rimskie-cifry.html">Римские цифры</a></li>
+          <li><a href="kalkulyator-dney.html">Дни между датами</a></li>
+          <li><a href="skolko-gramm-v-stakane.html">Граммы в стакане и ложке</a></li>
+          <li><a href="chasovye-poyasa-rossii.html">Часовые пояса России</a></li>
+          <li><a href="kalkulyator-nds.html">Калькулятор НДС</a></li>
+          <li><a href="kalkulyator-vozrasta.html">Калькулятор возраста</a></li>
+          <li><a href="perevod-temperatury.html">Перевод температуры</a></li>
+          <li><a href="perevod-dliny.html">Перевод длины</a></li>
+          <li><a href="perevod-vesa.html">Перевод веса</a></li>
+          <li><a href="kalkulyator-ipoteki.html">Калькулятор ипотеки</a></li>
+          <li><a href="kalkulyator-kredita.html">Калькулятор кредита</a></li>
+          <li><a href="kalkulyator-ndfl.html">Калькулятор НДФЛ</a></li>
+          <li><a href="kalkulyator-otpusknyh.html">Калькулятор отпускных</a></li>
+          <li><a href="proizvodstvennyj-kalendar.html">Производственный календарь</a></li>
+          <li><a href="kalkulyator-ploshchadi-i-obema.html">Площадь и объём</a></li>
+          <li><a href="kalkulyator-oboev.html">Калькулятор обоев</a></li>
+          <li><a href="kalkulyator-kraski-i-plitki.html">Краска и плитка</a></li>
+          <li><a href="perevod-skorosti.html">Перевод скорости</a></li>
+          <li><a href="perevod-davleniya.html">Перевод давления</a></li>
+          <li><a href="perevod-moshchnosti-i-energii.html">Мощность и энергия</a></li>
+          <li><a href="perevod-dannyh-i-skorosti-interneta.html">Данные и интернет</a></li>
+          <li><a href="razmery-bumagi.html">Размеры бумаги</a></li>
+          <li><a href="kalkulyator-ppi-ekrana.html">PPI и размер экрана</a></li>
+          <li><a href="kalkulyator-idealnogo-vesa-i-kalorij.html">Идеальный вес и калории</a></li>
+          <li><a href="kalkulyator-skidki-natsenki-i-marzhi.html">Скидка, наценка и маржа</a></li>
+          <li><a href="kalkulyator-vremeni.html">Калькулятор времени</a></li>
+        </ul>
+      </section>
+      <!-- related:end -->
+
+      <footer class="site-footer">
+        <p><a href="index.html">На главную: конвертер единиц</a></p>
+        <p>Перевод выполняется точно по определению позиционной системы счисления: значение числа равно сумме цифр, умноженных на основание в степени их позиции.</p>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+  (function () {
+    "use strict";
+    var DIGITS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    var MAXLEN = 1000;
+    function $(id) { return document.getElementById(id); }
+    function grp(s) {
+      var neg = s.charAt(0) === "-" || s.charAt(0) === "\u2212"; if (neg) s = s.slice(1);
+      return (neg ? "\u2212" : "") + s.replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
+    }
+    function err(msg) { return { ok: false, err: msg }; }
+
+    function parseNum(str, base, allowFrac) {
+      var s = String(str == null ? "" : str).trim().replace(/[\s_]/g, "").replace(",", ".").toUpperCase();
+      if (s === "") return err("Введите число.");
+      var neg = false;
+      if (s.charAt(0) === "-" || s.charAt(0) === "\u2212") { neg = true; s = s.slice(1); }
+      else if (s.charAt(0) === "+") s = s.slice(1);
+      var pre = { "0B": 2, "0O": 8, "0X": 16 }[s.slice(0, 2)];
+      if (pre && s.length > 2) {
+          if (pre === base) s = s.slice(2);
+      }
+      if (s.length > MAXLEN) return err("Слишком длинное число (больше " + MAXLEN + " знаков).");
+      var parts = s.split(".");
+      if (parts.length > 2) return err("В числе может быть только одна запятая или точка.");
+      var ip = parts[0], fp = parts.length === 2 ? parts[1] : "";
+      if (ip === "" && fp === "") return err("Введите число.");
+      if (fp !== "" && !allowFrac) return err("Здесь поддерживаются только целые числа.");
+      var all = ip + fp;
+      if (!/^[0-9A-Z]+$/.test(all)) return err("Допустимы только цифры 0–9, латинские буквы A–Z, знак минус и одна запятая.");
+      var iv = 0n, B = BigInt(base);
+      for (var i = 0; i < ip.length; i++) {
+        var d = DIGITS.indexOf(ip.charAt(i));
+        if (d >= base) return err("Цифра " + ip.charAt(i) + " недопустима в системе с основанием " + base + ".");
+        iv = iv * B + BigInt(d);
+      }
+      var fn = 0n, fd = 1n;
+      for (var j = 0; j < fp.length; j++) {
+        var e = DIGITS.indexOf(fp.charAt(j));
+        if (e >= base) return err("Цифра " + fp.charAt(j) + " недопустима в системе с основанием " + base + ".");
+        fn = fn * B + BigInt(e);
+        fd = fd * B;
+      }
+      return { ok: true, neg: neg && (iv !== 0n || fn !== 0n), int: iv, fn: fn, fd: fd, hasFrac: fp !== "" };
+    }
+
+    function toBaseInt(n, base) {
+      if (n === 0n) return "0";
+      var B = BigInt(base), out = "";
+      while (n > 0n) { out = DIGITS.charAt(Number(n % B)) + out; n = n / B; }
+      return out;
+    }
+    function toBaseFrac(fn, fd, base, maxDigits) {
+      var B = BigInt(base), out = "", seen = {}, periodic = false;
+      while (fn !== 0n && out.length < maxDigits) {
+        var key = fn.toString();
+        if (seen[key]) { periodic = true; break; }
+        seen[key] = true;
+        fn = fn * B;
+        out += DIGITS.charAt(Number(fn / fd));
+        fn = fn % fd;
+      }
+      return { digits: out, cut: fn !== 0n, periodic: periodic };
+    }
+    function format(p, base, maxDigits) {
+      var s = toBaseInt(p.int, base);
+      var f = toBaseFrac(p.fn, p.fd, base, maxDigits || 32);
+      if (f.digits !== "") s += "," + f.digits + (f.cut ? "\u2026" : "");
+      return { text: (p.neg ? "\u2212" : "") + s, cut: f.cut, periodic: f.periodic };
+    }
+    function groupBin(s) {
+      var neg = s.charAt(0) === "\u2212"; if (neg) s = s.slice(1);
+      var parts = s.split(","), ip = parts[0];
+      ip = ip.replace(/\B(?=(\d{4})+(?!\d))/g, " ");
+      return (neg ? "\u2212" : "") + ip + (parts[1] ? "," + parts[1] : "");
+    }
+    function bitsNeeded(n) {
+      if (n === 0n) return 1;
+      return n.toString(2).length;
+    }
+
+    function readBase(selId, customId) {
+      var v = $(selId).value;
+      if (v !== "custom") return Number(v);
+      var c = String($(customId).value).trim();
+      if (!/^\d+$/.test(c)) return NaN;
+      var n = Number(c);
+      return n >= 2 && n <= 36 ? n : NaN;
+    }
+
+    function convert(str, base, target) {
+      if (!(base >= 2 && base <= 36)) return err("Основание исходной системы должно быть целым числом от 2 до 36.");
+      var p = parseNum(str, base, true);
+      if (!p.ok) return p;
+      var r = { ok: true, base: base, p: p };
+      r.bin = format(p, 2); r.oct = format(p, 8); r.dec = format(p, 10); r.hex = format(p, 16);
+      r.src = format(p, base);
+      if (target >= 2 && target <= 36) r.target = format(p, target); else r.target = null;
+      r.bits = p.hasFrac ? null : bitsNeeded(p.int);
+      return r;
+    }
+
+    function arith(a, ab, op, b, bb) {
+      var pa = parseNum(a, ab, false), pb = parseNum(b, bb, false);
+      if (!pa.ok) return err("Первое число: " + pa.err.charAt(0).toLowerCase() + pa.err.slice(1));
+      if (!pb.ok) return err("Второе число: " + pb.err.charAt(0).toLowerCase() + pb.err.slice(1));
+      var va = pa.neg ? -pa.int : pa.int, vb = pb.neg ? -pb.int : pb.int;
+      var res = op === "sub" ? va - vb : op === "mul" ? va * vb : va + vb;
+      var p = { neg: res < 0n, int: res < 0n ? -res : res, fn: 0n, fd: 1n };
+      return { ok: true, va: va, vb: vb, res: res, bin: format(p, 2).text, oct: format(p, 8).text, dec: format(p, 10).text, hex: format(p, 16).text };
+    }
+
+    function setText(sel, t) { var el = document.querySelector(sel); if (el) el.textContent = t; }
+
+    function updateConv() {
+      var base = readBase("c-base", "c-custom");
+      var tRaw = String($("c-target").value).trim();
+      var target = /^\d+$/.test(tRaw) ? Number(tRaw) : NaN;
+      var body = document.querySelector("[data-cv-body]");
+      var r = convert($("c-num").value, base, target);
+      body.innerHTML = "";
+      if (!r.ok) { setText("[data-cv-main]", r.err); setText("[data-cv-note]", ""); return; }
+      var decTxt = r.dec.text;
+      setText("[data-cv-main]", "Десятичное значение: " + (base === 10 ? grp(decTxt) : decTxt));
+      var rows = [["Двоичная (2)", groupBin(r.bin.text)], ["Восьмеричная (8)", r.oct.text], ["Десятичная (10)", grp(r.dec.text)], ["Шестнадцатеричная (16)", r.hex.text]];
+      if (base !== 2 && base !== 8 && base !== 10 && base !== 16) rows.push(["Исходная система (" + base + ")", r.src.text]);
+      if (r.target && target !== 2 && target !== 8 && target !== 10 && target !== 16 && target !== base) rows.push(["Система с основанием " + target, r.target.text]);
+      if (!(target >= 2 && target <= 36) && tRaw !== "") rows.push(["Система с основанием " + tRaw, "основание должно быть от 2 до 36"]);
+      rows.forEach(function (row) {
+        var tr = document.createElement("tr"), a = document.createElement("td"), b = document.createElement("td");
+        a.textContent = row[0]; b.textContent = row[1]; tr.appendChild(a); tr.appendChild(b); body.appendChild(tr);
+      });
+      var notes = [];
+      if (r.bits !== null) notes.push("Для записи модуля числа в двоичной системе нужно разрядов: " + r.bits + ".");
+      if (r.bin.cut || r.oct.cut || r.dec.cut || r.hex.cut || (r.target && r.target.cut)) notes.push("Дробная часть в некоторых системах бесконечна (многоточие «…»): показаны первые 32 знака после запятой.");
+      setText("[data-cv-note]", notes.join(" "));
+    }
+
+    function updateArith() {
+      var r = arith($("a-num").value, Number($("a-base").value), $("a-op").value, $("b-num").value, Number($("b-base").value));
+      if (!r.ok) { setText("[data-ar-main]", r.err); return; }
+      var sign = $("a-op").value === "sub" ? " \u2212 " : $("a-op").value === "mul" ? " \u00d7 " : " + ";
+      function sd(x) { return (x < 0n ? "\u2212" : "") + grp((x < 0n ? -x : x).toString()); }
+      setText("[data-ar-main]", sd(r.va) + sign + sd(r.vb) + " = " + grp(r.dec) + "\u2081\u2080 = " + groupBin(r.bin) + "\u2082 = " + r.oct + "\u2088 = " + r.hex + "\u2081\u2086");
+    }
+
+    ["c-num", "c-custom", "c-target"].forEach(function (id) { $(id).addEventListener("input", updateConv); });
+    $("c-base").addEventListener("change", updateConv);
+    ["a-num", "b-num"].forEach(function (id) { $(id).addEventListener("input", updateArith); });
+    ["a-base", "b-base", "a-op"].forEach(function (id) { $(id).addEventListener("change", updateArith); });
+    updateConv();
+    updateArith();
+
+    window.__baseConvSelfTest = function () {
+      function cv(s, b, t) { var r = convert(s, b, t || 3); return r.ok ? [r.bin.text, r.oct.text, r.dec.text, r.hex.text, r.target ? r.target.text : ""].join(" | ") : "ERR: " + r.err; }
+      function ar(a, ab, op, b, bb) { var r = arith(a, ab, op, b, bb); return r.ok ? r.dec + " / " + r.bin + " / " + r.hex : "ERR"; }
+      var res = {
+        d2026: cv("2026", 10),
+        hex7EA: cv("7ea", 16),
+        bin: cv("1111 1101 010", 2),
+        prefix: cv("0xFF", 16),
+        frac: cv("0,625", 10),
+        fracBin: cv("0.101", 2),
+        periodic: cv("0,1", 10),
+        neg: cv("-42", 10),
+        base36: cv("ZZ", 36, 36),
+        badDigit: cv("102", 2).indexOf("ERR") === 0,
+        badPrefix: cv("0x1G", 16).indexOf("ERR") === 0 && cv("0B", 16) === "1011 | 13 | 11 | B | 102",
+        badChar: cv("12a$", 16).indexOf("ERR") === 0,
+        add: ar("1011", 2, "add", "1A", 16),
+        sub: ar("10", 10, "sub", "FF", 16),
+        mul: ar("377", 8, "mul", "2", 10),
+        fracRejected: ar("1.5", 10, "add", "1", 10) === "ERR"
+      };
+      var exp = {
+        d2026: "11111101010 | 3752 | 2026 | 7EA | 2210001",
+        hex7EA: "11111101010 | 3752 | 2026 | 7EA | 2210001",
+        bin: "11111101010 | 3752 | 2026 | 7EA | 2210001",
+        prefix: "11111111 | 377 | 255 | FF | 100110",
+        frac: "0,101 | 0,5 | 0,625 | 0,A | 0,12\u2026",
+        fracBin: "0,101 | 0,5 | 0,625 | 0,A | 0,12\u2026",
+        neg: "\u2212101010 | \u221252 | \u221242 | \u22122A | \u22121120",
+        base36: "10100001111 | 2417 | 1295 | 50F | ZZ",
+        add: "37 / 100101 / 25",
+        sub: "\u2212245 / \u221211110101 / \u2212F5",
+        mul: "510 / 111111110 / 1FE"
+      };
+      var ok = res.badDigit && res.badPrefix && res.badChar && res.fracRejected && res.periodic === "0,00011\u2026 | 0,06314\u2026 | 0,1 | 0,19\u2026 | 0,0022\u2026";
+      Object.keys(exp).forEach(function (k) { if (res[k] !== exp[k]) ok = false; });
+      res.ok = ok;
+      return res;
+    };
+  })();
+  </script>
+</body>
+</html>

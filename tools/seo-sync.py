@@ -41,6 +41,7 @@ SHORT = {  # короткие названия для хлебных кроше�
     'kalkulyator-srednego-i-mediany.html': 'Среднее и медиана',
     'kalkulyator-drobej.html': 'Калькулятор дробей',
     'razmery-kolec-brasletov-i-golovnyh-uborov.html': 'Кольца, браслеты и головные уборы',
+    'perevod-obema.html': 'Перевод объёма',
 }
 def short(f, topic): return SHORT.get(f, topic)
 
@@ -144,6 +145,7 @@ HANDBOOK = {
     'kalkulyator-ppi-ekrana.html': '<li><a href="kalkulyator-ppi-ekrana.html">Калькулятор PPI и размера экрана</a> — плотность пикселей PPI/PPCM, шаг пикселя, физические размеры экрана, дистанция Retina, сравнение двух экранов и подбор диагонали под нужный PPI.</li>',
     'kalkulyator-idealnogo-vesa-i-kalorij.html': '<li><a href="kalkulyator-idealnogo-vesa-i-kalorij.html">Идеальный вес и норма калорий</a> — расчёт идеального веса по 5 формулам (Девина, Робинсона, Миллера, Лоренца, Брока) и ИМТ ВОЗ, базовый обмен BMR, суточная норма калорий TDEE и БЖУ, таблицы по росту и активности.</li>',
     'kalkulyator-skidki-natsenki-i-marzhi.html': '<li><a href="kalkulyator-skidki-natsenki-i-marzhi.html">Калькулятор скидки, наценки и маржи</a> — цена со скидкой и обратный расчёт, двойная скидка, наценка, маржа и прибыль, цена продажи по целевой наценке или марже, перевод наценки в маржу и таблицы соответствия.</li>',
+    'perevod-obema.html': '<li><a href="perevod-obema.html">Перевод объёма</a> — литры в галлоны США и имперские галлоны, кварты, пинты, жидкие унции, кубометры и кубические футы, сравнение галлона США и Великобритании, точные коэффициенты и таблицы.</li>',
 }
 def index_handbook():
     p = ROOT + 'index.html'

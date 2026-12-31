@@ -11,11 +11,11 @@
     gtag('js', new Date());
     gtag('config', 'G-Y8XR64HK3S');
   </script>
-  <title>Калькулятор НДФЛ 2026: из «грязной» в «чистую» и обратно</title>
-  <meta name="description" content="Посчитайте НДФЛ онлайн по ставкам 2026 года: сумма на руки из начисленной и обратно, прогрессивная шкала 13–22 % для годового дохода, нерезиденты 30 %, удержание по месяцам, формулы и таблица.">
+  <title>Калькулятор НДФЛ 2026 и 2027: из «грязной» в «чистую» и обратно</title>
+  <meta name="description" content="Посчитайте НДФЛ онлайн по ставкам 2026 и 2027 годов: сумма на руки из начисленной и обратно, прогрессивная шкала 13–22 % для годового дохода, нерезиденты 30 %, удержание по месяцам, формулы и таблица.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-ndfl.html">
-  <meta property="og:title" content="Калькулятор НДФЛ 2026: до и после налога">
+  <meta property="og:title" content="Калькулятор НДФЛ 2026 и 2027: до и после налога">
   <meta property="og:description" content="Сумма на руки из «грязной» и обратно, прогрессивная шкала 13–22 %, удержание налога по месяцам, таблица зарплат до и после НДФЛ.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
@@ -26,13 +26,13 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Конвертер единиц и онлайн-калькуляторы">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Калькулятор НДФЛ 2026: до и после налога">
+  <meta name="twitter:title" content="Калькулятор НДФЛ 2026 и 2027: до и после налога">
   <meta name="twitter:description" content="Сумма на руки из «грязной» и обратно, прогрессивная шкала 13–22 %, удержание налога по месяцам, таблица зарплат до и после НДФЛ.">
   <meta name="twitter:image" content="https://adiga01fcb-coder.github.io/unit-converter/og-image.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
-  <style>#raschet [hidden], #po-mesyacam[hidden], #f-month-link[hidden] { display: none; }</style>
+  <style>#raschet [hidden], #po-mesyacam[hidden], #f-month-link[hidden] { display: none; } #raschet .table-wrap .quick { min-width: 0; } @media (max-width: 639px) { #raschet [data-f-out] td:last-child { white-space: normal; } #raschet .table-wrap .quick td:last-child { width: 44%; } }</style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -49,7 +49,7 @@
           "priceCurrency": "RUB"
         },
         "url": "https://adiga01fcb-coder.github.io/unit-converter/kalkulyator-ndfl.html",
-        "description": "Расчёт НДФЛ по ставкам 2026 года: из начисленной суммы в сумму на руки и обратно, прогрессивная шкала 13–22 %, ставка 30 % для нерезидентов, удержание по месяцам."
+        "description": "Расчёт НДФЛ по ставкам 2026 и 2027 годов: из начисленной суммы в сумму на руки и обратно, прогрессивная шкала 13–22 %, ставка 30 % для нерезидентов, удержание по месяцам."
       },
       {
         "@type": "FAQPage",
@@ -142,7 +142,7 @@
       <!-- bc:end -->
       <header class="hero" id="verh">
         <h1>Калькулятор НДФЛ: сумма до и после налога</h1>
-        <p>Введите сумму — калькулятор посчитает налог на доходы по ставкам 2026 года и переведёт начисленную («грязную») сумму в сумму на руки («чистую») или наоборот. Для годового дохода больше 2,4 млн ₽ учитывается прогрессивная шкала 13–22 %.</p>
+        <p>Введите сумму — калькулятор посчитает налог на доходы по ставкам 2026 или 2027 года и переведёт начисленную («грязную») сумму в сумму на руки («чистую») или наоборот. Для годового дохода больше 2,4 млн ₽ учитывается прогрессивная шкала 13–22 %.</p>
       </header>
 
       <!--
@@ -157,6 +157,13 @@
       <section class="card" id="raschet">
         <h2>Расчёт НДФЛ</h2>
         <div class="grid-fields">
+          <div class="field">
+            <label for="f-year">Год получения дохода</label>
+            <select id="f-year">
+              <option value="2026" selected>2026</option>
+              <option value="2027">2027</option>
+            </select>
+          </div>
           <div class="field">
             <label for="f-sum">Сумма, ₽</label>
             <input id="f-sum" type="text" inputmode="decimal" autocomplete="off" value="100 000">
@@ -188,8 +195,12 @@
               <option value="nonres">Нерезидент: если применима ставка 30 %</option>
             </select>
           </div>
+          <div class="field" id="f-inv-other-field" hidden>
+            <label for="f-inv-other">Другие налоговые базы за год, ₽</label>
+            <input id="f-inv-other" type="text" inputmode="decimal" autocomplete="off" value="0" aria-describedby="f-inv-note">
+          </div>
         </div>
-        <p class="note" id="f-inv-note" hidden>Введите уже рассчитанную годовую налоговую базу, к которой применяется шкала 13/15 %. Не вводите сумму вклада, все полученные проценты или полную цену проданного имущества. Этот режим не рассчитывает льготы, вычеты и необлагаемые суммы. Для процентов по вкладам см. <a href="https://www.nalog.gov.ru/rn59/news/activities_fts/16668664/">правила и пример ФНС</a>.</p>
+        <p class="note" id="f-inv-note" hidden>Введите уже рассчитанную годовую налоговую базу. <span id="f-inv-other-note">В 2026 году к этим доходам применяется отдельная шкала 13/15 %.</span> Не вводите сумму вклада, все полученные проценты или полную цену проданного имущества. Этот режим не рассчитывает льготы, вычеты и необлагаемые суммы. Для процентов по вкладам см. <a href="https://www.nalog.gov.ru/rn59/news/activities_fts/16668664/">правила и пример ФНС</a>.</p>
         <p class="result-line" data-f-main aria-live="polite"></p>
         <div class="table-wrap">
           <table class="quick">
@@ -219,8 +230,8 @@
       </div>
 
       <section class="card" id="stavki">
-        <h2>Ставки НДФЛ в 2026 году</h2>
-        <p>С 2025 года для налоговых резидентов действует прогрессивная шкала (статья 224 Налогового кодекса в редакции закона от 12.07.2024 № 176-ФЗ). Повышенная ставка применяется не ко всему доходу, а только к части сверх порога. Доход считается за календарный год по всем источникам вместе.</p>
+        <h2>Ставки НДФЛ в 2026 и 2027 годах</h2>
+        <p>С 2025 года для налоговых резидентов действует прогрессивная шкала (статья 224 Налогового кодекса в редакции закона от 12.07.2024 № 176-ФЗ). Ставки 13–22 % и пороги для зарплаты в 2026 и 2027 годах одинаковые. Повышенная ставка применяется не ко всему доходу, а только к части сверх порога. Доход считается за календарный год по всем источникам вместе.</p>
         <div class="table-wrap">
           <table class="quick">
             <caption>Зарплата, премии, доходы от аренды и большинство других доходов резидента</caption>
@@ -234,9 +245,11 @@
             </tbody>
           </table>
         </div>
-        <p><strong>Отдельные шкалы.</strong> Для ряда доходов резидентов, в том числе дивидендов, банковских процентов и продажи имущества, ставки составляют 13 % до 2,4 млн ₽ соответствующей налоговой базы и 15 % с превышения. База определяется по правилам для данного дохода, отдельно от обычной зарплаты. Районные коэффициенты и северные надбавки, а также доходы участников СВО — 13 % до 5 млн ₽ и 15 % сверх. Выигрыши и призы в рекламных акциях дороже 4 000 ₽ — 35 %.</p>
-        <p><strong>Нерезиденты.</strong> По общему правилу ставка для нерезидентов — 30 %. Для отдельных трудовых доходов по п. 3.1 ст. 224 НК РФ действует шкала 13–22 %. В 2026 году она, в частности, применяется к трудовым доходам работников по патенту и граждан стран ЕАЭС, являющихся налоговыми резидентами государств ЕАЭС. Режим 30 % в этом калькуляторе такие доходы не рассчитывает. <a href="https://www.nalog.gov.ru/rn44/news/activities_fts/16651894/">Разъяснение ФНС</a>.</p>
-        <p class="note">Источники: статья 224 НК РФ, раздел «Налог на доходы физических лиц» на сайте ФНС nalog.gov.ru. Ставки сверены 9 декабря 2026 года.</p>
+        <p><strong>Пассивные доходы в 2026 году.</strong> Для ряда доходов резидентов, в том числе дивидендов, банковских процентов и продажи имущества, ставки составляют 13 % до 2,4 млн ₽ соответствующей налоговой базы и 15 % с превышения. База определяется по правилам для данного дохода, отдельно от обычной зарплаты.</p>
+        <p><strong>Пассивные доходы с 2027 года.</strong> По Федеральному закону от 30.11.2026 № 363-ФЗ шкала 13–22 % применяется и к дивидендам, облагаемым банковским процентам, доходам от продажи имущества, подаркам и ряду других доходов. Чтобы определить ставку, эти налоговые базы складываются с зарплатой и другими доходами за тот же год. Дивиденды и банковские проценты облагаются сверх остальных доходов. Например, при зарплате 6 млн ₽ и дивидендах 1 млн ₽ налог с дивидендов за 2026 год составляет 130 000 ₽, а за 2027 год 180 000 ₽. Для отдельных видов дохода могут действовать исключения.</p>
+        <p><strong>Другие ставки.</strong> Районные коэффициенты и северные надбавки, а также доходы участников СВО в 2026 и 2027 годах облагаются по ставке 13 % до 5 млн ₽ и 15 % сверх. Выигрыши и призы в рекламных акциях дороже 4 000 ₽ облагаются по ставке 35 %.</p>
+        <p><strong>Нерезиденты.</strong> По общему правилу ставка для нерезидентов — 30 %. Для отдельных трудовых доходов по п. 3.1 ст. 224 НК РФ действует шкала 13–22 %. В 2026 году она, в частности, применяется к трудовым доходам работников по патенту и граждан стран ЕАЭС, являющихся налоговыми резидентами государств ЕАЭС. Режим 30 % в этом калькуляторе такие доходы не рассчитывает. С 2027 года общая ставка 30 % применяется и к дивидендам и процентам по российским банковским вкладам нерезидентов, если нет специального правила или международного договора. <a href="https://www.nalog.gov.ru/rn44/news/activities_fts/16651894/">Разъяснение ФНС</a>.</p>
+        <p class="note">Источники: статьи 210, 224 и 225 НК РФ, Федеральный закон от 30.11.2026 № 363-ФЗ, раздел «Налог на доходы физических лиц» на сайте ФНС nalog.gov.ru. Ставки обновлены 30 декабря 2026 года.</p>
       </section>
 
       <section class="card" id="formuly">
@@ -394,6 +407,14 @@
       tb.innerHTML = ""; mb.innerHTML = "";
       var sum = num($("f-sum").value), dir = $("f-dir").value, period = $("f-period").value, scale = $("f-scale").value;
       var inv = scale === "inv";
+      var y2027 = $("f-year").value === "2027";
+      $("f-scale").querySelector('option[value="inv"]').textContent = y2027
+        ? "Резидент: дивиденды, проценты по вкладам и другие пассивные доходы (13–22 %)"
+        : "Резидент: готовая налоговая база для ставки 13/15 %";
+      $("f-inv-other-field").hidden = !(inv && y2027);
+      $("f-inv-other-note").textContent = y2027
+        ? "В 2027 году в первое поле введите сумму налоговых баз по дивидендам и облагаемым процентам по вкладам. Во второе поле введите все остальные налоговые базы за тот же год, к которым применяется шкала 13–22 %, в том числе зарплату. Если других доходов нет, укажите 0. Не включайте доходы с отдельными ставками, например районные коэффициенты и северные надбавки."
+        : "В 2026 году к этим доходам применяется отдельная шкала 13/15 %.";
       ["f-sum", "f-dir", "f-period"].forEach(function (id) { $(id).parentElement.hidden = inv; });
       $("f-inv-field").hidden = !inv;
       $("f-inv-note").hidden = !inv;
@@ -406,8 +427,26 @@
           return;
         }
         var baseK = Math.round(base * 100), due = tax(baseK, SCALES.inv);
+        var invRows = [["Налоговая база за год", money(baseK) + " ₽"], ["НДФЛ за год", money(due) + " ₽"]];
+        if (y2027) {
+          var other = num($("f-inv-other").value);
+          if (!Number.isFinite(other) || other < 0 || other > 1e10) {
+            main.textContent = "Введите другие налоговые базы за год. Если их нет, введите 0.";
+            return;
+          }
+          var otherK = Math.round(other * 100);
+          var otherTax = tax(otherK, SCALES.main), totalTax = tax(otherK + baseK, SCALES.main);
+          due = totalTax - otherTax;
+          invRows = [
+            ["Налоговая база за год", money(baseK) + " ₽"],
+            ["НДФЛ за год с указанной базы", money(due) + " ₽"],
+            ["Другие налоговые базы за год", money(otherK) + " ₽"],
+            ["НДФЛ с других налоговых баз", money(otherTax) + " ₽"],
+            ["Общий НДФЛ за год", money(totalTax) + " ₽"]
+          ];
+        }
         main.innerHTML = "НДФЛ за год с указанной базы: <strong>" + money(due) + " ₽</strong>.";
-        [["Налоговая база за год", money(baseK) + " ₽"], ["НДФЛ за год", money(due) + " ₽"]].forEach(function (x) {
+        invRows.forEach(function (x) {
           var tr = document.createElement("tr"); tr.innerHTML = "<td>" + x[0] + "</td><td>" + x[1] + "</td>"; tb.appendChild(tr);
         });
         return;
@@ -435,8 +474,8 @@
         mb.appendChild(tr);
       });
     }
-    ["f-sum", "f-inv-base"].forEach(function (id) { $(id).addEventListener("input", run); });
-    ["f-dir", "f-period", "f-scale"].forEach(function (id) { $(id).addEventListener("change", run); });
+    ["f-sum", "f-inv-base", "f-inv-other"].forEach(function (id) { $(id).addEventListener("input", run); });
+    ["f-dir", "f-period", "f-scale", "f-year"].forEach(function (id) { $(id).addEventListener("change", run); });
     var tbl = document.querySelector("[data-f-table]"), rtbl = document.querySelector("[data-f-rtable]");
     [30000, 50000, 100000, 150000, 200000, 250000, 300000, 500000, 1000000, 2000000, 5000000].forEach(function (s) {
       var r = calc(s * 100, "gross", "month", "main"), tr = document.createElement("tr");
@@ -448,6 +487,8 @@
       tr.innerHTML = "<td>" + money(s * 100) + "</td><td>" + money(r.monthG) + "</td><td>" + money(r.tax) + "</td>";
       rtbl.appendChild(tr);
     });
+    // Календарный год по московскому времени.
+    if (Date.now() >= Date.UTC(2026, 11, 31, 21, 0, 0)) $("f-year").value = "2027";
     run();
     window.__ndflSelfTest = function () {
       var o = {};

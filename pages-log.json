@@ -520,6 +520,13 @@
         "note": "Проверка URL: «URL нет в индексе Google» / «Эта страница не проиндексирована: URL неизвестен Google». «Запросить индексирование» нажато один раз, подтверждение: «Отправлен запрос на индексирование. URL добавлен в приоритетную очередь сканирования.» Sitemap повторно не отправлялся, настройки не менялись."
       },
       "backup": "~/Desktop/Бэкапы/unit-converter-backups/unit-converter-20261230-025230.tar.gz"
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "Размеры колец, браслетов и головных уборов",
+      "file": "razmery-kolec-brasletov-i-golovnyh-uborov.html",
+      "backlogItem": 30,
+      "url": "https://adiga01fcb-coder.github.io/unit-converter/razmery-kolec-brasletov-i-golovnyh-uborov.html"
     }
   ],
   "searchConsole": {

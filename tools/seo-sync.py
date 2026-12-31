@@ -40,6 +40,7 @@ SHORT = {  # короткие названия для хлебных кроше�
     'perevod-sistem-schisleniya.html': 'Системы счисления',
     'kalkulyator-srednego-i-mediany.html': 'Среднее и медиана',
     'kalkulyator-drobej.html': 'Калькулятор дробей',
+    'razmery-kolec-brasletov-i-golovnyh-uborov.html': 'Кольца, браслеты и головные уборы',
 }
 def short(f, topic): return SHORT.get(f, topic)
 

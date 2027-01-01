@@ -178,6 +178,11 @@ a:hover {
   min-height: 120px;
 }
 
+/* Скрыть неподключённые рекламные блоки до появления настоящих идентификаторов. */
+.ad-slot[data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"] {
+  display: none;
+}
+
 .ad-slot__label {
   font-size: 0.72rem;
   font-weight: 700;
